@@ -1,19 +1,19 @@
 CMI-5 Working Group Meeting Minutes – June 13th, 2014
 
-Attendees
-•	William A. McDonald – Boeing Flight Services
-•	Bruce Williamson – Boeing Defense Systems
-•	Brandt Dargue – Boeing Research & Technology
-•	Bernard Bouyt - Airbus
-•	Henry Ryng - INXSOL
-•	Ben Clark – Rustici Software
-•	Andy Johnson – ADL
-•	Tyler Mulligan – ADL
-•	Art Werkenthin – RISC
-•	Ray Lowery – Pratt & Whitney
+**Attendees**
+* •	William A. McDonald – Boeing Flight Services
+* •	Bruce Williamson – Boeing Defense Systems
+* •	Brandt Dargue – Boeing Research & Technology
+* •	Bernard Bouyt - Airbus
+* •	Henry Ryng - INXSOL
+* •	Ben Clark – Rustici Software
+* •	Andy Johnson – ADL
+* •	Tyler Mulligan – ADL
+* •	Art Werkenthin – RISC
+* •	Ray Lowery – Pratt & Whitney
  (Please let know if anyone was missed)
 
-Agenda
+**Agenda**
 
 Notes
 Changes for CMI-5 Course Structure Specification
@@ -35,7 +35,7 @@ Usage:
 If all member AU’s in a block are satisfied, then the block is considered satisfied for perquisites or sequencing.
 If all member AU’s and Blocks are satisfied in a course, then the course is considered satisfied for prerequisites or credit in relation to other courses or curricula. 
 
-5.0 Conceptual Model: Informative
+**5.0 Conceptual Model: Informative**
 Refer to CMI-5 Runtime document
 
 6.1 Course structure requirements
