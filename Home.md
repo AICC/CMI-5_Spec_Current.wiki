@@ -1,6 +1,6 @@
 Welcome to the CMI-5_Spec_Current wiki!
 
-# Meeting Minutes
+# CMI-5 Meeting Minutes
 
 **For meeting minutes prior to June 6th - Please see**
 
