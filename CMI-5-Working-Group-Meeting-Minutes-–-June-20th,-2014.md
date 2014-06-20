@@ -1,6 +1,6 @@
-CMI-5 Working Group Meeting Minutes – June 20th, 2014
+**CMI-5 Working Group Meeting Minutes – June 20th, 2014**
 
-Attendees
+**Attendees**
 * William A. McDonald – Boeing Flight Services
 * Bruce Williamson – Boeing Defense Systems
 * Bernard Bouyt - Airbus
@@ -9,10 +9,11 @@ Attendees
 * Ray Lowery – Pratt & Whitney
  (Please let know if anyone was missed)
 
-Agenda
+**Agenda**
 
-Notes
-Changes for CMI-5 Course Structure Specification
+**Notes**
+
+**Changes for CMI-5 Course Structure Specification**
 
 The group reviewed course metadata and agreed that the titles and descriptions should be of type “Langstring” (a data type that supports multiple languages)
 
@@ -35,12 +36,15 @@ The group agreed that this was a good approach and will work on CMI-5 specific X
 The group also agreed that the course identifier should follow the IRI (Internationalized Resource Identifier) as defined in RFC 3987  
 
 
-All Previous CMI-5 Meeting Minutes (Prior to June 6th)
+**All Previous CMI-5 Meeting Minutes (Prior to June 6th)**
+
 http://aicccmi5.wikispaces.com/AICC+CMI5+Specification
 
-All Previous CMI-5 Meeting Minutes (After June 6th)
+**All Previous CMI-5 Meeting Minutes (After June 6th)**
+
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
-CMI-5 on GitHub
+**CMI-5 on GitHub**
+
 https://github.com/AICC
 
