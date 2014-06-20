@@ -1,5 +1,11 @@
 Welcome to the CMI-5_Spec_Current wiki!
 
+# Meeting Minutes
 
-For meeting minutes prior to June 6th - Please see
+**For meeting minutes prior to June 6th - Please see**
+
 [http://aicccmi5.wikispaces.com/AICC+CMI5+Specification](http://aicccmi5.wikispaces.com/AICC+CMI5+Specification)
+
+
+** Meeting minutes after June 6th, 2014 are posted to this Wiki - **
+
