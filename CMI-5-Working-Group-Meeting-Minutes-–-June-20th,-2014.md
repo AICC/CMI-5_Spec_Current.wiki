@@ -17,13 +17,18 @@ Changes for CMI-5 Course Structure Specification
 The group reviewed course metadata and agreed that the titles and descriptions should be of type “Langstring” (a data type that supports multiple languages)
 
 Ben Clark provided the following example from his work on a XAPI content package :
+
 http://tincanapi.com/wp-content/assets/tincan.xsd
 
+```xml
 <xs:complexType name="langstring">
 <xs:simpleContent>
 <xs:extension base="xs:string">
 <xs:attribute name="lang" type="xs:language"/>
 </xs:extension> </xs:simpleContent> </xs:complexType>
+```
+
+
 
 The group agreed that this was a good approach and will work on CMI-5 specific XSD type definition to represent such a structure.
 
