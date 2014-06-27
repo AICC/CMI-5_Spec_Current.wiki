@@ -1,4 +1,4 @@
-**CMI-5 Working Group Meeting Minutes – June 27th, 2014**
+
 
 **Attendees**
 * William A. McDonald – Boeing Flight Services
