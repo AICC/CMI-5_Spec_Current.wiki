@@ -1,4 +1,21 @@
-CMI 5 Working Group Meeting Minutes – August 29nd, 2014
+CMI 5 Working Group Meeting Minutes – August 29th, 2014
+
+
+**<u>Attendees</u>**
+William A. McDonald – Boeing Flight Services
+Bruce Williamson – Boeing Defense Systems
+William Shook – Boeing Defense Systems
+Ray Lowery – Pratt & Whitney
+Art Werkenthin – RISC Technology
+Ben Clark – Rustici Software
+Andy Johnson – ADL
+Tyler Mulligan - ADL
+Chris Handorf – Pearson
+Henry Ryng – INXSOL
+
+**<u>Notes</u>**
+
+
 
 1. URL launch content with (Fetch URL name/value pair)
 
