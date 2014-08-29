@@ -2,25 +2,27 @@ CMI 5 Working Group Meeting Minutes – August 29th, 2014
 
 
 **<u>Attendees</u>**
-William A. McDonald – Boeing Flight Services
-Bruce Williamson – Boeing Defense Systems
-William Shook – Boeing Defense Systems
-Ray Lowery – Pratt & Whitney
-Art Werkenthin – RISC Technology
-Ben Clark – Rustici Software
-Andy Johnson – ADL
-Tyler Mulligan - ADL
-Chris Handorf – Pearson
-Henry Ryng – INXSOL
+* William A. McDonald – Boeing Flight Services
+* Brandt Dargue – Boeing Research & Technology
+* Ray Lowery – Pratt & Whitney
+* Art Werkenthin – RISC Technology
+* Ben Clark – Rustici Software
+* Andy Johnson – ADL
+* Tyler Mulligan - ADL
+* Chris Handorf – Pearson
+* Henry Ryng – INXSOL
 
 **<u>Notes</u>**
 
+The group continued to discuss the "Fetch URL" and Basic Authentication.
 
 
-1. URL launch content with (Fetch URL name/value pair)
+## Overview of the "basic" (CMI-5 specific) authentication process:
+
+**1. URL launch content with (Fetch URL name/value pair)**
 
 
-2. Content calls the Fetch URL 
+**2. Content calls the Fetch URL **
 
    a. HTTP POST (so it not cached)
    b. One time use - if called 
