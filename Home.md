@@ -8,6 +8,8 @@ Welcome to the CMI-5_Spec_Current wiki!
 
 
 ** Meeting minutes after June 6th, 2014 are posted to this Wiki - **
+
+* [[CMI 5 Working Group Meeting Minutes – August 29th, 2014  |CMI 5 Working Group Meeting Minutes – August 29th, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes – August 22nd, 2014  |CMI 5 Working Group Meeting Minutes – August 22nd, 2014]]
 * [[CMI 5 Working Group Meeting Minutes – August 8th, 2014  |CMI 5 Working Group Meeting Minutes – August 8th, 2014]]
 * [[CMI 5 Working Group Meeting Minutes – August 1st, 2014  |CMI 5 Working Group Meeting Minutes – August 1st, 2014]]
