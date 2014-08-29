@@ -1,0 +1,48 @@
+CMI 5 Working Group Meeting Minutes – August 29nd, 2014
+
+1. URL launch content with (Fetch URL name/value pair)
+
+
+2. Content calls the Fetch URL 
+
+   a. HTTP POST (so it not cached)
+   b. One time use - if called 
+   c. if HTTP call fails - Normal HTTP error handling 
+
+3. Fetch URL returns the following
+
+   a. Return value in a JSON structure
+     {
+        "auth-token":"QWxhZGRpbjpvcGVuIHNlc2FtZQ=="
+     }
+   b. content-type: application/json
+   c. Authentication token is Base 64 encoded "username:password"
+   d. (Informative) Please do not use a real userid/password.  
+      Use Generated "one-session" use user/passw for LRS communcaion
+   
+   e. on "successful 2nd use" HTTP message provide JSON error-handling structure
+
+     {
+        "error-code":"123"
+        "error-text":"Token already in use.  Don't double-click !"  
+     }
+
+    LMS will determine the text.(and lang, etc)
+
+
+
+4. Content calls LRS
+
+```
+<URL to API>
+<Message - HTTP Header - with Auth>  
+
+Basic: {Token}  e.g.  username:{base64} 
+
+	Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
+
+                             myuser:mypassword
+
+```
+Per HTTP RFC 1945 - 11.1 Basic Authentication Scheme
+
