@@ -74,3 +74,16 @@ Basic: {Token}  e.g.  username:{base64}
 Per HTTP RFC 1945 - 11.1 Basic Authentication Scheme
 
 See http://tools.ietf.org/html/rfc1945#section-11
+
+
+
+
+***
+
+
+
+**All Previous CMI-5 Meeting Minutes (Prior to June 6th):** http://aicccmi5.wikispaces.com/AICC+CMI5+Specification
+
+**All Previous CMI-5 Meeting Minutes (After June 6th):**  https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:** https://github.com/AICC
