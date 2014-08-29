@@ -17,7 +17,7 @@ CMI 5 Working Group Meeting Minutes – August 29th, 2014
 The group continued to discuss the "Fetch URL" and Basic Authentication.
 
 
-## Overview of the "basic" (CMI-5 specific) authentication process:
+#### Overview of the "basic" (CMI-5 specific) authentication process:
 
 **1. URL launch content with (Fetch URL name/value pair)**
 
@@ -37,11 +37,14 @@ The group continued to discuss the "Fetch URL" and Basic Authentication.
      }
 ```
    b. content-type: application/json
+
    c. Authentication token is Base 64 encoded "username:password"
-   d. (Informative) Please do not use a real userid/password.  
-      Use Generated "one-session" use user/passw for LRS communcaion
+
+   d. (Informative) Please do not use a real userid/password. Use Generated "one-session" use user/passw for LRS communcation
    
    e. on "successful 2nd use" HTTP message provide JSON error-handling structure
+
+
 ```
      {
         "error-code":"123"
