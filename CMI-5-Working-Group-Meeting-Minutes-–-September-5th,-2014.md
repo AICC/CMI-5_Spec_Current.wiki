@@ -44,13 +44,14 @@ Art Werkenthin requested an example in XML for the course structure document.
 
 The example is as follows and will be added to the course_structure XSD
 
+``` XML
 <String>Collection of Langstrings</String>
 
 <Description>
 <langstring lang="en-US">The string<langstring/>
 <langstring lang="en-FR">Le string<langstring/>
 </Description>
-
+```
 
 **3.	Course Structure – Objectives**
 
