@@ -48,7 +48,7 @@ Next meeting we will:
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
 
-**CMI-5 on GitHub: **
+**CMI-5 on GitHub:**
 
 https://github.com/AICC
 
