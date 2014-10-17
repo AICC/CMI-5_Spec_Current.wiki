@@ -7,6 +7,7 @@ Welcome to the CMI-5_Spec_Current wiki!
 [http://aicccmi5.wikispaces.com/AICC+CMI5+Specification](http://aicccmi5.wikispaces.com/AICC+CMI5+Specification)
 
 ** Meeting minutes after June 6th, 2014 are posted to this Wiki - **
+* [[CMI 5 Working Group Meeting Minutes – October 17th, 2014  |CMI 5 Working Group Meeting Minutes – October 17th, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes – October 10th, 2014  |CMI 5 Working Group Meeting Minutes – October 10th, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes – October 3rd, 2014  |CMI 5 Working Group Meeting Minutes – October 3rd, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes – September 26th, 2014  |CMI 5 Working Group Meeting Minutes – September 26th, 2014]]  
