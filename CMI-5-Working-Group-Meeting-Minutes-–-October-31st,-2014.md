@@ -37,10 +37,13 @@ The compliance statements regarding the overall results block should be removed.
 The compliance statements should be left to the results object properties (i.e. sections 9.5.1 thru 9.5.5)
 The example for score was also incorrect (needed properties added as shown below):
 
-9.5 Result
+***
 
-This section describes the results property.
+_9.5 Result_
 
+_This section describes the results property._
+
+``` javascript
 "result": {
      "score": {
                "scaled":0.65,
@@ -55,6 +58,6 @@ This section describes the results property.
       }
 }
 
-
+```
 
 
