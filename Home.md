@@ -2,7 +2,7 @@
 
 The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
 
-_**Register For CMI-5 Working Group Conferences**_
+##Register For CMI-5 Working Group Conferences
 
 * Registration URL: https://attendee.gotowebinar.com/register/1993062001035414786
 * Webinar ID: 104-365-515
@@ -13,6 +13,7 @@ _**Register For CMI-5 Working Group Conferences**_
 ## CMI-5 Meeting Minutes
 
 *[CMI-5 Meeting Minutes Archive - All Minutes Prior to June 6th, 2014](https://github.com/AICC/CMI-5_Spec_Current/releases/tag/CMI5-Minutes-Thru-Jun2014)
+* [[CMI 5 Working Group Meeting Minutes - December 12th, 2014  |CMI 5 Working Group Meeting Minutes - December 12th, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes - December 5th, 2014  |CMI 5 Working Group Meeting Minutes - December 5th, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes - November 21st, 2014  |CMI 5 Working Group Meeting Minutes - November 21st, 2014]]  
 * [[CMI 5 Working Group Meeting Minutes - November 14th, 2014  |CMI 5 Working Group Meeting Minutes - November 14th, 2014]]  
