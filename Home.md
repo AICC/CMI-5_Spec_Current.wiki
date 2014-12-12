@@ -2,7 +2,12 @@
 
 The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
 
-_**[Register For CMI-5 Working Group Conferences](https://attendee.gotowebinar.com/rt/6426873425970863618)**_
+_**Register For CMI-5 Working Group Conferences**_
+
+* Registration URL: https://attendee.gotowebinar.com/register/1993062001035414786
+* Webinar ID: 104-365-515
+
+
 
 
 ## CMI-5 Meeting Minutes
