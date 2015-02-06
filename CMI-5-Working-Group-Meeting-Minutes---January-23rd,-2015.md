@@ -58,10 +58,14 @@ AU Launch Tests
 Looking ahead on CMI-5 compliance testing
 
 Overall CMI-5 Compliance testing will have 2 major components:
+
 1. XAPI Compliance
+
 2. CMI-5 Specific Compliance
 
+
 Multiple groups in the xAPI community are studying compliance testing software (TestSuite) and possible organizational structures to support independent, 3rd party, testing.
+
 It is hoped that the CMI-5 compliance testing process can leverage whatever work is being done for xAPI compliance testing.
 
 Link to Draft xAPI testing specification.
