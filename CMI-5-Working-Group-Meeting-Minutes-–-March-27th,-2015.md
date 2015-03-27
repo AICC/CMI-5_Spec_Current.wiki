@@ -2,14 +2,14 @@
 
 **<u>Attendees</u>**
 
-• William A. McDonald – Boeing Flight Services
-• Bernard Bouyt - Airbus
-• Ben Clark – Rustici Software
-• Andy Johnson – ADL
-• Ray Lowery – Pratt & Whitney
-• Henry Ryng  - INXSOL
-• Chris Amyot - ICOM Productions
-• Severin Nuemann – (Germany)
+* William A. McDonald – Boeing Flight Services
+* Bernard Bouyt - Airbus
+* Ben Clark – Rustici Software
+* Andy Johnson – ADL
+* Ray Lowery – Pratt & Whitney
+* Henry Ryng  - INXSOL
+* Chris Amyot - ICOM Productions
+* Severin Nuemann – (Germany)
 
 If I missed anyone, please let me know…
 
