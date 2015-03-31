@@ -9,7 +9,7 @@
 * Ray Lowery – Pratt & Whitney
 * Henry Ryng  - INXSOL
 * Chris Amyot - ICOM Productions
-* Severin Nuemann – (Germany)
+* Severin Neumann – eLearning AG
 
 If I missed anyone, please let me know…
 
