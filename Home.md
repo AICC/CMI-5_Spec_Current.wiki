@@ -7,6 +7,8 @@ The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern 
 * Registration URL: https://attendee.gotowebinar.com/register/1993062001035414786
 * Webinar ID: 104-365-515
 
+##Subscribe to CMI-5 Mailing list
+* Email List (Managed by Mail Chimp) : http://eepurl.com/bjlA01
 
 
 
