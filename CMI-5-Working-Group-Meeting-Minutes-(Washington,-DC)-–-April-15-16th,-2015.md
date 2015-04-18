@@ -8,7 +8,7 @@
 * Charles Touron - ATSC
 * Bob Hess - ATSC
 * John Dowell - 
-* David Pesce - 
+* David Pesce - Exputo
 * Russell Duhon - Saltbox
 * James Sanderson - Autodesk
 * Julio Colon - Edu Carte
