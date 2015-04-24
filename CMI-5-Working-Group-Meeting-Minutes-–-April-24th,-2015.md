@@ -15,6 +15,7 @@ If I missed anyone, please let me know…
 **<u>Notes**</u>
 
 **cmi5 Runtime**
+
 All Statements will require a timestamp (Created by the AU).  This will be used to deal with potential timing issues with LRS recording of statements.  The (AU provided) timestamps will be used to determine the sequence of the statements.
 
 **Error Handling – Statement Sequencing (within an AU Session) and (Between AU Sessions)**
