@@ -1,5 +1,4 @@
 CMI 5 Working Group Meeting Minutes – April 24th, 2015
-CMI 5 Working Group Meeting Minutes – April 24th, 2015
 
 **<u>Attendees</u>**
 * William A. McDonald – Boeing Flight Services
