@@ -3,6 +3,7 @@ CMI 5 Working Group Meeting Minutes – April 24th, 2015
 **<u>Attendees</u>**
 * William A. McDonald – Boeing Flight Services
 * Bernard Bouyt - Airbus
+* Ray Lowery - Pratt & Whitney
 * Ben Clark – Rustici Software
 * Art Werkenthin - RISC
 * Andy Johnson – ADL
