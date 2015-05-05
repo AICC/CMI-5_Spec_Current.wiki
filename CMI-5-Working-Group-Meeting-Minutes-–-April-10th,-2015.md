@@ -42,10 +42,10 @@ All of the languages specified in this element must be present in langstrings fo
 The LMS will be expected to display the language specific titles and descriptions for course elements based on the learner’s language preference (if specified in the LMS’s user profile).
 
 ```
-<Language>
-  <"en-US">
-  <"es-MX">
-<Language/>
+<Languages>
+  en-US
+  es-MX
+<Languages/>
 
 <AU>
 <title>
