@@ -10,6 +10,7 @@ CMI 5 Working Group Meeting Minutes – May 1st, 2015
 * Ray Lowery – Pratt & Whitney 
 * Aaron Silvers – Making Better
 * Michael Hernandez – 
+* Tuliswensi Sinyangwe - Globa PACT Zambia
 
 If I missed anyone, please let me know…
 
