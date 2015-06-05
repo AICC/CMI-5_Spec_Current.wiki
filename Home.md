@@ -4,7 +4,7 @@ The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern 
 
 ##Register For CMI-5 Working Group Conferences
 
-* Registration URL: http://adlnet.us10.list-manage.com/track/click?u=ac72b49bde8d7924b47c823fb&id=d1a59ec01f&e=9d9ba3628e
+* Registration URL: https://attendee.gotowebinar.com/register/9089690481445095682
 
 ##Subscribe to CMI-5 Mailing list
 * Email List (Managed by Mail Chimp) : http://eepurl.com/bjlA01
