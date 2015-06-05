@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – June 5th, 2015
 * David Pesce – Exputo
 * Henry Ryng – inXsol
 
-**<u>Notes</u>*
+**<u>Notes</u>**
 
 **cmi5 Sandstone Release – formalized.**
 
