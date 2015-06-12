@@ -18,7 +18,7 @@ cmi5 Working Group Meeting Minutes – June 12th, 2015
 
 **<u>Notes**<u>
 
-**Errata for cmi5 runtime **
+**Errata for cmi5 runtime**
 
 Andrew Downes submitted 2 errata issues with the cmi5 runtime.  Issue #211 (typo on a URI)  and Issue #212 (Context Activities compliance language)
 
