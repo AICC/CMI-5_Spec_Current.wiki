@@ -39,6 +39,7 @@ ADL xAPI Boot Camp – July 14/15 – Andy Johnson will propose a cmi5 presentat
 xAPI Camp (Aaron Silvers) – Seattle – July 21st – Bill McDonald plans to present on cmi5
 
 **HR OS**
+
 Aaron Silvers has fowarded information from the HR OS organization expressing interest in cmi5.  Art Werkenthin indicated that they were interested in discussing Test Question data models.  We will reach out to the HR OS and arrange for some discussions.
 
 
