@@ -19,7 +19,7 @@ The group chose a logo for cmi5 based on the exising xAPI.
 
 The logo design will be as follows:
   
-xAPI logo + “cmi5” left side vertical text = cmi5 logo.
+> _xAPI logo_ + _“cmi5” left side vertical text_ = **cmi5 logo**.
 
 This makes clear that cmi5 is xAPI specific.
 
