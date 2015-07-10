@@ -36,8 +36,8 @@ Pankaj proposed that assets within an AU be able to issue statements using the s
 Pankaj’s asserted that if the asset uses a different Activity ID (than the parent AU - or other AU's in the course) - then there would be no issue with a "asset" making such statements in an AU session.
 
 Pankaj further proposed that :
-1.	The Parent ID of the Asset is the AU's Activity ID and is included in an Asset's Statements.  (SHOULD)
-2.	The Grouping ID - may be another way to collect all statements for an AU’s assets.
+* The Parent ID of the Asset is the AU's Activity ID and is included in an Asset's Statements.  (SHOULD)
+* The Grouping ID - may be another way to collect all statements for an AU’s assets.
 
 This topic will need much further discussion to investigate the proposals and best describe what (if any) further definition is needed for AU asset statements (or non cmi5 statements) during an AU session. 
 
