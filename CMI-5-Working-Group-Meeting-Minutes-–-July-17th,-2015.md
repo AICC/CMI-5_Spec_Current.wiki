@@ -44,7 +44,8 @@ Since cmi5 specifies how a launch an AU and manage its session, all “non-cmi5�
 After some discussion, the group generally agreed that “Non-cmi5” statements must meet the following requirements:
 
 1. Must have the cmi5 context template (defined by LMS in the state API)
-1. Must NOT have the cmi5 contextActivities category ID in the statement context (note: the cmi5 spec will have to be changed to indicate this)   {"id": "http://purl.org/xapi/cmi5/context/categories/cmi5"}
+1. Must NOT have the cmi5 contextActivities category ID in the statement context (note: the cmi5 spec will have to be changed to indicate this) 
+ `{"id": "http://purl.org/xapi/cmi5/context/categories/cmi5"}`
 1. The AU (and its associated sub units) must not issue any (other) statements BEFORE the Initialized statement or AFTER the Terminate statement in an AU session.
 
 
@@ -53,6 +54,7 @@ Another xAPI profile that might fit within the “cmi5 session envelope” is th
 Bill McDonald will contact Tom Creighton to see if there are any  issues with using the SCORM profile/statements in cmi5.
  
  
-Next Meeting:
+**<u>Next Meeting:</u>**
+
 Next Meeting: July 24th, 2015 – 10:30 am US Eastern Time
 
