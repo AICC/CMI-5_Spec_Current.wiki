@@ -16,8 +16,7 @@ cmi5 Working Group Meeting Minutes – July 31st, 2015
 
 Members of the cmi5 working group will be meeting with the HROS organization later today to discuss possibilities for coordination on cmi5/xAPI efforts for assessments.
 
-Benard Bouyt inquired about the “S1000D – SCORM Bridge SOAP API” (the Bridge Project) effort from 2011.  He wanted to know if the work would updated to consider the cmi5 course structure. 
-Andy Johnson will follow up with Jononthan Poltrack to determine its status.
+Benard Bouyt inquired about the “S1000D – SCORM Bridge SOAP API” (the Bridge Project) effort from 2011.  He wanted to know if the work would be updated to consider the cmi5 course structure.  Andy Johnson will follow up with Jononthan Poltrack to determine its status.
 
 **cmi5 promotion**
 
