@@ -11,6 +11,7 @@
 * Ray Lowery – Pratt & Whitney
 * Rodolfo Long – 
 * Chris Amyot - ICOM Productions
+* Andrew McGarrity - Thrivist
 
 
 **<u>Notes</u>**
