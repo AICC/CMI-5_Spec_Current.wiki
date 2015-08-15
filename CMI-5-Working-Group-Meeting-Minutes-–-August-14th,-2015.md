@@ -16,7 +16,7 @@ cmi5 Working Group Meeting Minutes – August 14th, 2015
 
 **<u>Notes</u>**
 
-The group reviewed issue #233 and #234 related to extending moveOn capabilities.  The group agreed that the spec as it exists currently addresses the use case specified and the additional capabilities conflicted with the goal of keeping the course structure “simple”.
+The group reviewed issues #233 and #234 related to extending moveOn capabilities.  The group agreed that the spec as it exists currently addresses the use case specified and the additional capabilities conflicted with the goal of keeping the course structure “simple”.
 
 **cmi5 promotion**
 
