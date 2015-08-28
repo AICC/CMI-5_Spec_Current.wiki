@@ -15,6 +15,7 @@ The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern 
 
 * [CMI-5 Meeting Minutes Archive - All Minutes Prior to June 6th, 2014](https://github.com/AICC/CMI-5_Spec_Current/releases/tag/CMI5-Minutes-Thru-Jun2014)
 * [[CMI 5 Working Group Meeting Minutes – August 21st, 2015|CMI 5 Working Group Meeting Minutes – August 21st, 2015]]
+* [[CMI 5 Working Group Meeting Minutes – August 28th, 2015|CMI 5 Working Group Meeting Minutes – August 28th, 2015]]
 * [[CMI 5 Working Group Meeting Minutes – August 14th, 2015|CMI 5 Working Group Meeting Minutes – August 14th, 2015]]
 * [[CMI 5 Working Group Meeting Minutes – August 7th, 2015|CMI 5 Working Group Meeting Minutes – August 7th, 2015]]
 * [[CMI 5 Working Group Meeting Minutes – July 31st, 2015|CMI 5 Working Group Meeting Minutes – July 31st, 2015]]
