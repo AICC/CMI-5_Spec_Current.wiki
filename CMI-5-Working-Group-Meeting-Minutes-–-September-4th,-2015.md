@@ -34,9 +34,9 @@ The group approved this pull request that added language to prohibit duplicate s
 
 **Pull Request  #246 (Additions to "Vendor Specific Metadata")**
 
-The group approved this pull request subject to the removal of the following language:
+The group approved this pull request subject to the <u>removal</u> of the following language:
 
-Course designer MAY provide their extensions as potential addition to the course structure specification as an Issue or Pull Request to the official cmi5 repository. Please check that an addition is within the scope of cmi5 and keeps the specification simple.
+> Course designer MAY provide their extensions as potential addition to the course structure specification as an Issue or Pull Request to the official cmi5 repository. Please check that an addition is within the scope of cmi5 and keeps the specification simple.
 
 
 **cmi5 adoption/promotion**
@@ -51,5 +51,6 @@ Bill McDonald will be presenting on cmi5/xAPI for the Seattle area “vNext” M
 
 
 **<u>Next Meeting</u>**
+
 Next Meeting: September 11th, 2015 – 10:30 am US Eastern Time
 
