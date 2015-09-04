@@ -44,10 +44,10 @@ The group approved this pull request subject to the <u>removal</u> of the follow
 Art Werekthin (RISC) is working on an “AU Simulator” for testing cmi5 LMS systems.  Art is considering making it open source if the ADL is willing to be a custodian of it.  Andy Johnson will investigate.
 
 There is a new LinkedIn group for cmi5 (called “cmi5”).  Members of the cmi5 working group are encouraged to participate. 
-(see http://www.linkedin.com/grp/home?gid=3943740 )
+* (see http://www.linkedin.com/grp/home?gid=3943740 )
 
-Bill McDonald will be presenting on cmi5/xAPI for the Seattle area “vNext” Meetup on Sept 15.   
-(See http://www.meetup.com/Learning-Development-Seattle/events/219847052/ )
+Bill McDonald will be presenting on cmi5/xAPI for the Seattle area “vNext” Meetup on Sept 15. 
+* (See http://www.meetup.com/Learning-Development-Seattle/events/219847052/ )
 
 
 **<u>Next Meeting</u>**
