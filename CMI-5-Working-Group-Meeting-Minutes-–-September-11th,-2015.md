@@ -30,6 +30,7 @@ The commonality issues raised prompted a discussion on how to better manage the 
 The following section will be added to ensure that AU statements are properly sequenced (as the order in which the LMS/LRS receives statements might be different than the order they were sent from the AU):
 
 > 9.7 Timestamp
+>
 > To ensure statement ordering requirements are met, all statements MUST include a timestamp property per the xAPI specification. 
 > All timestamps MUST be recorded in UTC time.
 
