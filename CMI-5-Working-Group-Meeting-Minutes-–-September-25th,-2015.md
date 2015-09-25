@@ -50,5 +50,6 @@ More discussion will be required to fully understand the proposals discussed and
 
 
 **<u>Next Meeting</u>**
+
 Next Meeting: October 2nd, 2015 – 10:30 am US Eastern Time
 
