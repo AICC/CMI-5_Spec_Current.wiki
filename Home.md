@@ -9,7 +9,10 @@ The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern 
 ##Subscribe to CMI-5 Mailing list
 * Email List (Managed by Mail Chimp) : http://eepurl.com/bjlA01
 
+##Related Meetings - xAPI Working Group Conferences
+Since cmi5 is an "xAPI profile", many cmi5 participants have an interest in xAPI specification development. This meeting discusses xAPI specification and conformance testing issues. This groups meets on Wednesday at 2:30pm US Eastern time on the first 3 weeks of every month.  You can register for this meeting at the link below:
 
+* Registration URL: https://attendee.gotowebinar.com/register/279276321478091778
 
 ## CMI-5 Meeting Minutes
 
