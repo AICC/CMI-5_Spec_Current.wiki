@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes  - October 23rd, 2015
 * Chris Handorf - Pearson
 * David Pesce – Exputo
 * Charles Touron – ASTC
-* Ruben Miguez – Gradient
+* Ruben Miguez – Gradiant
 * Severin Neumann - eLearning AG
 
 **Multiple Passed/Failed (cmi5 defined) Statements in a single session.**
