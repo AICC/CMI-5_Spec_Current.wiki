@@ -33,19 +33,18 @@ The group further discussed cmi5 specification rules regarding the timing/sequen
 
 It was also noted that batching together AU statements in a single post (when they occur closely together or “at the same time”) should be recommend as it could mitigate statement timing issues (by reducing numbers of posts).
 
-**(Proposed changes) Add the following section:**
-
-> 7.2.5 Placement of Statement IDs
->
-> The AU MUST place Statement ID property (in UUID format) as described in the xAPI specification for all xAPI statements it records.
-
 **(Proposed changes) Modify the following sections:**
 
+9.1 Statement ID
+
+>All statements made by an AU MUST have a statement ID in UUID format (as defined in the xAPI specification).  
 
 9.3.2 Initialized
+
 Remove “Verify that this verb is recorded by the AU immediately after launch” from LMS Obligations.
 
 9.3.8 Terminated
+
 Change LMS obligations to read as follows:
 
 > The LMS MUST use the "Terminated" statement to determine that the AU session has ended.  Upon receiving an "Terminated" statement, the LMS MUST wait a specified period of time (defined by the LMS implementation) after which it MUST reject statements (of any kind) for the AU session.  In the absence of an "Terminated" statement the LMS will make the determination if an AU abnormally terminated a session by monitoring new statement or state API calls made for the same leaner/course registration for a different AU. The LMS MUST record a "Abandoned" statement on behalf of the AU indicating an abnormal session termination per section 9.3.8 Abandoned.
