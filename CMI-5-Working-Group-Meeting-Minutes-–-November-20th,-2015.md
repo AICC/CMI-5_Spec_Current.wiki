@@ -17,7 +17,9 @@ cmi5 Working Group Meeting Minutes  - November 20th, 2015
 
 **cmi5 Specification Changes**
 
-**Change section 13.1.4 AU Metadata - (Description of _URL_) as follows:**
+**Issue #390 - Section 7.0 repeated/confusing requirements**
+
+Change section 13.1.4 AU Metadata - (Description of _URL_) as follows:
 
 >Description:
 >* A relative or fully qualified URL that references the launch point of the AU.
