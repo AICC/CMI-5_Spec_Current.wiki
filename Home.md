@@ -17,6 +17,7 @@ Since cmi5 is an "xAPI profile", many cmi5 participants have an interest in xAPI
 ## CMI-5 Meeting Minutes
 
 * [CMI-5 Meeting Minutes Archive - All Minutes Prior to June 6th, 2014](https://github.com/AICC/CMI-5_Spec_Current/releases/tag/CMI5-Minutes-Thru-Jun2014)
+* [[CMI 5 Working Group Meeting Minutes – November 20th, 2015|CMI 5 Working Group Meeting Minutes – November 20th, 2015]]
 * [[CMI 5 Working Group Meeting Minutes – November 13th, 2015|CMI 5 Working Group Meeting Minutes – November 13th, 2015]]
 * [[CMI 5 Working Group Meeting Minutes – November 6th, 2015|CMI 5 Working Group Meeting Minutes – November 6th, 2015]]
 * [[CMI 5 Working Group Meeting Minutes – October 30th, 2015|CMI 5 Working Group Meeting Minutes – October 30th, 2015]]
