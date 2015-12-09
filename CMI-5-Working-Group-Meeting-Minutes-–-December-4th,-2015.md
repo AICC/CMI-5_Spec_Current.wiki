@@ -56,7 +56,28 @@ The group agreed to change section 6.0 to replace normative language with inform
 >
 > The LMS MUST Void statements that are NOT rejected AND conflict with the "Statement API" requirements as defined in Section 9.
 
+**Issue #315 9.6.2 - Talks about key/value pairs where it means Activities**
 
+Remove the following sentence from "9.6.2 contextActivities":
+
+>Each category is tagged with name value pairs of "id" and an IRI.
+
+
+**Issue #317 Example launch URL should be URL encoded?**
+
+Add the following to section 8.1 Launch Method:
+
+>For readability the above example is not URL encoded. 
+
+**Issue #318 - Mastery score/move on in launchdata marked as required**
+
+> **LMS Usage:** When defined, the LMS MUST include the "masteryScore" value based on the value defined in the course structure for the AU being launched.
+>
+> **LMS Required:** If the masteryScore is defined by the course designer in the Course Structure, the LMS MUST include the masteryScore in the State API document.
+
+**Issue #320 - Need to update Course Structure refs** 
+
+Search and Replace Course structure section numbers using Section 13 (replace from 7)
 
 
 **<u>Next Meeting:</u>**
