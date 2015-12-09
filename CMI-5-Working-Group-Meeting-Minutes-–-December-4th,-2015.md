@@ -86,6 +86,13 @@ Search and replace "CMI5" with "cmi5"
 **Issue #324 - Don't use "xAPI Messages"**
 Change "xAPI message" to "xAPI request" - (globally)
 
+**Issue #325 - Why is contextTemplate "LMS implementation specific."?**
+
+Modify 
+
+>**LMS Usage:** LMS MUST include a contextTemplate and place the value for session ID in the "http://purl.org/xapi/cmi5/results/extensions/session" element of the context object's extension collection. _The LMS MAY place additional values in the contextTemplate._
+
+
 **<u>Next Meeting:</u>**
 
 Next Meeting: Dec 11th, 2015 – 10:30 am US Eastern Time
