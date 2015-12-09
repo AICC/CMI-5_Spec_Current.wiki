@@ -88,7 +88,7 @@ Change "xAPI message" to "xAPI request" - (globally)
 
 **Issue #325 - Why is contextTemplate "LMS implementation specific."?**
 
-Modify 
+Modify section 10.0 xAPI State Data Model as follows:
 
 >**LMS Usage:** LMS MUST include a contextTemplate and place the value for session ID in the "http://purl.org/xapi/cmi5/results/extensions/session" element of the context object's extension collection. _The LMS MAY place additional values in the contextTemplate._
 
