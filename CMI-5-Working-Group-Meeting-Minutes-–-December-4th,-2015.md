@@ -84,6 +84,7 @@ Search and Replace Course structure section numbers using Section 13 (replace fr
 Search and replace "CMI5" with "cmi5"
 
 **Issue #324 - Don't use "xAPI Messages"**
+
 Change "xAPI message" to "xAPI request" - (globally)
 
 **Issue #325 - Why is contextTemplate "LMS implementation specific."?**
