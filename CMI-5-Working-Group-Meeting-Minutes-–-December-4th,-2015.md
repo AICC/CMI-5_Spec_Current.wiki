@@ -79,6 +79,12 @@ Add the following to section 8.1 Launch Method:
 
 Search and Replace Course structure section numbers using Section 13 (replace from 7)
 
+**Issue #322 "CMI5LearnerPreferences" shouldn't be capital "CMI"**
+
+Search and replace "CMI5" with "cmi5"
+
+**Issue #324 - Don't use "xAPI Messages"**
+Change "xAPI message" to "xAPI request" - (globally)
 
 **<u>Next Meeting:</u>**
 
