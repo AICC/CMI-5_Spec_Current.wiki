@@ -57,7 +57,7 @@ The proposed changes are agreed upon.  Then decided that we would be in favor of
 
 **<u>Next Meeting:</u>**
 
-Next Meeting: Dec 18th, 2015 – 10:30 am US Eastern Time
+Next Meeting: Jan 8th, 2015 – 10:30 am US Eastern Time
 
 **<u>Previous Minutes</u>**
 
