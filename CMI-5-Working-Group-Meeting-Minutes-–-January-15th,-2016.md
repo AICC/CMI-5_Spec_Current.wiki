@@ -22,7 +22,15 @@ cmi5 Working Group Meeting Minutes – January 15th, 2016
 
 **cmi5 Specification Changes**
 
+The following pull requests were reviewed and applied:
 
+**Issue #297 - cmi5 Statement Sequencing Issues (Per Oct 23 Meeting)**
+
+The group agreed on the following change to the timestamp property definition to indicate that there can be duplicate timestamp entries. 
+
+> **9.7 Timestamp**
+
+> To ensure statement ordering requirements are met, all statements MUST include a timestamp property per the xAPI specification. All timestamps MUST be recorded in UTC time.  Timestamps are not required to be unique in statements within a session.  The time recorded should indicate when the condition actually occurred.
 
 
 
