@@ -9,10 +9,10 @@ cmi5 Working Group Meeting Minutes – January 15th, 2016
 * Brian Miller – Rustici Software
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
-* Mike Kennedy - 
-* Christopher Thompson - 
-* Charles Touron - 
-* Anthony Altieri - 
+* Mike Kennedy - Workday
+* Christopher Thompson - Medcom Inc
+* Charles Touron - ATSC 
+* Anthony Altieri - American Red Cross
 * Patrick Selby - LexusNexis
 
 
@@ -23,11 +23,14 @@ cmi5 Working Group Meeting Minutes – January 15th, 2016
 **cmi5 Specification Changes**
 
 
-**<u>Next Meeting:</u>**
-
-Next Meeting: Jan 15th, 2015 – 10:30 am US Eastern Time
 
 
-**<u>cmi5 on GitHub</u>**
+
+
+**All Previous CMI-5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:**
 
 https://github.com/AICC
