@@ -4,7 +4,7 @@ cmi5 Working Group Meeting Minutes – January 15th, 2016
 
 * Bill McDonald - cmi5 Working Group Leader
 * Bernard Bouyt - Airbus
-* Andy Johnson – ADL (Leader for this particular meeting)
+* Andy Johnson – ADL
 * Ben Clark – Rustici Software
 * Brian Miller – Rustici Software
 * Ray Lowery - Pratt & Whitney
