@@ -28,6 +28,10 @@ Change the following sections to add more specific level of precision:
  
 > Value space:	Decimal value between 0 and 1.  With 3 decimal places of precision.
 
+13.1.4 AU Metadata
+
+> Value space: Decimal number.  With 3 decimal places of precision.
+
 
 **Issue #360 -Specify AU must be unique in course structure**
 
