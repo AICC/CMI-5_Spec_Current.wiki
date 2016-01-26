@@ -25,6 +25,18 @@ Change to add more specific level of precision:
  
 > Value space:	Decimal value between 0 and 1.  With 3 decimal places of precision.
 
+**13.1.4 AU Metadata**
+Change the description of AU Id to specify that all AU Id's must be unique in a course structure
+
+> **id**
+
+> **Required:** Yes
+
+> **Data type:** IRI
+
+> **Description:** A globally unique IRI that the AU uses to identify itself to the LMS in xAPI requests to the LRS.  The id MUST be unique within a course structure.
+
+
 **All Previous CMI-5 Meeting Minutes**
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
