@@ -10,9 +10,11 @@ cmi5 Working Group Meeting Minutes – January 22nd, 2016  (DRAFT)
 * Ben Clark – Rustici Software
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
-* Art Werkenthin - RISC
-* Dennis Hall - 
+* Art Werkenthin – RISC inc
+* Dennis Hall - Learning-Templates.com 
 * Anthony Alleri - 
+
+
 
 
 
