@@ -26,6 +26,9 @@ Change to add more specific level of precision:
 > Value space:	Decimal value between 0 and 1.  With 3 decimal places of precision.
 
 **13.1.4 AU Metadata**
+
+(Issue #360 -Specify AU must be unique in course structure)
+
 Change the description of AU Id to specify that all AU Id's must be unique in a course structure
 
 > **id**
