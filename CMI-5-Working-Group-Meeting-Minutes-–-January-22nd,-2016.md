@@ -10,6 +10,7 @@ cmi5 Working Group Meeting Minutes – January 22nd, 2016  (DRAFT)
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
 * Art Werkenthin - RISC
+* Dennis Hall - 
 
 
 
