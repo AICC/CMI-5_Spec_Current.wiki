@@ -6,11 +6,13 @@ cmi5 Working Group Meeting Minutes – January 22nd, 2016  (DRAFT)
 * Bill McDonald - cmi5 Working Group Leader
 * Bernard Bouyt - Airbus
 * Andy Johnson – ADL
+* Jason Haag - ADL
 * Ben Clark – Rustici Software
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
 * Art Werkenthin - RISC
 * Dennis Hall - 
+* Anthony Alleri - 
 
 
 
