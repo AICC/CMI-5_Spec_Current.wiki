@@ -19,17 +19,21 @@ cmi5 Working Group Meeting Minutes – January 22nd, 2016  (DRAFT)
 
 Section "4.3 Optional JSON Values" already addresses the issue.
 
-**9.6.3.2 masteryScore**
 
-Change to add more specific level of precision:
+**Issue #358 - Should the precision of the `masteryScore` be explicit?**
+
+Change the following sections to add more specific level of precision:
+
+9.6.3.2 masteryScore
  
 > Value space:	Decimal value between 0 and 1.  With 3 decimal places of precision.
 
-**13.1.4 AU Metadata**
 
-(Issue #360 -Specify AU must be unique in course structure)
+**Issue #360 -Specify AU must be unique in course structure**
 
 Change the description of AU Id to specify that all AU Id's must be unique in a course structure
+
+13.1.4 AU Metadata
 
 > **id**
 
