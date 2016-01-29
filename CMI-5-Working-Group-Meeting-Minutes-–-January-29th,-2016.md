@@ -23,8 +23,7 @@ Jason Hagg will add a w3ID url for the XSD schema.
 The URL will be as follows:
 > https://w3id.org/xapi/profiles/cmi5/v1/CourseStructure.xsd
 
-(Where vx = Version x)  The XSD schema will be version-ed separately from the cmi5 specification yu
-
+_(Where vx = Version x)_  The XSD schema will be version-ed separately from the cmi5 specification.
 
 
 **All Previous CMI-5 Meeting Minutes**
