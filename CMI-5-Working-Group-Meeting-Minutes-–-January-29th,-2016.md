@@ -85,6 +85,7 @@ The group agreed to remove the following from  section "9.5.3 Completion"
 
 ***
 
+**Issue #382 - Session id language should just be "cmi5 defined statements" **
 
 
 
