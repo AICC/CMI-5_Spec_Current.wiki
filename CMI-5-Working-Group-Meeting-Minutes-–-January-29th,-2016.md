@@ -29,7 +29,7 @@ The URL will be as follows:
 _(Where vx = Version x)_  The XSD schema will be version-ed separately from the cmi5 specification.
 
 ***
-Issue #361 - LaunchMode captured in Launched Statement Consensus and Needing PR
+**Issue #361 - LaunchMode captured in Launched Statement Consensus and Needing PR**
 
 > 9.6.3.x Launch Mode
 
