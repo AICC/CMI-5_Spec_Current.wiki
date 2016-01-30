@@ -78,7 +78,7 @@ The group agreed to the following changes:
 
 **Issue #379 - Abandoned shouldn't indicate "completion"**
 
-Remove the following from  section "9.5.3 Completion"
+The group agreed to remove the following from  section "9.5.3 Completion"
 
 > The completion property of the result MUST be set to false for statements having the following cmi5 defined verbs:
 > * Abandoned
