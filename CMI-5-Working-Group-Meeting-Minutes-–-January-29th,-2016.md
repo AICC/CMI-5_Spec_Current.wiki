@@ -74,6 +74,8 @@ The group agreed to the following changes:
 
 > The LMS SHOULD have an editor to modify course structures. If the LMS modifies the course structure, it MUST create a new instance of the course structure with a different id.
 
+***
+
 **Issue #379 - Abandoned shouldn't indicate "completion"**
 
 Remove the following from  section "9.5.3 Completion"
@@ -81,7 +83,7 @@ Remove the following from  section "9.5.3 Completion"
 > The completion property of the result MUST be set to false for statements having the following cmi5 defined verbs:
 > * Abandoned
 
-
+***
 
 **All Previous CMI-5 Meeting Minutes**
 
