@@ -78,10 +78,6 @@ The group agreed to the following changes:
 
 Remove the following from  section "9.5.3 Completion"
 
-> The completion property of the result MUST be set to true for statements having the following cmi5 defined verbs:
-> * Completed
-> * Waived
-
 > The completion property of the result MUST be set to false for statements having the following cmi5 defined verbs:
 > * Abandoned
 
