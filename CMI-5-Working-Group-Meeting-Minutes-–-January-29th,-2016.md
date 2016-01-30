@@ -31,16 +31,16 @@ _(Where vx = Version x)_  The XSD schema will be version-ed separately from the 
 LaunchMode captured in Launched Statement Consensus and Needing PR
 #361 opened on Dec 10, 2015 by brianjmiller 
 
-9.6.3.x Launch Mode
-ID:	https://w3id.org/xapi/cmi5/context/extensions/launchmode
+> 9.6.3.x Launch Mode
+> ID:	https://w3id.org/xapi/cmi5/context/extensions/launchmode
 
-Description:	Indicates what launch mode an AU was launched with by the LMS.
-LMS Usage:	LMS MUST add launchMode to the context of a “Launched” statement. 
-AU Usage:	Not Applicable
-AU Obligation:	None
-LMS Obligation:	Required
-Data type:	String
-Value space:	Per launchMode vocabulary defined in  section10.0 xAPI State Data Model 
+> Description:	Indicates what launch mode an AU was launched with by the LMS.
+> LMS Usage:	LMS MUST add launchMode to the context of a “Launched” statement. 
+> AU Usage:	Not Applicable
+> AU Obligation:	None
+> LMS Obligation:	Required
+> Data type:	String
+> Value space:	Per launchMode vocabulary defined in  section10.0 xAPI State Data Model 
 
 
 
