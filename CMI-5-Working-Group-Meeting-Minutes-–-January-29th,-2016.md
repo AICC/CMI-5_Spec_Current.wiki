@@ -41,13 +41,13 @@ _(Where vx = Version x)_  The XSD schema will be version-ed separately from the 
 
 > **AU Usage:**	Not Applicable
 
->** AU Obligation**:	None
+> **AU Obligation**:	None
 
 > **LMS Obligation:**	Required
 
 > **Data type:**	String
 
-> Value space:	Per launchMode vocabulary defined in  section10.0 xAPI State Data Model 
+> **Value space**:	Per launchMode vocabulary defined in  section10.0 xAPI State Data Model 
 
 ***
 
