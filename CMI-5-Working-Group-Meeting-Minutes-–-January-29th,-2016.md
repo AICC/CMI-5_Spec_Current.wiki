@@ -85,9 +85,11 @@ The group agreed to remove the following from  section "9.5.3 Completion"
 
 ***
 
-**Issue #382 - Session id language should just be "cmi5 defined statements" **
+**Issue #382 - Session id language should just be "cmi5 defined statements"**
 
+Per Brian Miller's comments, the cmi5 spec effectively says the AU must include the session id in all statements that use a verb within the defined set of cmi5 verbs, as opposed to saying that the session id must be included in statements that will include the cmi5 category ("cmi5 defined" statements).
 
+The group discussed this issue but could not come to a resolution.  This issue will be further discussed at next week's meeting. 
 
 ***
 
