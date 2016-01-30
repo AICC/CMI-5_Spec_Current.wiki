@@ -60,13 +60,17 @@ The group agreed to the following changes:
 The group agreed to the following changes:
 
 > **6.1 Course Structures**
+
 > * The LMS SHOULD implement a means to create, edit, and maintain course structures.
 
 > **13.0 Course Structure Data Requirements**
+
 > **13.2 LMS Course Structure Requirements**
+
 > The LMS MAY override the following AU metadata elements at runtime:
 > * masteryScore
 > * moveOn
+
 > The LMS SHOULD have an editor to modify course structures. If the LMS modifies the course structure, it MUST create a new instance of the course structure with a different id.
 
 
