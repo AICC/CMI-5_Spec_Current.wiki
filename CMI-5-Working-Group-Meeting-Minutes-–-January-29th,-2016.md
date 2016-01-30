@@ -18,6 +18,7 @@ cmi5 Working Group Meeting Minutes – January 29th, 2016
 **Issue #345 .Zip Application Note Consensus and Needing PR**
 Bill McDonald will make pull request and add from issue text.
 
+***
 **Issue #337 Need to get ADL to host the CourseStructure.xsd Consensus and Needing PR**
 
 Jason Hagg will add a w3ID url for the XSD schema.  
@@ -27,7 +28,7 @@ The URL will be as follows:
 
 _(Where vx = Version x)_  The XSD schema will be version-ed separately from the cmi5 specification.
 
-
+***
 Issue #361 - LaunchMode captured in Launched Statement Consensus and Needing PR
 
 > 9.6.3.x Launch Mode
@@ -42,7 +43,7 @@ Issue #361 - LaunchMode captured in Launched Statement Consensus and Needing PR
 > Data type:	String
 > Value space:	Per launchMode vocabulary defined in  section10.0 xAPI State Data Model 
 
-
+***
 
 
 **All Previous CMI-5 Meeting Minutes**
