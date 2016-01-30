@@ -31,6 +31,8 @@ _(Where vx = Version x)_  The XSD schema will be version-ed separately from the 
 ***
 **Issue #361 - LaunchMode captured in Launched Statement Consensus and Needing PR**
 
+The group agreed to the following changes:
+
 > 9.6.3.x Launch Mode
 
 > **ID:**	https://w3id.org/xapi/cmi5/context/extensions/launchmode
@@ -54,6 +56,8 @@ _(Where vx = Version x)_  The XSD schema will be version-ed separately from the 
 
 
 **Issue #378 - Explicitly allow the LMS to override the "masteryScore" as defined in the course structure**
+
+The group agreed to the following changes:
 
 > **6.1 Course Structures**
 > * The LMS SHOULD implement a means to create, edit, and maintain course structures.
