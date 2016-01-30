@@ -28,10 +28,10 @@ The URL will be as follows:
 _(Where vx = Version x)_  The XSD schema will be version-ed separately from the cmi5 specification.
 
 
-LaunchMode captured in Launched Statement Consensus and Needing PR
-#361 opened on Dec 10, 2015 by brianjmiller 
+Issue #361 - LaunchMode captured in Launched Statement Consensus and Needing PR
 
 > 9.6.3.x Launch Mode
+
 > ID:	https://w3id.org/xapi/cmi5/context/extensions/launchmode
 
 > Description:	Indicates what launch mode an AU was launched with by the LMS.
