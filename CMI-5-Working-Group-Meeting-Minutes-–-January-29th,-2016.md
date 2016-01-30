@@ -53,7 +53,7 @@ _(Where vx = Version x)_  The XSD schema will be version-ed separately from the 
 
 
 
-**Issue #378 - Explicitly allow the LMS to override the "masteryScore" as defined in the course structure Further Discussion Needed**
+**Issue #378 - Explicitly allow the LMS to override the "masteryScore" as defined in the course structure**
 
 > **6.1 Course Structures**
 > * The LMS SHOULD implement a means to create, edit, and maintain course structures.
