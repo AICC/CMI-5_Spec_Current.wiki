@@ -13,6 +13,8 @@ cmi5 Working Group Meeting Minutes – January 29th, 2016
 
 **<u>Notes<u/>**
 
+***
+
 **Issue #345 .Zip Application Note Consensus and Needing PR**
 Bill McDonald will make pull request and add from issue text.
 
@@ -24,6 +26,23 @@ The URL will be as follows:
 > https://w3id.org/xapi/profiles/cmi5/v1/CourseStructure.xsd
 
 _(Where vx = Version x)_  The XSD schema will be version-ed separately from the cmi5 specification.
+
+
+LaunchMode captured in Launched Statement Consensus and Needing PR
+#361 opened on Dec 10, 2015 by brianjmiller 
+
+9.6.3.x Launch Mode
+ID:	https://w3id.org/xapi/cmi5/context/extensions/launchmode
+
+Description:	Indicates what launch mode an AU was launched with by the LMS.
+LMS Usage:	LMS MUST add launchMode to the context of a “Launched” statement. 
+AU Usage:	Not Applicable
+AU Obligation:	None
+LMS Obligation:	Required
+Data type:	String
+Value space:	Per launchMode vocabulary defined in  section10.0 xAPI State Data Model 
+
+
 
 
 **All Previous CMI-5 Meeting Minutes**
