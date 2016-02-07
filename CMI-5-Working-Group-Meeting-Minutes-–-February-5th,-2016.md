@@ -1,0 +1,29 @@
+cmi5 Working Group Meeting Minutes – February 5th, 2016
+
+**<u>Attendees</u>**
+
+* Bill McDonald - cmi5 Working Group Leader
+* Benard Bouyt - Airbus
+* Ray Lowery - Pratt & Whitney
+* Andy Johnson – ADL
+* Jason Haag - ADL
+* Ben Clark – Rustici Software
+* Brian Miller – Rustici Software
+* Christopher Thompson - 
+* Mike Kennedy -
+
+
+ 
+
+**<u>Notes<u/>**
+
+***
+
+
+**All Previous CMI-5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:**
+
+https://github.com/AICC
