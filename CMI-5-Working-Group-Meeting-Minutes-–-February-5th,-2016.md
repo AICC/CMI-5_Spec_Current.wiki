@@ -14,14 +14,16 @@ cmi5 Working Group Meeting Minutes – February 5th, 2016
 
 
 
-
 **<u>Notes<u/>**
 
 **Issue #358 - Should the precision of the 'masteryScore" be explicit?**
 
 To address this issue the group agreed on the following language is section 13.1.4 AU Metadata (masteryScore):
 
-> 0 to 1 (inclusive) with up to 4 decimal places of precision  
+
+> **Usage:**
+> ...
+> The "masteryScore" is a scaled, decimal value between 0 to 1 (inclusive) with up to 4 decimal places of precision  
 
 and in section 10.0 xAPI State Data Model (masteryScore): 
 
