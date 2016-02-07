@@ -17,7 +17,7 @@ cmi5 Working Group Meeting Minutes – February 5th, 2016
 
 **<u>Notes<u/>**
 
-**Issue #358 - Should the precision of the `masteryScore` be explicit? **
+**Issue #358 - Should the precision of the 'masteryScore" be explicit?**
 
 To address this issue the group agreed on the following language is section 13.1.4 AU Metadata (masteryScore):
 
@@ -28,9 +28,9 @@ and in section 10.0 xAPI State Data Model (masteryScore):
 > **Value Space:** Decimal value between 0 to 1 (inclusive) with up to 4 decimal places of precision 
 
  
+**Issue #382 - Session id language should just be "cmi5 defined statements"**
 
-
- 
+After some discussion, the group agreed to change  Section 9.6.3.1 to specify that "cmi5 defined" and "cmi5 allowed" must have a session id.  (as follows)
 
 
 > **9.6.3.1 session ID**
@@ -45,11 +45,11 @@ and in section 10.0 xAPI State Data Model (masteryScore):
 
 > **AU Obligation:** Required
 
-
+In addition, the group agreed to clarify usage of content templates as follows:
 
 > **9.6 Context**
 
-> All statements with cmi5 defined verbs MUST contain a context that includes all objects/values as by the context template (section 10) as defined in this section. The AU may not provide additional objects.
+> All statements with cmi5 defined verbs MUST contain a context that includes all objects/values as by the context template (section 10) as defined in this section. The AU MAY provide additional objects.
 
 
 ***
