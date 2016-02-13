@@ -42,8 +42,8 @@ This new attribute would be added to the "<Course>" element if the course struct
 This is the same method as proposal #1 except that the existing "id" attributes would retain their original values and the "Changed ID" attributed would added to the "<course>" element and the "<au>"elements that changed.  The "Changed ID" would also be based on a "hash" algorithm.
 
 Both proposals would need additional considerations:
- #1 - Is this optional or required ? (A SHOULD or MUST) ?
- #2 - Do the "additional ID's" for AU's need to be transmitted in cmi5 statements ?
+1. Is this an optional or required feature ? (A SHOULD or MUST) ?
+1. Do the "additional ID's" for AU's need to be transmitted in cmi5 statements ?
 
 This discussion will continue next week
 
