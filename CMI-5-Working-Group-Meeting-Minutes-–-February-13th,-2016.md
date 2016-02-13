@@ -33,7 +33,7 @@ The following change management scenarios were discussed:
 
 Some in the group believed that AU content (media) changes were out of scope for cmi5 as the cmi5 course structure is not intended to be a "manifest" like in SCORM and the course structure will often not include a ZIP file with media.
 
-AU Definition changes (including launch parameters, etc) and (Non AU definition) Course structure changes with seen as the most likely candidates for some kind of ID management.  The following proposals were made for dealing with the associated ID's for such changes.
+AU Definition changes (including launch parameters, etc) and (Non AU definition) Course structure changes with seen as the most likely candidates for some kind of ID related (change) management.  The following proposals were made for dealing with the associated ID's for such changes.
 
 **Proposal #1 - Add an "Original ID" Attribute**.
 This new attribute would be added to the "<Course>" element if the course structure changed at all.  This attribute would contain the course ID as it was originally imported.  The new ID value (for the existing "id" attribute) would be set to a a "hashed" value based on the contents of the course structure.  The same method would be used for individual AU definitions if they changed within the course structure as well.
