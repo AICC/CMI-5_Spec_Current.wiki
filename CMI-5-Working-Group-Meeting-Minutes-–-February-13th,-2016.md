@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – February 13th, 2016
 * Christopher Thompson - Medcom Inc
 * Henry Ryng - InXSOL
 * David Pesce - Exputo
-* Dennis Hall - 
+* Dennis Hall - Learning-Templates.com
 
 
 **<u>Notes<u/>**
