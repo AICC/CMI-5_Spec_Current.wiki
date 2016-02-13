@@ -17,10 +17,11 @@ cmi5 Working Group Meeting Minutes – February 13th, 2016
 
 **Issue #378 - Explicitly allow the LMS to override the "masteryScore" as defined in the course structure**
 
-The group discussed this issue at length.  See the following Issue discussion thread for background:
+The group discussed this issue at length as it raises significant questions about the scope of cmi5 and the level of interoperability expected. See the following Issue discussion thread for background:
 https://github.com/AICC/CMI-5_Spec_Current/issues/378
 
-This is issue began as a question on whether the "masteryScore" could be overridden by the LMS administration (i.e. a course edit after import) and then evolved into a discussion over how activity (AU) ID's and course ID's are managed.  This is particularly important and the ID's are supposed to be globally unique for LRS records management.
+
+This issue began as a question on whether the "masteryScore" could be overridden by the LMS administration (i.e. a course edit after import) and then evolved into a discussion over how activity (AU) ID's and course ID's are managed.  This is particularly important and the ID's are supposed to be globally unique for LRS records management.  It is expected by many that xAPI Activity ID's are supposed to be meaningful identifiers on a global scale for learning credentials that maybe transferred between different companies, schools, etc. 
 
 The following change management scenarios were discussed:
 * AU Content (Media) Changes
@@ -37,8 +38,14 @@ AU Definition changes (including launch parameters, etc) and (Non AU definition)
 **Proposal #1 - Add an "Original ID" Attribute**.
 This new attribute would be added to the "<Course>" element if the course structure changed at all.  This attribute would contain the course ID as it was originally imported.  The new ID value (for the existing "id" attribute) would be set to a a "hashed" value based on the contents of the course structure.  The same method would be used for individual AU definitions if they changed within the course structure as well.
 
-**Proposal #2 - Add an "Changed ID" Attribute**.
+**Proposal #2 - Add a "Changed ID" Attribute**.
 This is the same method as proposal #1 except that the existing "id" attributes would retain their original values and the "Changed ID" attributed would added to the "<course>" element and the "<au>"elements that changed.  The "Changed ID" would also be based on a "hash" algorithm.
+
+Both proposals would need additional considerations:
+ #1 - Is this optional or required ? (A SHOULD or MUST) ?
+ #2 - Do the "additional ID's" for AU's need to be transmitted in cmi5 statements ?
+
+This discussion will continue next week
 
 
 **All Previous CMI-5 Meeting Minutes**
