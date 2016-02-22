@@ -29,7 +29,7 @@ The group did discuss a possible scheme for implementing some kind of activity I
 
 While the group did discuss possibilities, it was determined that defining a specific means to do this should be tabled until other potential xAPI stakeholders/experts could comment on whether the capability is worth the effort.  (Since Concerns were raised were raised on both sides of the issue.)
 
-Members of the cmi5 working group will survey the xAPI community to determine if there is a level of interest in version management of activity ID's based on course structure changes.  If this feature is found to be truly necessary, the group will resume specifying a mechanism.  Meanwhile, the group will continue to focus on resolving outstanding issues.
+Members of the cmi5 working group will survey the xAPI community to determine if there is a level of interest in version management of activity ID's based on course structure changes.  If this feature is found to be truly necessary, the group will resume specifying a mechanism.  Until then, the group will focus on resolving the other existing issues.
 
 **All Previous CMI-5 Meeting Minutes**
 
