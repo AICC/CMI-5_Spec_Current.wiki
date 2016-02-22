@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – February 13th, 2016
+cmi5 Working Group Meeting Minutes – February 12th, 2016
 
 **<u>Attendees</u>**
 
