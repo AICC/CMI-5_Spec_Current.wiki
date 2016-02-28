@@ -37,7 +37,7 @@ The group agreed to change section "9.6 Content" as follows to add masterScore a
    }
 ```
 
-Issue #392 - "Waived" uses session language what does that look like? 
+**Issue #392 - "Waived" uses session language what does that look like?** 
 
 The group agreed to Section 9.3.7 Waived as follows:
 
