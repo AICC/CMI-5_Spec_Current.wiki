@@ -16,6 +16,14 @@ cmi5 Working Group Meeting Minutes – February 26th, 2016
 
 **<u>Notes<u/>**
 
+**Release Focus**
+
+There was a general concern raised that there are too many functional changes being proposed for the "Quartz" cmi5 release (which supposed to be first formal release of cmi5).  The group agreed to focus the next set of edits on existing issues, errata, and clarifying language in order to facilitate a more rapid release of Quartz. 
+
+**Issue #378 - Explicitly allow the LMS to override the "masteryScore" as defined in the course structure**
+
+The group agreed to continue to table this issue as is it has significant scope implications.  
+
 **Issue #388 - masteryScore is missing from example json in 9.6**
 
 The group agreed to change section "9.6 Content" as follows to add masterScore and launchMode the JSON example:
