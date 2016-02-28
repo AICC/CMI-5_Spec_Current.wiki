@@ -8,7 +8,6 @@ cmi5 Working Group Meeting Minutes – February 26th, 2016
 * Mike Kennedy - Workday
 * Christopher Thompson - Medcom Inc
 * Patrick Selby - LexisNexus
-* Dennis Hall - Learning-Templates.com
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
 * Henry Ryng - inXsol
