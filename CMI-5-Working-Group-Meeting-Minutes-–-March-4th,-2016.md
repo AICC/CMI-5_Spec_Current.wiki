@@ -7,7 +7,7 @@ cmi5 Working Group Meeting Minutes – March 4th, 2016
 * Ray Lowery - Pratt & Whitney
 * Bernard Bouyt - Aribus
 * David Pesce - Exputo
-* Dennis Hall - 
+* Dennis Hall - Learning-Templates.com 
 * Ron Farshler - Desire 2 Learn
 
 **<u>Notes<u/>**
