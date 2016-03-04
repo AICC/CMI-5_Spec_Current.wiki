@@ -1,7 +1,7 @@
 cmi5 Working Group Meeting Minutes – March 4th, 2016
 
 **<u>Attendees</u>**
-* Andy Johnson - ADL
+* Andy Johnson - ADL (acting cmi5 working group leader)
 * Art Werkenthin - RISC
 * Brian Miller - Rustici Software
 * Ray Lowery - Pratt & Whitney
