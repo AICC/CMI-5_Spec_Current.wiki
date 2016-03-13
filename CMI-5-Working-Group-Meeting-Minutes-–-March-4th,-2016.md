@@ -5,7 +5,7 @@ cmi5 Working Group Meeting Minutes – March 4th, 2016
 * Art Werkenthin - RISC
 * Brian Miller - Rustici Software
 * Ray Lowery - Pratt & Whitney
-* Bernard Bouyt - Aribus
+* Bernard Bouyt - Airbus
 * David Pesce - Exputo
 * Dennis Hall - Learning-Templates.com 
 * Ron Farshler - Desire 2 Learn
