@@ -19,6 +19,18 @@ cmi5 Working Group Meeting Minutes – March 11th, 2016
 
 **Issue #389 - Meaning of progress when it differs between statements**
 
+The group agreed to refine progress description as follows:
+
+> **9.5.5.1 progress**
+>
+> **AU Obligation:** Optional. AU SHOULD NOT set a progress value if in a Completed statement or if it has previously issued a Completed statement for the AU in the current registration.
+
+9.3.3 Completed
+
+ADD the following to description:
+
+The use of the Completed verb indicates progress 100%.
+
 **Issue #390 - Can score be sent in multiple statements? If so, what does that mean?**
 
 Per March 11 meeting, score usage is covered in the following section :
