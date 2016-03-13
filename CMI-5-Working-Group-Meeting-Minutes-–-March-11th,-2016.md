@@ -17,7 +17,19 @@ cmi5 Working Group Meeting Minutes – March 11th, 2016
 
 **<u>Notes<u/>**
 
+**Issue #389 - Meaning of progress when it differs between statements**
 
+**Issue #390 - Can score be sent in multiple statements? If so, what does that mean?**
+
+Per March 11 meeting, score usage is covered in the following section :
+
+> 9.5 Result
+>
+> Result may be present in a statement depending on the cmi5 verb used. A "cmi5 defined" statement MUST NOT use result properties not specified for that particular verb except in the case of result extensions.
+
+(and only Passed and Failed cmi-5 defined verbs can use it. cmi-5 allowed statements can also use score). The other issue with the progress extension is resolved.  The group agreed that this issue is closed.
+
+**Issue #394 - Is "Satisfied" recorded for AU's with a "NotApplicable" "moveOn"?**
 
 **All Previous CMI-5 Meeting Minutes**
 
