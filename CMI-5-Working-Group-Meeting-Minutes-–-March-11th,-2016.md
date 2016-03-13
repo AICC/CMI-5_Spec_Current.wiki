@@ -25,11 +25,11 @@ The group agreed to refine progress description as follows:
 >
 > **AU Obligation:** Optional. AU SHOULD NOT set a progress value if in a Completed statement or if it has previously issued a Completed statement for the AU in the current registration.
 
-9.3.3 Completed
 
-ADD the following to description:
 
-The use of the Completed verb indicates progress 100%.
+ADD the following to description in section **9.3.3 Completed** :
+
+> The use of the Completed verb indicates progress 100%.
 
 **Issue #390 - Can score be sent in multiple statements? If so, what does that mean?**
 
