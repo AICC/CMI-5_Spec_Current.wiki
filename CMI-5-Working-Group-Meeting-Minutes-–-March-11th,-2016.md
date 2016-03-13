@@ -7,7 +7,7 @@ cmi5 Working Group Meeting Minutes – March 11th, 2016
 * Brian Miller - Rustici Software
 * Ben Clark - Rustici Software
 * Ray Lowery - Pratt & Whitney
-* Bernard Bouyt - Aribus
+* Bernard Bouyt - Airbus
 * David Pesce - Exputo
 * Anthony Altieri - American Red Cross
 * Christopher Thompson - Medcom Inc
