@@ -43,6 +43,8 @@ Per March 11 meeting, score usage is covered in the following section :
 
 **Issue #394 - Is "Satisfied" recorded for AU's with a "NotApplicable" "moveOn"?**
 
+The group determined that the real questions regarding this issue is "what events trigger the LMS to evaluate the MoveOn rules ?" This will require further discussion to clarify _**MoveOn**_ usage in the specification.
+
 **All Previous CMI-5 Meeting Minutes**
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
