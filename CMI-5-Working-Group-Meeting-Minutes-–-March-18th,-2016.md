@@ -10,7 +10,8 @@ cmi5 Working Group Meeting Minutes – March 18th, 2016
 * David Pesce - Exputo
 * Christopher Thompson - Medcom Inc
 * Mike Kennedy - Workday
-* Henry Ryng - InXsol 
+* Henry Ryng - InXsol
+* Andrew McGarrity - Thrivist 
 
 
 **<u>Notes<u/>**
