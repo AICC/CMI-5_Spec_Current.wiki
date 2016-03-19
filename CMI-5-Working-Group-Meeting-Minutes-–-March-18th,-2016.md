@@ -29,6 +29,8 @@ The rationale being that the LMS will manage the Activity ID generation, but the
 
 As a result of this decision, the cmi5 specification will change as follows:
 
+***
+
 **8.1 Launch Method**
 
 _activityId_
@@ -82,6 +84,50 @@ _Sample JSON:_
 >
 > **Value space:**	string value
 
+
+**10.0 xAPI State Data Model**
+
+_Sample JSON_
+
+```Javascript
+{
+  "contextTemplate": {
+    "extensions": {
+      "https://w3id.org/xapi/cmi5/context/extensions/sessionid":"<The LMS generated session ID value>",
+      "https://w3id.org/xapi/cmi5/context/extensions/publisherid":"<The unaltered value of the AU’s id from the course structure>"
+    }
+  },
+  "launchMode": "<launchMode value>",
+  "launchParameters": "<launch parameters from Course Structure>",
+  "masteryScore": "<masteryScore from the Course Structure>",
+  "moveOn": "<moveOn value from the Course Structure>",
+  "returnURL": "<URL value>",
+  "entitlementKey": {
+    "courseStructure": "<Entitlement data or key from Course Structure>",
+    "alternate": "<alternateEntitlementKey>"
+  }
+}
+
+```
+ 
+
+> **contextTemplate**
+>
+> **Description:**	Context template for the AU being launched.
+>
+> **LMS Required:**	Yes
+>
+> **AU Required:**	Yes
+>
+> **LMS Usage:**	LMS MUST include a "contextTemplate" object and MUST place all of the following values in that object's “extensions”:
+>   1. The value for session id placed in the element "https://w3id.org/xapi/cmi5/results/extensions/session"
+>   2. The unaltered value of the AU’s id from the course structure (see 13.1.4 AU Metadata) placed in the element: "https://w3id.org/xapi/cmi5/results/extensions/publisherid"
+
+> The LMS MAY place additional values in the "contextTemplate".
+
+> **AU Usage:**	AU MUST get the contextTemplate value from the "LMS.LaunchData" state document. The AU MUST NOT modify or delete the "LMS.LaunchData" state document. The AU MUST use the contextTemplate as a template for the context property in all xAPI statements it records to the LMS. While the AU may include additional values in the context object of such statements, it MUST NOT overwrite any values provided in the contextTemplate. 
+
+> **Data Type:**	JSON context object as defined in xAPI specification.
 
 
 
