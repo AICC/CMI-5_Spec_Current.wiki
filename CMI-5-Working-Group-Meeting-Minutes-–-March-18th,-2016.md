@@ -43,6 +43,26 @@ _activityId_
 > **Value space:** IRI (as defined in the cmi5 Course Structure Section 13.1.4 - AU Metadata)
 
  
+**9.6 Context**
+
+_Sample JSON:_
+```Javascript
+   "context": {
+     "registration": "<registration value provided by LMS>",
+     "contextActivities": {
+        "category": {[
+          {"id": "https://w3id.org/xapi/cmi5/context/categories/moveon"},
+          {"id": "https://w3id.org/xapi/cmi5/context/categories/cmi5"}
+        ]}
+     },
+     "extensions" {
+       "https://w3id.org/xapi/cmi5/context/extensions/sessionid":"<the value of session ID provided by the LMS>",
+       "https://w3id.org/xapi/cmi5/context/extensions/publisherid":"<the unaltered value of the AU’s id from the course structure>"
+       "https://w3id.org/xapi/cmi5/context/extensions/masteryScore": 0.50,
+       "https://w3id.org/xapi/cmi5/context/extensions/launchMode" : "Normal"
+      }
+   }
+```
 
 
 
