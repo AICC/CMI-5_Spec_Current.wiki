@@ -64,6 +64,24 @@ _Sample JSON:_
    }
 ```
 
+**9.6.3.4 publisher ID**
+
+**ID:**	https://w3id.org/xapi/cmi5/context/extensions/publisherid
+
+> **Description:**	Used to identify the AU using the publisher’s original activity id from the course structure. (See Section 13.1.4 AU Metadata – id).  
+>
+> **LMS Usage**:	The LMS MUST record the publisher ID in the State API (See Section 10) prior to launching an AU. The LMS MUST also provide the publisher ID in the context as an extension for all "cmi5 defined" and "cmi5 allowed" statements it makes directly in the LRS.
+>
+> **AU Usage:**	An AU MUST include the publisher ID provided by the LMS in the context as an extension for all "cmi5 defined" and "cmi5 allowed" statements it makes directly in the LRS.
+>
+> **AU Obligation:**	Required
+>
+> **LMS Obligation:**	Required
+>
+> **Data type:**	String (URL-encoded)
+>
+> **Value space:**	string value
+
 
 
 
