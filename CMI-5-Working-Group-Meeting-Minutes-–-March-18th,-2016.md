@@ -41,7 +41,9 @@ _activityId_
 > The LMS MUST use the same generated actvitityId on all subsequent launches (for the same AU) within the same registration.  The LMS SHOULD use the same generated actvitityId (for the same AU) for all registrations. 
 >
 > **AU Usage:**	The AU MUST get the activityId value from the query string. The AU MUST use the activityId value in API calls that require an "activity id" when sending xAPI requests.
+>
 > **Data type**:	String (URL-encoded)
+>
 > **Value space:** IRI (as defined in the cmi5 Course Structure Section 13.1.4 - AU Metadata)
 
  
