@@ -33,6 +33,9 @@ A pull request was generated and applied. This issue is closed.
 
 **Issue #394 - Is "Satisfied" recorded for AU's with a "NotApplicable" "moveOn"?**
 
+Per the March 11 Meeting the the group determined that the real questions is "what events trigger the LMS to evaluate the MoveOn rules ?" During this meeting the group determined that the primary issue was determine what event(s) should trigger the LMS to evaluate course structure "moveOn" rules.  For AU's with the moveOn property set to "not applicable", it was determined that the LMS MUST evaluate the moveOn rules and issue "Satisfied" statements.
+
+The following language was proposed and agreed to:
 
 > **9.6.1 registration**
 >
