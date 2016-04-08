@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – April 8th, 2016
 * David Delgado - Incaem
 * Patrick Selby - LexisNexis
 * David Pesce - Exputo
-* Christopher Thompson - 
+* Christopher Thompson - Medcom Inc
 
 **<u>Notes<u/>**
 
