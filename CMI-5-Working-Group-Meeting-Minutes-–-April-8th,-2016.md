@@ -41,12 +41,6 @@ The group agreed to remove the following objective from the example in section *
   </objectives>
 ```
 
-**cmi5 "Quartz" specification Release Schedule**
-
-The group agreed to target the following dates for cmi5 "quartz" release:
-* **Issue Freeze - May 1st, 2016** - No more new issues will be worked on for cmi5 "quartz" specification changes after this date.
-* **cmi5 "Quartz" spec release - June (1-8)** - Release announcement to coincide with June 8th xAPI camp in Austin
-
 **Issue #408 - Define Activity Type for Blocks and Course Structure**
 The group agreed that for "Satisfied" statements that the LMS writes to the the LRS, the LMS must include an Activity Type.  The group decided to define cmi5 specific activity types in this case rather than using the existing (generic) ADL defined activity types due to the unique nature of cmi5 blocks and potential confusion of content aggregation.  And activity type for "cmi5Block" and "cmi5Course" will be defined with IRI's.  Jason Haag (ADL) will be contacted to arrange for the creation of the IRI's.
 
