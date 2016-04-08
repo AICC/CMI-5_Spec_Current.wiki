@@ -17,12 +17,31 @@ cmi5 Working Group Meeting Minutes – April 8th, 2016
 
 **<u>Notes<u/>**
 
-**Issue #424 Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
+**Issue #410 - Complex course structure example has blank objective**
+
+The group agreed to remove the following objective from the example in section **15.2 Complex** as it is missing data for some elements and is not referenced elsewhere in the course structure.
+```
+    <objective id="http://courses.example.edu/identifiers/objectives/">
+      <title>
+        <langstring></langstring>
+      </title>
+      <description>
+        <langstring></langstring>
+      </description>
+    </objective>
+  </objectives>
+```
+
+**Issue #408 - Define Activity Type for Blocks and Course Structure**
+The group agreed that for "Satisfied" statements that the LMS writes to the the LRS, the LMS must include an Activity Type.  The group decided to define cmi5 specific activity types in this case rather than using the existing (generic) ADL defined activity types due to the unique nature of cmi5 blocks and potential confusion of content aggregation.  And activity type for "cmi5Block" and "cmi5Course" will be defined with IRI's.  Jason Haag (ADL) will be contacted to arrange for the creation of the IRI's.
 
 **Issue #425 - AU May refuse to issue passed or completed when course structure is changed**
-Pull Request Still Pending
 
-**Issue #408 - Define Activity Type for Blocks and Course Structure #408
+Pull Request Still Pending (from Brian Miller)
+
+**Issue #424 Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
+
+
 
 **cmi5 "Quartz" specification Release Schedule**
 
