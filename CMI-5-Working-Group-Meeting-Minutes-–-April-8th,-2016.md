@@ -37,11 +37,9 @@ The group agreed that for "Satisfied" statements that the LMS writes to the the 
 
 **Issue #425 - AU May refuse to issue passed or completed when course structure is changed**
 
-Pull Request Still Pending (from Brian Miller)
 
 **Issue #424 Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
-
-
+Pull Request Still Pending (from Brian Miller)
 
 **cmi5 "Quartz" specification Release Schedule**
 
