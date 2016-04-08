@@ -22,9 +22,13 @@ cmi5 Working Group Meeting Minutes – April 8th, 2016
 **Issue #425 - AU May refuse to issue passed or completed when course structure is changed**
 Pull Request Still Pending
 
+**Issue #408 - Define Activity Type for Blocks and Course Structure #408
 
-Issue Freeze - May 1st, 2016
-cmi5 "Quartz" spec release - June (1-8) Release announcement to coincide with June 8th xAPI camp in Austin
+**cmi5 "Quartz" specification Release Schedule**
+
+The group agreed to target the following dates for cmi5 "quartz" release:
+* **Issue Freeze - May 1st, 2016** - No more new issues will be worked on for cmi5 "quartz" specification changes after this date.
+* **cmi5 "Quartz" spec release - June (1-8)** - Release announcement to coincide with June 8th xAPI camp in Austin
 
 **All Previous CMI-5 Meeting Minutes**
 
