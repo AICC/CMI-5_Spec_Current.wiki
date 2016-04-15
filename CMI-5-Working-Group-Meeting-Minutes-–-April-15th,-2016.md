@@ -27,10 +27,18 @@ The group agreed to change section 9.3.9 as follows:
 >
 > The LMS SHOULD NOT issue multiple statements with "Satisfied" for the same AU within a given AU session or course registration for a given learner.
 
-**Issue #432 - Multiple Passed/Failed, Completed within a Registration for an AU and MoveOn**
-After much discussion, the group agreed to resolve this issue as follows:
- 
+This issue was corrected and merged immediately following the meeting.
 
+**Issue #432 - Multiple Passed/Failed, Completed within a Registration for an AU and MoveOn**
+
+After much discussion, the group agreed to resolve this issue in the following manner.
+
+(All specification language for the following will have the "MUST" compliance level) : 
+
+1. Passed & completed are Registration specific. (only one completed & passed statement per registration is allowed)
+1. Failed is session specific (because its up to the LMS to determine how many times you can fail)
+1. (AU) Failed Statements not allowed after Passed (with the same registration)
+1. AU Violations are either Rejected or Voided by the LMS.
 
 ***
 
