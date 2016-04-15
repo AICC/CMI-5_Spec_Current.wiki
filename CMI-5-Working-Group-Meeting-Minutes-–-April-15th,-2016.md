@@ -37,8 +37,8 @@ After much discussion, the group agreed to resolve this issue in the following m
 
 1. Passed & completed are Registration specific. (only one completed & passed statement per registration is allowed)
 1. Failed is session specific (only one failed statement per session)
-1. (AU) Failed Statements not allowed after Passed (with the same registration)
-1. AU Violations are either Rejected or Voided by the LMS.
+1. Failed Statements not allowed after a Passed statement is issued (within the same registration)
+1. AU Violations of these rules are either Rejected or Voided by the LMS.
 
 ***
 
