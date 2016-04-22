@@ -56,7 +56,9 @@ The group agreed to remove 9.4,1, 9.4.2, and change 9.4 as follows:
 
 Pull Request issued and merged - Issue Closed
 
+**Issue #440 - launchParameters Data Type/Value Space should be "String"***
 
+Data Type set to "String".  Pull Request issued and merged - Issue Closed
 
 
 **All Previous CMI-5 Meeting Minutes**
