@@ -54,7 +54,7 @@ The group agreed to remove 9.4,1, 9.4.2, and change 9.4 as follows:
 
 **Issue #435 - Section 9.4.1 should use "cmi5 defined statements" rather than "cmi5 verbs" #435**
 
-Closed
+Pull Request issued and merged - Issue Closed
 
 
 
