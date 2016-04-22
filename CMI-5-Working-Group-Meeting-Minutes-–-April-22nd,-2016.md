@@ -25,7 +25,7 @@ The group reaffirmed its commitment to the issue April 30 freeze and June 1 rele
 
 **Issue #439 - 9.6 Context Sample JSON isn't possible**
 
-Remove examples (JSON and State API). Create an examples (or "best practices") document for the cmi5 repo.  Include a simple sample course structure with different sessions scenarios per AU with a complete set of statements for each session type/scenario:
+As a result of the discussion around this issue, the group agreed to remove all examples (JSON and State API) from the cmi5 specification.  The group agreed to create separate examples (or "best practices") document for the cmi5 repo for developers.  This document will include a simple sample course structure with a complete set of statements for each of the following session types/scenarios:
 
 * Sample statements for Launched, Terminated Session
 * Launched, Abandoned Session
@@ -36,7 +36,7 @@ Remove examples (JSON and State API). Create an examples (or "best practices") d
 
 The examples document will also:
 * Show associated StateAPI document examples
-* Show statement examples in sequence
+* Show statement examples in sequence based on AU's launched from the sample course structure
 
 
 **Issue #434 - Section 9.4 the Object of a Satisfied statement is not the AU**
