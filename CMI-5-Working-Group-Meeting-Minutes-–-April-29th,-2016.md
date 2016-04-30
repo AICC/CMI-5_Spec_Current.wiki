@@ -3,8 +3,9 @@ cmi5 Working Group Meeting Minutes – April 29th, 2016
 **<u>Attendees</u>**
 * Bill McDonald - cmi5 working group leader
 * Bernard Bouyt - Airbus
-* David Delgado - 
+* David Delgado - Incaem
 * Andy Johnson - ADL
+* Jason Haag - ADL
 * Art Werkenthin - RISC
 * Ben Clark - Rustici Software
 * Brian Miller - Rustici Software
@@ -12,7 +13,6 @@ cmi5 Working Group Meeting Minutes – April 29th, 2016
 * Ray Lowery - Pratt & Whitney
 * Henry Ryng - inXsol
 * David Pesce - Exputo
-* Patrick Selby - LexisNexis
 * Christopher Thompson - Medcom Inc
 * Mike Kennedy - Workday
 
