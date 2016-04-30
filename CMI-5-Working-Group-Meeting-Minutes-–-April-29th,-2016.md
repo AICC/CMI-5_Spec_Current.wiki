@@ -41,7 +41,7 @@ The group agreed to change the following section:
 >
 > Default Value:"AnyWindow"
 
-** Issue  #443 - Satisfied session id in case of NotApplicable moveOn**
+**Issue  #443 - Satisfied session id in case of NotApplicable moveOn**
 
 The group agreed to make the following changes, but still had some unresolved issues.  The concern over whether this is clear enough to indicate that the LMS is using a session id from an AU launch that triggered satisfied statements.
 
