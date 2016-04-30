@@ -54,6 +54,13 @@ Ben Clark agreed to follow-up additional comments on this issue.
 >
 > For all Satisfied statements triggered outside of an AU launch session, the LMS MUST generate a unique session id and use it for all of those statements.
 
+**Issue #408 - Define Activity Type for Blocks and Course Structure**
+
+This issue will be resolved pending the creation of the following activity type ids (by Jason Haag - ADL):
+
+* https://w3id.org/xapi/cmi5/activitytype/block
+* https://w3id.org/xapi/cmi5/activitytype/course
+
 
 **All Previous CMI-5 Meeting Minutes**
 
