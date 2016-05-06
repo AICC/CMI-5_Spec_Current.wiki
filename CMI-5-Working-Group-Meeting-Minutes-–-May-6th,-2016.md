@@ -12,8 +12,33 @@ cmi5 Working Group Meeting Minutes – May 6th, 2016
 * Patrick Selby - LexisNexis
 * Giovanni Sorrentino - E-CO e-Learning Studio
 
-
 **<u>Notes<u/>**
+
+**Issue #447 - Launch URL should be recorded in Launched statement**
+
+The group agreed that the LMS should record the URL used to launch an AU in the launched statement
+
+> **9.6.3 Extensions**
+> **9.6.3.4 launchURL**
+
+> **ID**: https://w3id.org/xapi/cmi5/context/extensions/launchURL
+
+> **Description:** Indicates the URL that was used to launch the AU by the LMS
+
+> **LMS Usage:** LMS Must write the URL used launch the AU in context Extensions of the Launched Statement.
+
+> **AU Usage:** Not Applicable
+
+> **AU Obligation:** None
+
+> **LMS Obligation:** Required
+
+> **Data type:** string
+
+> **Value space:** URL
+
+> **Sample value:** "xxx.com?name=value...."
+
 
 **All Previous CMI-5 Meeting Minutes**
 
