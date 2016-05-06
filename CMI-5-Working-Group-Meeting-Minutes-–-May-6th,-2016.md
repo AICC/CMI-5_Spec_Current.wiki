@@ -16,9 +16,10 @@ cmi5 Working Group Meeting Minutes – May 6th, 2016
 
 **Issue #447 - Launch URL should be recorded in Launched statement**
 
-The group agreed that the LMS should record the URL used to launch an AU in the launched statement
+The group agreed that the LMS should record the URL used to launch an AU in the launched statement. The sections will be changed as follows:
 
 > **9.6.3 Extensions**
+
 > **9.6.3.4 launchURL**
 
 > **ID**: https://w3id.org/xapi/cmi5/context/extensions/launchURL
