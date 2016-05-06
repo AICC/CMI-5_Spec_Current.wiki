@@ -33,6 +33,12 @@ The Group agreed to following changes to resolve this issue:
 
 **Issue #425 - AU May refuse to issue passed or completed when course structure is changed**
 
+The Group agreed to following changes to resolve this issue:
+
+> **10.0 xAPI State Data Model**
+> **AU Usage:**
+
+> If the AU issues "Passed" or "Failed" statements they MUST be based on the "masteryScore" provided. (See Sections 9.3.6 and 9.3.7).
 
 
 **Issue #447 - Launch URL should be recorded in Launched statement**
