@@ -15,6 +15,14 @@ cmi5 Working Group Meeting Minutes – May 6th, 2016
 **<u>Notes<u/>**
 
 
+
+**cmi5 Release Announcement - Austin, TX – June 8, 2016.**
+
+Currently, the cmi5 working group plans to make the formal announcement of the cmi5 "quartz" release at xAPI Camp  
+(Colocated with FocusOn Learning) Austin, TX – June 8, 2016.  
+
+The host of xAPI camp has tentatively agreed to allow cmi5 working group members to attended gratis for the announcement presentation. 
+
 **Issue #424 - Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
 
 The Group agreed to following changes to resolve this issue:
