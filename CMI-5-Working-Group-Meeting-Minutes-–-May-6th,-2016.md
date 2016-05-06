@@ -73,3 +73,5 @@ The group agreed that the LMS should record the URL used to launch an AU in the 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
 **CMI-5 on GitHub:**
+
+https://github.com/AICC/CMI-5_Spec_Current
