@@ -15,7 +15,6 @@ cmi5 Working Group Meeting Minutes – May 6th, 2016
 
 **<u>Notes<u/>**
 
-
 **All Previous CMI-5 Meeting Minutes**
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
