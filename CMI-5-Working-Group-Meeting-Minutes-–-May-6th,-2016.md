@@ -14,6 +14,27 @@ cmi5 Working Group Meeting Minutes – May 6th, 2016
 
 **<u>Notes<u/>**
 
+
+**Issue #424 - Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
+
+The Group agreed to following changes to resolve this issue:
+
+> **10.0 xAPI State Data Model**
+
+> **masteryScore**
+
+> **LMS Usage:** If a "masteryScore" is present in the course structure the LMS must provide a masteryScore in the state API document. The masteryScore value written in the State API Document MAY change (e.g. based on administrative rules defined by the LMS.)
+> moveOn
+
+> **LMS Usage:** The LMS must provide a moveOn value in the state API document. The moveOn value written in the State API Document MAY change (e.g. based on administrative rules defined by the LMS.)
+> launchParameters
+
+> **LMS Usage:** The LMS must provide a launchParameters value in the state API document. The launchParameters value written in the State API Document MAY change (e.g. based on content vendor options that may be used by the LMS admin users.)
+
+**Issue #425 - AU May refuse to issue passed or completed when course structure is changed**
+
+
+
 **Issue #447 - Launch URL should be recorded in Launched statement**
 
 The group agreed that the LMS should record the URL used to launch an AU in the launched statement. The sections will be changed as follows:
