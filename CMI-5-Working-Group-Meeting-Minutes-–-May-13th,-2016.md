@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – May 13th, 2016
 * Dennis Hall - eLearning Templates
 * Henry Ryng - inXsol
 * Giovanni Sorrentino - E-CO e-Learning Studio
-* Christopher Thompson - 
+* Christopher Thompson - Medcom Inc
 
 **<u>Notes<u/>**
 
