@@ -35,10 +35,12 @@ Per May 20th Meeting,  Will add the following to pull request #470 to resolve ou
 
 
 > **launchParameters**
+>
 > **LMS Usage:**	
 > The LMS MUST provide a launchParameters value in the state API document. The launchParameters value written in the State API Document MAY be different than the one in the course structure (e.g. based on administrative rules defined by the LMS).
 
 > **9.6.3.2 masteryScore**
+>
 > **Description:**
 > "masteryScore" as provided in the LMS Launch Data for AU plus registration used to determine the pass/fail result based on score.
 > 
