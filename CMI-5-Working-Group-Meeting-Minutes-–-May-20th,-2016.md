@@ -46,7 +46,28 @@ Per May 20th Meeting,  Will add the following to pull request #470 to resolve ou
 > 
 
 **Issue #447 - Launch URL should be recorded in Launched statement**
+Missing proposed language for this issue...
 
+**Issue #451 - Redundant requirements?**
+The group did not have sufficient time to come to consensus on this issue and will discuss it further.  The following represents proposed language with the understanding that the reporting requirements for the LMS (section 4.2) needs more discussion.
+  
+> **4.1 Assignable Unit (AU)**
+
+> _See Section 7 – AU Requirements._
+
+> An Assignable Unit MUST conform to all requirements as specified in the xAPI specification (see References).
+
+> ~~An Assignable Unit MUST NOT implement any features or functionality (optional or mandatory) described in this specification in a non-conforming manner.~~
+
+> **4.2 Learning Management Systems (LMS)**
+
+> The LMS MUST conform to all LRS requirements as specified in the xAPI specification (see References).
+
+> The LMS MUST _provide_ the ability to retrieve ~~and show~~ all statements (including attachments and extensions) to a user (with the understanding of scaling permissions/authorization).
+
+> The LMS MUST decode the attachment and make it available as a file with the original MIME type.
+
+> _See Section 6 – LMS Requirements._
 
 
 
