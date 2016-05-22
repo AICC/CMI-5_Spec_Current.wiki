@@ -45,6 +45,8 @@ Per May 20th Meeting,  Will add the following to pull request #470 to resolve ou
 > "masteryScore" as provided in the LMS Launch Data for AU plus registration used to determine the pass/fail result based on score.
 > 
 
+**Issue #447 - Launch URL should be recorded in Launched statement**
+
 
 
 
