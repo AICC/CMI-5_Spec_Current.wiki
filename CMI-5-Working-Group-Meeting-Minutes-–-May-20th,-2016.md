@@ -59,8 +59,15 @@ Per May 20th Meeting,  Will add the following to pull request #470 to resolve ou
 
 **Issue #447 - Launch URL should be recorded in Launched statement**
 
-Missing proposed language for this issue...
+Move the previously proposed language to "description":
 
+> **9.6.3.4 launchURL**
+>
+> **Description**
+>
+> A fully qualified URL equivalent to the one that the LMS used to launch the AU without the name/value pairs included as defined in section 8.1.
+
+9.6.3.4 launchURL
 **Issue #451 - Redundant requirements?**
 The group did not have sufficient time to come to consensus on this issue and will discuss it further.  The following represents proposed language with the understanding that the reporting requirements for the LMS (section 4.2) needs more discussion.
   
