@@ -46,6 +46,7 @@ Per May 20th Meeting,  Will add the following to pull request #470 to resolve ou
 > 
 
 **Issue #447 - Launch URL should be recorded in Launched statement**
+
 Missing proposed language for this issue...
 
 **Issue #451 - Redundant requirements?**
