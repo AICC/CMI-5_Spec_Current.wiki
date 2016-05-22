@@ -15,7 +15,7 @@ cmi5 Working Group Meeting Minutes – May 20th, 2016
 
 **<u>Notes<u/>**
 
-Issue #424 - Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn
+**Issue #424 - Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
 
 Per May 20th Meeting,  Will add the following to pull request #470 to resolve outstanding issues raised:
 
