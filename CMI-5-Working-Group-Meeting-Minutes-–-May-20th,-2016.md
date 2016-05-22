@@ -15,6 +15,18 @@ cmi5 Working Group Meeting Minutes – May 20th, 2016
 
 **<u>Notes<u/>**
 
+**Issue #449 - Can Waived contain a Score?**
+
+Per May 20th Meeting will merge pull request #467 and add the following:
+
+> **9.5.4 Duration**
+>
+> The duration property is an ISO 8601 formatted time value required in certain statements as defined in this section.  Other cmi defined statements MAY include the duration property.
+> 
+
+To fully resolve this issue
+
+
 **Issue #424 - Explicitly allow the LMS to override the masteryScore, LaunchParameters, and moveOn**
 
 Per May 20th Meeting,  Will add the following to pull request #470 to resolve outstanding issues raised:
