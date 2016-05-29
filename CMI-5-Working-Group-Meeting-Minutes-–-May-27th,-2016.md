@@ -15,6 +15,25 @@ cmi5 Working Group Meeting Minutes – May 27th, 2016
 
 **<u>Notes<u/>**
 
+
+**Quartz Release**
+
+The cmi5 "Quartz" version will be released pending the resolution of the issues below (#473, #452, #451). 
+
+This will involve updating the revision history as shown below:
+
+> #### Revision History
+
+> **Quartz - 1st Edition (June 1, 2016)**
+
+> **Sandstone - 1st Edition (May 15, 2015)**:
+> * Developer release
+
+> **Convert Working Draft to Markdown in GitHub (Feb 20, 2013):**
+> * Converted existing working draft to markdown format from Microsoft Word. All previous work from 2012 discarded.
+
+
+
 **Issue #473 - IRI Metadata Needed**
 * Remove “Name” from verb descriptions
 * Andy will followup with Jason to update the above IRI's and ensure that there is an JSON language map per xAPI spec.
