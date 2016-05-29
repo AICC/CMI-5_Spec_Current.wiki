@@ -33,6 +33,34 @@ cmi5 Working Group Meeting Minutes – May 27th, 2016
 > - An AU defined user action for closing the AU session
 > - Other AU defined events such as a timeout from user inactivity
 
+**Issue #451 - Redundant requirements?**
+
+The group pretty much agreed to the following language to (partially) address the issue.  Remove redundant normative language and reference the requirements sections.
+
+> **4.1 Assignable Unit (AU)**
+
+> See Section 7 – AU Requirements.
+> An Assignable Unit MUST conform to all requirements as specified in the xAPI specification (see References).
+> 
+> **4.2 Learning Management Systems (LMS)**
+
+> See Section 6 – LMS Requirements.
+> The LMS MUST conform to all LRS requirements as specified in the xAPI specification (see References).
+
+However one the following statements regarding LMS reporting requirements (for all statements recorded), the group agreed that something was needed, but with different wording.
+
+> **4.2 Learning Management Systems (LMS)**
+
+> The LMS MUST provide the ability to retrieve and show all statements (including attachments and extensions) to a user (with the understanding of scaling permissions/authorization).
+> 
+> The LMS MUST decode the attachment and make it available as a file with the original MIME type.
+
+Andy Johnson agreed to provide alternative wording for this requirement and pull request both sections.
+
+
+
+
+
 
 
 **All Previous CMI-5 Meeting Minutes**
