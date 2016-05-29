@@ -2,11 +2,11 @@ cmi5 Working Group Meeting Minutes – May 27th, 2016
 
 **<u>Attendees</u>**
 * Bill McDonald - cmi5 working group leader
+* Benard Bouyt - Airbus
 * Andy Johnson - ADL
 * Ben Clark - Rustici Software
 * Brian Miller - Rustici Software
 * Art Werkenthin - RISC 
-* David Merryweather - MacMillan
 * David Pesce - Exputo
 * Dennis Hall - eLearning Templates
 * Henry Ryng - inXsol
