@@ -34,3 +34,11 @@ The metadata NEEDs to say where they are used in a profile, don’t rely on the 
 
 
 
+
+**All Previous CMI-5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:**
+
+https://github.com/AICC/CMI-5_Spec_Current
