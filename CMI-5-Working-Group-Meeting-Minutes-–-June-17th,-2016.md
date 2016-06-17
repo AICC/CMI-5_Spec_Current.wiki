@@ -35,7 +35,9 @@ It was decided that the examples (currently in Brian's repo) should be moved to 
 
 * https://github.com/AICC/CMI-5_Spec_Current/tree/examples
 
-A pull request will be generated for this prior to next week's meeting.
+A pull request will be generated for this prior to next week's meeting.[
+
+Error were also found in the examples and it was agreed that they would be examined after the examples are merged in to the newly created "examples" branch.
 
 **W3id** 
 
