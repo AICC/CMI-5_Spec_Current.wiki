@@ -43,11 +43,9 @@ W3id based IRI's for identifiers used in cmi5 now resolve to the the following u
 
 * http://xapi.vocab.pub/datasets/cmi5 
 
-There was some discussion about coming up with best practices for naming IRI's
+There was some discussion about coming up with best practices for naming IRI's which would likely be matter for future cmi5 updates (or other xAPI profiles).
 
-
-
-
+An IRI was considered for objectives but was deemed unnecessary until future versions of cmi5 reference objectives in statements.
 
 **All Previous CMI-5 Meeting Minutes**
 
