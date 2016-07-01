@@ -13,3 +13,12 @@ cmi5  Working Group Meeting Minutes – June 24th, 2016
 * Tom King - Bluewater
 
 **<u>Notes</u>**
+
+
+**All Previous CMI-5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:**
+
+https://github.com/AICC/CMI-5_Spec_Current
