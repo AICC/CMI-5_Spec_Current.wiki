@@ -29,7 +29,7 @@ The group agreed that more description language was needed to explain the scenar
 
 **Spec Errata**
 
-The group identified additional spec errors relating to publisher ID and corrected them
+The group corrected additional spec errors relating to publisher ID and Satisfied Statements.
 
 **All Previous CMI-5 Meeting Minutes**
 
