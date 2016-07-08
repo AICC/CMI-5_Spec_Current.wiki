@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – July 8th, 2016
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
 * Christopher Thompson - Medcom Inc
-* David Delgado - 
+* David Delgado - Incaem 
 * Patrick Selby - LexisNexis
 
 **<u>Notes</u>**
