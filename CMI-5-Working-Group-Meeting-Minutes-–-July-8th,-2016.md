@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – July 8th, 2016
 * Luke Decker - Boeing
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
-* Chris Thompson -
+* Christopher Thompson - Medcom Inc
 * David Delgado - 
 * Patrick Selby - 
 
