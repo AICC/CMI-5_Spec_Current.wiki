@@ -14,7 +14,7 @@ cmi5 Working Group Meeting Minutes – July 8th, 2016
 * David Pesce - Exputo
 * Christopher Thompson - Medcom Inc
 * David Delgado - 
-* Patrick Selby - 
+* Patrick Selby - LexisNexis
 
 **<u>Notes</u>**
 
