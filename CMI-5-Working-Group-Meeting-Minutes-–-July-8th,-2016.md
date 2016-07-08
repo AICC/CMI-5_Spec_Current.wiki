@@ -36,9 +36,6 @@ This example is supposed to represent a single AU course with default moveOn set
 
 The xAPI specification requires that the IRI's used to identify verbs, activity types, categories, and extensions resolve to webservice that returns a JSON structure.  The service currently used to host the IRI's used by cmi5 returns HTML.  This system is maintained by the ADL and xAPI working group.  This issue has been referred to them to resolve.
 
-**Spec Errata**
-
-The group corrected additional spec errors relating to publisher ID and Satisfied Statements.
 
 **All Previous CMI-5 Meeting Minutes**
 
