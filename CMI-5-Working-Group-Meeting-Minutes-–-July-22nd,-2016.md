@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – July 22nd, 2016
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
 * Andrew McGarrity - Thrivist
-* Dennis Hall - 
+* Dennis Hall - eLearning Templates
 
 **<u>Notes</u>**
 
