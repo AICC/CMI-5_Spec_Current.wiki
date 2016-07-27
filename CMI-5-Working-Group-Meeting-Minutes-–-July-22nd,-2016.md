@@ -14,7 +14,14 @@ cmi5 Working Group Meeting Minutes – July 22nd, 2016
 
 **<u>Notes</u>**
 
-**gh-pages README and JSON Examples**
+
+**Clarify Versioning process**
+The group determined that the following language will be added to revision history to describe how spec versioning is identified.
+
+> Versioning in the cmi5 specification in managed in the following manner:
+> * **Major Version** – Stones (Sandstone, Quartz, etc.) – Major changes in functionality
+> * **Minor Version** – Editions (1st edition, 2nd edition, etc.) – Minor changes in functionality.
+> * **Errata** – Minor corrections that do not affect functionality are not versioned.  See GitHub repository for specific revision history.
 
 
 **Clarify Definitions as Follows**
