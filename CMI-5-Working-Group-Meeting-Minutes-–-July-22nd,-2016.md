@@ -17,6 +17,13 @@ cmi5 Working Group Meeting Minutes – July 22nd, 2016
 **gh-pages README and JSON Examples**
 
 
+**Clarify Definitions as Follows**
+
+> * **Learning Management System (LMS):** A computer system that may include the capabilities to register learners, launch learning presentations, analyze and report learner performance, and track learners' progress. LMS launching, reporting, and tracking roles are the focus of the cmi5 specification. The LMS MUST be integrated with an LRS.  In the remainder of this document the term “LMS” shall refer to an integrated entity of LMS and LRS.
+
+> * **Learning Records Store (LRS): As defined in the xAPI specification.**
+
+
 **All Previous CMI-5 Meeting Minutes**
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
