@@ -24,7 +24,11 @@ The group agreed to remove the last sentence in the definition of IRI for clarit
 
 > **Internationalized Resource Locator (IRL):** According to the xAPI specification, an IRL is an IRI that, when translated into a URI (according to the IRI to URI rules), is a URL.
 
+**Other Issues Closed**
 
+* Issue #505 rogue ampersand - corrected
+* Issue #504 Is cmi5 just for courses?  - no changed needed after discussion
+* Issue #503 failed and passed statements - no changed needed after discussion
 
 **All Previous CMI-5 Meeting Minutes**
 
