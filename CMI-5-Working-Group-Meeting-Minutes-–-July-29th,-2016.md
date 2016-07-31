@@ -1,3 +1,5 @@
+cmi5 Working Group Meeting Minutes – July 29th, 2016
+
 **<u>Attendees</u>**
 
 * Bill McDonald - cmi5 working group leader
@@ -12,7 +14,7 @@
 * David Pesce - Exputo
 * Billy White - Thrivist
 * Dennis Hall - eLearning Templates
-* Christopher Thompson - 
+* Christopher Thompson - Medcom Inc
 **<u>Notes</u>**
 
 
