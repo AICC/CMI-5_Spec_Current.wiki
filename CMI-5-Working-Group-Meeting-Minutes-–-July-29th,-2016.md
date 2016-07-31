@@ -15,11 +15,14 @@ cmi5 Working Group Meeting Minutes – July 29th, 2016
 * Billy White - Thrivist
 * Dennis Hall - eLearning Templates
 * Christopher Thompson - Medcom Inc
+
 **<u>Notes</u>**
 
+**Issue #500 - IRL definition last sentence hard to understand**
 
+The group agreed to remove the last sentence in the definition of IRI for clarity.
 
-
+> **Internationalized Resource Locator (IRL):** According to the xAPI specification, an IRL is an IRI that, when translated into a URI (according to the IRI to URI rules), is a URL.
 
 
 
