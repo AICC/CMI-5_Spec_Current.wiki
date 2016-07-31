@@ -30,6 +30,12 @@ The group agreed to remove the last sentence in the definition of IRI for clarit
 * Issue #504 Is cmi5 just for courses?  - no changed needed after discussion
 * Issue #503 failed and passed statements - no changed needed after discussion
 
+**IMS Summit**
+
+The group discussed the pending xAPI/ Caliper Discovery Review at the next IMS quarterly meeting.  It is not expected that the meeting discussions will have a direct effect on the cmi5 working group at present.
+
+See Jonathan Poltrack's LinkedIn Posting ( http://bit.ly/2amZaN7 ) on the subject.
+
 **All Previous CMI-5 Meeting Minutes**
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
