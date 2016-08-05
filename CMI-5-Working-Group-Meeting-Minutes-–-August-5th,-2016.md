@@ -19,7 +19,7 @@ cmi5 Working Group Meeting Minutes – August 5th, 2016
 
 The group discussed how to manage the process for best practices. Being undecided on a formal structure for a best practices document, the group decided to start documenting a list of best practices and then organizing them later.
 
-The first practice discussed was for objectives (as follows) 
+Objectives (prompted by the discussion of Issue #487 - Course Structure Requirements - AU and Objective Activity Types) was the first best practice to be developed.  The group agreed on the following for inclusion in the best practices document:
 
 > _Best Practice #1 – Use of Objectives_
 >
