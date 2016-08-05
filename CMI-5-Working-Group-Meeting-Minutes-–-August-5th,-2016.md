@@ -22,9 +22,11 @@ The group discussed how to manage the process for best practices. Being undecide
 The first practice discussed was for objectives (as follows) 
 
 > _Best Practice #1 – Use of Objectives_
+>
 > (Since Objectives usage outside of course structure is not defined)
+>
 > Objectives are defined course structure but there is no language in the spec concerning their usage in statements.  If using objectives in statements (as activityTypes) the best practice is to use the id (http://adlnet.gov/expapi/activities/objective) in ADL vocabulary.
-
+>
 > The same Objective can be referenced by multiple AU or Blocks.  There are 2 ways to interpret meeting an Objective.  The two expected practices are:
 
 > 1. All elements referencing the objective need to be satisfied (or met moveOn criteria)
