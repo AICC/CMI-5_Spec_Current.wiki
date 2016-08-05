@@ -14,6 +14,14 @@ cmi5 Working Group Meeting Minutes – August 5th, 2016
 
 **<u>Notes</u>**
 
+**JSON Samples**
+
+The group reviewed JSON samples and agreed to add links to examples of course structure (XML) file to all samples except the following (as they did not illustrate the results of course structure settings differences)
+* “cmi5 allowed” Statements
+* Usage of Progress Extension
+* Review Launch Mode
+
+
 
 **Best Practices**
 
