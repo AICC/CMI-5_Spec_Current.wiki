@@ -27,8 +27,8 @@ The group agreed to remove the last sentence in the definition of IRI for clarit
 **Other Issues Closed**
 
 * Issue #505 rogue ampersand - corrected
-* Issue #504 Is cmi5 just for courses?  - no changed needed after discussion
-* Issue #503 failed and passed statements - no changed needed after discussion
+* Issue #504 Is cmi5 just for courses?  - no change needed after discussion
+* Issue #503 failed and passed statements - no change needed after discussion
 
 **IMS Summit**
 
