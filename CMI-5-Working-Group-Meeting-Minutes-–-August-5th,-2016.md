@@ -1,0 +1,37 @@
+cmi5 Working Group Meeting Minutes – August 5th, 2016
+
+**<u>Attendees</u>**
+
+* Bill McDonald - cmi5 working group leader
+* Andy Johnson - ADL
+* Ben Clark - Rustici
+* Brian Miller - Rustici
+* Art Werkenthin - RISC 
+* Henry Ryng - inXsol
+* Ray Lowery - Pratt & Whitney
+* Billy White - Thrivist
+* Christopher Thompson - Medcom Inc
+
+**<u>Notes</u>**
+
+Best Practice #1 – Use of Objectives
+(Since Objectives usage outside of course structure is not defined)
+Objectives are defined course structure but there is no language in the spec concerning their usage in statements.  If using objectives in statements (as activityTypes) the best practice is to use the id (http://adlnet.gov/expapi/activities/objective) in ADL vocabulary.
+
+The same Objective can be referenced by multiple AU or Blocks.  There are 2 ways to interpret meeting an Objective.  The two expected practices are:
+#1 All elements referencing the objective need to be satisfied (or met moveOn criteria)
+#2 Only one element referencing the objective needs be satisfied (or met moveOn criteria).
+
+It recommended that the LMS developers document how they do this and provide an extension (in the course structure) to indicate what method should be used.
+
+
+
+
+
+**All Previous CMI-5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:**
+
+https://github.com/AICC/CMI-5_Spec_Current
