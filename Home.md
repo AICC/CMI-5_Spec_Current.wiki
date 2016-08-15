@@ -15,6 +15,7 @@ Since cmi5 is an "xAPI profile", many cmi5 participants have an interest in xAPI
 
 
 ## CMI-5 Meeting Minutes
+* [[CMI 5 Working Group Meeting Minutes – August 12th, 2016|CMI 5 Working Group Meeting Minutes – August 12th, 2016]]
 * [[CMI 5 Working Group Meeting Minutes – August 5th, 2016|CMI 5 Working Group Meeting Minutes – August 5th, 2016]]
 * [[CMI 5 Working Group Meeting Minutes – July 29th, 2016|CMI 5 Working Group Meeting Minutes – July 29th, 2016]]
 * [[CMI 5 Working Group Meeting Minutes – July 22nd, 2016|CMI 5 Working Group Meeting Minutes – July 22nd, 2016]]
