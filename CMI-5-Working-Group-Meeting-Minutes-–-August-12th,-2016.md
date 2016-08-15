@@ -16,6 +16,7 @@ cmi5 Working Group Meeting Minutes – August 12th, 2016
 * Tom King - Bluewater
 * Mike Kennedy - Workday
 * David Pesce - Exputo
+* Dennis Hall - eLearning Templates
  
 **<u>Notes</u>**
 
