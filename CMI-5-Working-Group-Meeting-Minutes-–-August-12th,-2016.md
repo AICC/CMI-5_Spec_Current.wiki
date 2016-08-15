@@ -20,8 +20,7 @@ cmi5 Working Group Meeting Minutes – August 12th, 2016
 **<u>Notes</u>**
 
 
-**Best Practices**
-
+The group continued to discuss best practices for implementing the cmi5 spec.
 
 **Best Practice #2 – Resolvable IRI's**
 
