@@ -23,7 +23,8 @@ cmi5 Working Group Meeting Minutes – August 12th, 2016
 **Best Practices**
 
 
-**Best Practice #2 – Resolvable IRI's **
+**Best Practice #2 – Resolvable IRI's**
+
 All IRI’s must be unique in the cmi5 spec. However, 
 The Best practice to ensure a unique IRI should include a valid domain/host name and be resolvable.
 
@@ -33,7 +34,7 @@ Per XAPI specification:
 
 The resolution of an IRI should return a description of the IRI’s purpose/origin.
 
-Best Practice #3 – LMS resolution of relative course ID IRI’s.
+**Best Practice #3 – LMS resolution of relative course ID IRI’s.**
 
 If the LMS imports a course with relative IRI’s it should prepend a valid protocol (http://, ftp://, or relative protocol // etc. ), domain, and path.
 
