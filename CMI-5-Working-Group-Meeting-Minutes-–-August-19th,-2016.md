@@ -17,7 +17,11 @@ cmi5 Working Group Meeting Minutes – August 19th, 2016
  
 **<u>Notes</u>**
 
+**Issue #514 - Change IRI definition - to Require Fully Qualified IRI**
 
+The group discussed the best practice proposed last week for resolving relative IRI's in course structure.  After closer study of RFC 3987 (Internationalized Resource Identifiers (IRIs)), the group determined that the definition of "IRI" in RFC 3987 means a fully qualified IRI and that a relative IRI is defined as an "IRI-reference".  The group also researched the xAPI specification and found that the requirement for a fully qualified IRI in statements was not well articulated and could lead to some confusion. To resolve this issue, the group agreed to clarify the definition of IRI in the cmi5 spec as follows:
+
+> **Internationalized Resource Identifier (IRI):** A unique identifier according to RFC 3987. The IRI may be an IRL. IRLs SHOULD be defined within a domain controlled by the person creating the IRL. Note that IRI’s in this spec MUST be fully qualified and not IRI References.
 
 **All Previous CMI-5 Meeting Minutes**
 
