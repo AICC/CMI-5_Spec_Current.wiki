@@ -23,8 +23,15 @@ The group discussed the best practice proposed last week for resolving relative 
 
 > **Internationalized Resource Identifier (IRI):** A unique identifier according to RFC 3987. The IRI may be an IRL. IRLs SHOULD be defined within a domain controlled by the person creating the IRL. Note that IRI’s in this spec MUST be fully qualified and not IRI References.
 
-**Best Practice 2**
-**Best Practice 3**
+
+**Best Practice #2 – Resolvable IRI's**
+
+The group agreed that this best practice should be added to the new best practices document regardless of the updated IRI definition.
+
+**Best Practice #3 – LMS resolution of relative course ID IRI’s**
+
+The group agreed to change this best practice to recommend that the LMS reject relative IRI's on import and notify the user to correct the references with fully qualified IRI's.
+
 
 **All Previous CMI-5 Meeting Minutes**
 
