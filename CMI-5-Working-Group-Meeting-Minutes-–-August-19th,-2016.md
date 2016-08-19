@@ -23,6 +23,9 @@ The group discussed the best practice proposed last week for resolving relative 
 
 > **Internationalized Resource Identifier (IRI):** A unique identifier according to RFC 3987. The IRI may be an IRL. IRLs SHOULD be defined within a domain controlled by the person creating the IRL. Note that IRI’s in this spec MUST be fully qualified and not IRI References.
 
+**Best Practice 2**
+**Best Practice 3**
+
 **All Previous CMI-5 Meeting Minutes**
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
