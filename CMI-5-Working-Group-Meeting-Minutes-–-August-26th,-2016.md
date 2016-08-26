@@ -21,7 +21,7 @@ cmi5 Working Group Meeting Minutes – August 26th, 2016
 **<u>Notes</u>**
 
 
-**Issue #515 - Section 9.6.3.5 publisherId - is redundant **
+**Issue #515 - Section 9.6.3.5 publisherId - is redundant**
 
 Section 9.6.3.5 publisherId - is redundant as it already covered by 9.6.2.3 Publisher ID Grouping Activity. Further - 9.6.3.5 has and ID with an IRI - which is never used.
 
