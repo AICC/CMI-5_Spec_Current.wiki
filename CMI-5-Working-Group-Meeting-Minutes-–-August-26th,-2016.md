@@ -30,7 +30,7 @@ The team agreed to replace this section with the following to correct the error:
 > **9.6.3.5 publisherId**
 > This section is no longer applicable. See section 9.6.2.3 Publisher ID Grouping Activity
 
-**Best Practices**
+**_Best Practices_**
 
 **Best Practice #4 – LMS Should redirect the browser to location**
 
