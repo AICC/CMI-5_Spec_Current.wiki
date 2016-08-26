@@ -43,15 +43,16 @@ LMS should not spawn a new window to launch AU (i.e. “popup”).  Depending on
 
 **Best Practice #5 – Launching apps on mobile devices.**
 
-_Use case 1:_
+The either of the following options should be used to launch AU's that are apps on mobile devices:
+
+_Option 1: Use an app protocol in the launch URL_
 
 * AU is an app
 * AU has url with a protocol LMS launches App using URL with app protocol
 * An App redirecting to browser is not useful.  If an using app protocol to launch, don’t use returnURL.
 
-_Use Case 2:_ 
-
-AU is an HTML page (wrapper) that directs from the mobile browser to the app.
+_Option 2: Use and HTML wrapper to launch the app_ 
+AU is an HTML page (wrapper) that directs from the mobile browser to the app.  
 
 
 **All Previous CMI-5 Meeting Minutes**
