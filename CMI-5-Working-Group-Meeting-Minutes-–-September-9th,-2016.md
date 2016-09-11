@@ -32,7 +32,9 @@ Currently no compliance/conformance testing software exists for cmi5, but there 
 
 The group will continue to compile this and other examples to help grow the cmi5 community.
 
-The group agreed to start outlining conformance testing criteria for
+**cmi5 conformance Testing Document**
+
+The group agreed to start outlining conformance testing document to assist cmi5 developers and provide a basis for test suite software requirements.  The following is outline of what was discussed:
 
 
 ***
