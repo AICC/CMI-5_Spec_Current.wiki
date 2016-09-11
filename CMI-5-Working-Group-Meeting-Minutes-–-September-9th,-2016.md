@@ -18,9 +18,13 @@ cmi5 Working Group Meeting Minutes – September 9th, 2016
  
 **<u>Notes</u>**
 
+**cmi5 conformance Testing**
+
 The group discussed conformance testing for cmi5.
 
 Since cmi5 is xAPI based, the group discussed coordination with DISC (datainteroperability.org) - the group tasked with xAPI compliance testing.  Products will need to be compliant with xAPI in order to be cmi5 compliant.  However, cmi5 compliance will have additional requirements on top of xAPI and that will additional compliance testing.
+
+**cmi5 examples to assist in testing**
 
 Currently no compliance/conformance testing software exists for cmi5, but there are some reference implementations that may be helpful for developers to get started.  The following example called the "AU simulator" is a reference implementation of cmi5 compliant content that is useful for testing cmi5 LMS systems:
 
@@ -31,7 +35,9 @@ The group will continue to compile this and other examples to help grow the cmi5
 The group agreed to start outlining conformance testing criteria for
 
 
-### LMS
+***
+
+**LMS Testing**
 
 1. LMS must be XAPI/LRS Conformant – DISC cert testing
 2. LMS must able to import a cmi5 course structure
@@ -53,7 +59,8 @@ The group agreed to start outlining conformance testing criteria for
     - “MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
     - AnyWIndow / OwnWindow
 
-### CONTENT
+**Content Testing**
+
 1. AU conform to cmi5 launch (Launch Test)
     - Parse Launch Parameters
     - Call Fetch URL and get Auth Token
@@ -71,7 +78,8 @@ The group agreed to start outlining conformance testing criteria for
         * Use Context Template (retrieved from StateAPI)
 
 
-### Test Suite Design Considerations
+**Test Suite Design Considerations**
+
 * LMS/LRS – to for testing content/authoring
 * Content – matching examples
 * Content – Course structure – relative and hosted content URLS
@@ -79,6 +87,8 @@ The group agreed to start outlining conformance testing criteria for
     - Random Timing
     - Full set of statements/sessions
 
+
+***
 
 
 
