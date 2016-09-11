@@ -31,55 +31,53 @@ The group will continue to compile this and other examples to help grow the cmi5
 The group agreed to start outlining conformance testing criteria for
 
 
-LMS
+### LMS
 
 1. LMS must be XAPI/LRS Conformant – DISC cert testing
-
 2. LMS must able to import a cmi5 course structure
-* The LMS MUST support course structures containing more than 1000 AUs
-* Reject no-conformant course structures
-
+    - The LMS MUST support course structures containing more than 1000 AUs
+    - Reject no-conformant course structures
 3. LMS conform to cmi5 launch (Launch Test)
-* Launch Mechanism
-* * * All launch params (LRS end-point, actor, registration, activityID, fetchURL) 
-* * * Implement Fetch URL
-1. Reject multiple calls to Fetch URL (LMS receives message = 1st use)
-* * Write to State API
-* * Write Launched Statement
-1. LMS conform to session management
-* * LMS must not allow AU to void statements
-* * LMS must either reject or void statements that conflict with the cmi5 "Statement API"
-* * All JSON properties included with non-null values MUST be recorded in the LRS.
-1. LMS must conform to course structure rules
-* * Must write satisfied statement for Block and Course completion
-* * “MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
-* * AnyWIndow / OwnWindow
+    - Launch Mechanism
+        * All launch params (LRS end-point, actor, registration, activityID, fetchURL) 
+        * Implement Fetch URL
+4. Reject multiple calls to Fetch URL (LMS receives message = 1st use)
+    - Write to State API
+    - Write Launched Statement
+5. LMS conform to session management
+    - LMS must not allow AU to void statements
+    - LMS must either reject or void statements that conflict with the cmi5 "Statement API"
+    - All JSON properties included with non-null values MUST be recorded in the LRS.
+6. LMS must conform to course structure rules
+    - Must write satisfied statement for Block and Course completion
+    - “MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
+    - AnyWIndow / OwnWindow
 
-CONTENT
-1.	AU conform to cmi5 launch (Launch Test)
-a.	Parse Launch Parameters
-b.	Call Fetch URL and get Auth Token
-•	If HTTP Error occurs – retry
-•	If error out – then close
-c.	Read from State API
-d.	Read Agent Profile
-e.	Write Initialized Statement
-•	Use Context Template (retrieved from StateAPI)
-f.	Write optional statements (conforming manner)
-•	cmi5 Defined
-•	cmi5 Allowed
-•	Use Context Template (retrieved from StateAPI)
-g.	Write Terminate Statement
-•	Use Context Template (retrieved from StateAPI)
+### CONTENT
+1. AU conform to cmi5 launch (Launch Test)
+    - Parse Launch Parameters
+    - Call Fetch URL and get Auth Token
+        * If HTTP Error occurs – retry
+        * If error out – then close
+    - Read from State API
+    - Read Agent Profile
+    - Write Initialized Statement
+        * Use Context Template (retrieved from StateAPI)
+    - Write optional statements (conforming manner)
+        * cmi5 Defined
+        * cmi5 Allowed
+        * Use Context Template (retrieved from StateAPI)
+    - Write Terminate Statement
+        * Use Context Template (retrieved from StateAPI)
 
 
-Test Suite Design Considerations
-•	LMS/LRS – to for testing content/authoring
-•	Content – matching examples
-•	Content – Course structure – relative and hosted content URLS
-•	Content – cmi5 content simulator
-o	Random Timing
-o	Full set of statements/sessions
+### Test Suite Design Considerations
+* LMS/LRS – to for testing content/authoring
+* Content – matching examples
+* Content – Course structure – relative and hosted content URLS
+* Content – cmi5 content simulator
+    - Random Timing
+    - Full set of statements/sessions
 
 
 
