@@ -6,20 +6,17 @@ cmi5 Working Group Meeting Minutes – September 2nd, 2016
 * Ben Clark - Rustici
 * Brian Miller - Rustici
 * Andy Johnson - ADL
-* Jason Haag - ADL
 * Art Werkenthin - RISC 
 * Henry Ryng - inXsol
-* Ray Lowery - Pratt & Whitney
 * Christopher Thompson - Medcom Inc
 * Billy White - Thrivist
 * David Pesce - Exputo
 * Dennis Hall - eLearning Templates
-* Tom King - Bluewater
-* Charles Touron - ASTC
 
  
 **<u>Notes</u>**
 
+The group discussed various vendor plans for cmi5 adoption. 
 
 
 **All Previous CMI-5 Meeting Minutes**
