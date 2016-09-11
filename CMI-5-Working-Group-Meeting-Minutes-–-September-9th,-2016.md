@@ -32,12 +32,15 @@ The group agreed to start outlining conformance testing criteria for
 
 
 LMS
-1. LMS must be XAPI/LRS Conformant – DISC cert testing…
-1. LMS must able to import a cmi5 course structure
-* * The LMS MUST support course structures containing more than 1000 AUs.
-* * Reject no-conformant course structures
-1. LMS conform to cmi5 launch (Launch Test)
-* * Launch Mechanism
+
+1. LMS must be XAPI/LRS Conformant – DISC cert testing
+
+2. LMS must able to import a cmi5 course structure
+* The LMS MUST support course structures containing more than 1000 AUs
+* Reject no-conformant course structures
+
+3. LMS conform to cmi5 launch (Launch Test)
+* Launch Mechanism
 * * * All launch params (LRS end-point, actor, registration, activityID, fetchURL) 
 * * * Implement Fetch URL
 1. Reject multiple calls to Fetch URL (LMS receives message = 1st use)
