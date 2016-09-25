@@ -4,14 +4,14 @@ cmi5 Working Group Meeting Minutes – September 23rd, 2016
 
 * Bill McDonald - cmi5 working group leader
 * Andy Johnson - ADL
+* Jason Haag - ADL
 * Art Werkenthin - RISC 
 * Henry Ryng - inXsol
 * Christopher Thompson - Medcom Inc
-* Billy White - Thrivist
 * David Pesce - Exputo
 * Dennis Hall - eLearning Templates
 * Amanda Bond - COAR
-
+* Giovanni Sorrentino - E-CO e-Learning Studio 
  
 **<u>Notes</u>**
 
