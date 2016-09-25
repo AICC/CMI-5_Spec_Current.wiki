@@ -19,6 +19,13 @@ This week the group continued to discussion cmi5 conformance testing.
 
 **cmi5 conformance Testing**
 
+**Best Practices*
+
+* Fetch URL Should be unique for each session 
+* Don’t recycle Auth tokens returned from Fetch URL
+* moveOn criteria NotApplicable should not be used in a course structure unless the AU is strictly optional. (a known problem with the default moveOn value.)
+* Always specify a MoveOn Criterion in the course structure for each AU.
+
 
 
 **All Previous CMI-5 Meeting Minutes**
