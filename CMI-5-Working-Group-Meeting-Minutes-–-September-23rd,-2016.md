@@ -19,7 +19,9 @@ This week the group continued to discussion cmi5 conformance testing.
 
 **cmi5 conformance Testing**
 
-**Best Practices*
+**Best Practices**
+
+The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
 
 * Fetch URL Should be unique for each session 
 * Don’t recycle Auth tokens returned from Fetch URL
