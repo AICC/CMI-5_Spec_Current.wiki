@@ -14,8 +14,10 @@ cmi5 Working Group Meeting Minutes – September 23rd, 2016
 
  
 **<u>Notes</u>**
+
 The group did not meeting the previous week (Sept 16, 2016) due scheduling issues with ADL personnel.
-This week the group continued to discussion cmi5 conformance testing.
+
+This week the group continued to discuss cmi5 conformance testing.
 
 **cmi5 conformance Testing**
 
