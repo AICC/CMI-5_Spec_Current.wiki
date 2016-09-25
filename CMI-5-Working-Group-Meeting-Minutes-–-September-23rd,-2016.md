@@ -19,6 +19,67 @@ This week the group continued to discussion cmi5 conformance testing.
 
 **cmi5 conformance Testing**
 
+LMS Testing
+1.	LMS must be XAPI/LRS Conformant – DISC cert testing
+o	LMS vendor provides endpoint & creds to LRS
+o	Direct test suite to LRS communication Rest API only
+o	No client side installs
+o	Test for this would be independent of LMS interface
+2.	LMS must able to import a cmi5 course structure
+o	The LMS MUST support course structures containing more than 1000 AUs
+o	Reject no-conformant course structures
+3.	LMS conform to cmi5 launch (Launch Test)
+o	Check for Previous abandoned session (see session mgt test scenarios)
+o	Launch Statement (written to LRS before actual launch)
+o	Write to State API (written to LRS before actual launch)
+o	Launch Mechanism
+	All launch params (LRS end-point, actor, registration, activityID, fetchURL)
+	Implement Fetch URL
+1.	Verify POST method
+o	Verify Launch Window (ownWindow or anyWindow) is correct based on course structure
+4.	Reject multiple calls to Fetch URL (LMS receives message = 1st use)
+o	Verify error codes are properly returned for each error condition.
+5.	LMS conform to session management:
+o	LMS must not allow AU to void statements
+o	LMS must either reject or void statements that conflict with the cmi5 "Statement API"
+o	All JSON properties included with non-null values MUST be recorded in the LRS.
+o	Test Scenarios:
+	Abandoned – launch AU and abnormally terminate.  Verify that the LMS writes an Abandoned statement in response to the learner launching another AU for the same registration. (Test suite may need a secondary monitor to check LRS statements with higher user credentials)
+	MoveOn (NotApplicable, PassAndCompleted, Passed, Completed) – Launch AU, set status, exit, verify that Satisfied 
+1.	Per Test Suite Course structure with Blocks.  Block with one AU, Block with mixed AU’s (with met and un met moveOn),
+2.	Test Course Structure (whole structure) with all criteria met.
+	
+	
+	
+6.	LMS must conform to course structure rules
+o	Must write satisfied statement for Block and Course completion
+o	“MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
+o	AnyWIndow / OwnWindow
+Content Testing
+1.	AU conform to cmi5 launch (Launch Test)
+o	Parse Launch Parameters
+o	Call Fetch URL and get Auth Token
+	If HTTP Error occurs – retry
+	If error out – then close
+o	Read from State API
+o	Read Agent Profile
+o	Write Initialized Statement
+	Use Context Template (retrieved from StateAPI)
+o	Write optional statements (conforming manner)
+	cmi5 Defined
+	cmi5 Allowed
+	Use Context Template (retrieved from StateAPI)
+o	Write Terminate Statement
+	Use Context Template (retrieved from StateAPI)
+Test Suite Design Considerations
+•	LMS/LRS – to for testing content/authoring
+•	Content – matching examples
+•	Content – Course structure – relative and hosted content URLS
+•	Content – cmi5 content simulator
+o	Random Timing
+
+
+
 **Best Practices**
 
 The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
