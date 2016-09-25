@@ -19,17 +19,20 @@ This week the group continued to discussion cmi5 conformance testing.
 
 **cmi5 conformance Testing**
 
-LMS Testing
-1.	LMS must be XAPI/LRS Conformant – DISC cert testing
-o	LMS vendor provides endpoint & creds to LRS
-o	Direct test suite to LRS communication Rest API only
-o	No client side installs
-o	Test for this would be independent of LMS interface
-2.	LMS must able to import a cmi5 course structure
-o	The LMS MUST support course structures containing more than 1000 AUs
-o	Reject no-conformant course structures
-3.	LMS conform to cmi5 launch (Launch Test)
-o	Check for Previous abandoned session (see session mgt test scenarios)
+**LMS Testing**
+
+1. LMS must be XAPI/LRS Conformant – (ADL is developing test suite software for this)
+
+* - LMS vendor provides endpoint & creds to LRS
+* - Direct test suite to LRS communication Rest API only
+* - No client side installs
+* - Test for this would be independent of LMS interface
+
+1. LMS must able to import a cmi5 course structure
+- The LMS MUST support course structures containing more than 1000 AUs
+- Reject no-conformant course structures
+- LMS conform to cmi5 launch (Launch Test)
+- - Check for Previous abandoned session (see session mgt test scenarios)
 o	Launch Statement (written to LRS before actual launch)
 o	Write to State API (written to LRS before actual launch)
 o	Launch Mechanism
