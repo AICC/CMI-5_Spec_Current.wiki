@@ -1,0 +1,30 @@
+cmi5 Working Group Meeting Minutes – September 23rd, 2016
+
+**<u>Attendees</u>**
+
+* Bill McDonald - cmi5 working group leader
+* Andy Johnson - ADL
+* Art Werkenthin - RISC 
+* Henry Ryng - inXsol
+* Christopher Thompson - Medcom Inc
+* Billy White - Thrivist
+* David Pesce - Exputo
+* Dennis Hall - eLearning Templates
+* Amanda Bond - COAR
+
+ 
+**<u>Notes</u>**
+The group did not meeting the previous week (Sept 16, 2016) due scheduling issues with ADL personnel.
+This week the group continued to discussion cmi5 conformance testing.
+
+**cmi5 conformance Testing**
+
+
+
+**All Previous CMI-5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**CMI-5 on GitHub:**
+
+https://github.com/AICC/CMI-5_Spec_Current
