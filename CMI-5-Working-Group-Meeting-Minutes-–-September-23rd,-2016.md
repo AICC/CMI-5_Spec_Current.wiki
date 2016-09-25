@@ -23,7 +23,7 @@ This week the group continued to discussion cmi5 conformance testing.
 
 The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
 
-* Fetch URL Should be unique for each session 
+* The Fetch URL Should be unique for each session 
 * Don’t recycle Auth tokens returned from Fetch URL
 * moveOn criteria NotApplicable should not be used in a course structure unless the AU is strictly optional. (a known problem with the default moveOn value.)
 * Always specify a MoveOn Criterion in the course structure for each AU.
