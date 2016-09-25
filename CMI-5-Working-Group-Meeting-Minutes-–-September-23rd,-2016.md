@@ -73,7 +73,7 @@ This week the group continued to discussion cmi5 conformance testing.
    * Write Terminate Statement
      - Use Context Template (retrieved from StateAPI)
 
-Test Suite Design Considerations
+**Test Suite Design Considerations**
    * LMS/LRS – to for testing content/authoring
    * Content – matching examples
    * Content – Course structure – relative and hosted content URLS
