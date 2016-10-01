@@ -19,13 +19,20 @@ cmi5 Working Group Meeting Minutes – September 30th, 2016
  
 **<u>Notes</u>**
 
-This week the group discussed common cmi5 conformance mistakes that content authoring tools
+This week the group discussed common cmi5 implementation mistakes that content authoring tools.
 
 The group also continued to discuss cmi5 conformance testing.
 
 
 **Common cmi5 conformance mistakes**
 
+The early adopters of cmi5 in the group shared common cmi5 mistakes that they are seeing from content tool developers.
+
+They are as follows:
+
+1. **Disregarding the returnURL** - Content does not redirect the browser to the returnURL when exiting. This is minimum compliance requirement of cmi5.  The consequence of this mistake is rather significant, as the learner often cannot return to the the LMS user interface after exit.
+
+2. **LMS provided Activity ID used as Publisher ID** - The content does not not
 
 
 ***
