@@ -26,7 +26,7 @@ The group also continued to discuss cmi5 conformance testing.
 
 **Common cmi5 conformance mistakes**
 
-The early adopters of cmi5 in the group shared common cmi5 (conformance) mistakes that they are seeing from content tool developers.  They are as follows:
+The early adopters of cmi5 in the group shared common cmi5 (conformance) mistakes that they are currently seeing from content tool developers.  They are as follows:
 
 1. **Disregarding the returnURL** - The content (AU) does not redirect the browser to the returnURL when exiting. This is a violation of the minimum compliance requirements of cmi5.  The consequence of this mistake is rather significant, as the learner often cannot return to the the LMS user interface after exit.
 
