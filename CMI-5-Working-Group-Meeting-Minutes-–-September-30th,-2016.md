@@ -35,6 +35,8 @@ The early adopters of cmi5 in the group shared common cmi5 (conformance) mistake
 2. **Disregarding the masteryScore** - The content (AU) does not issue the proper statements (Passed) when the score is above the masteryScore (as provided in the State API by the LMS). (Instead using its own internally specified score threshold to determine mastery.)  This is a violation of the minimum compliance requirements of cmi5. The consequence of this mistake is that the content is incorrectly issuing failed statements when the learner has actually achieved mastery as specified by the course definition.
 
 
+In the absence of a cmi5 test suite and conformance testing services, the cmi5 developers in the group agreed to continue their efforts educating the rest of the developer community on correct cmi5 implementation.
+
 
 ***
 _cmi5 conformance Testing_
