@@ -19,9 +19,21 @@ cmi5 Working Group Meeting Minutes – September 30th, 2016
  
 **<u>Notes</u>**
 
-This week the group continued to discuss cmi5 conformance testing.
-cmi5 conformance Testing
-LMS Testing
+This week the group discussed common cmi5 conformance mistakes that content authoring tools
+
+The group also continued to discuss cmi5 conformance testing.
+
+
+**Common cmi5 conformance mistakes**
+
+
+
+***
+_cmi5 conformance Testing_
+***
+
+**LMS Testing**
+
 1. LMS must be XAPI/LRS Conformant – (ADL is developing test suite software for this)
     * LMS vendor provides endpoint & creds to LRS
     * Direct test suite to LRS communication Rest API only
@@ -113,7 +125,7 @@ The following are new cmi5 Best Practices proposed as a result of compliance tes
      * moveOn criteria NotApplicable should not be used in a course structure unless the AU is strictly optional. (a known problem with the default moveOn value.)
      * Always specify a MoveOn Criterion in the course structure for each AU.
 
-
+***
 
 **All Previous CMI-5 Meeting Minutes**
 
