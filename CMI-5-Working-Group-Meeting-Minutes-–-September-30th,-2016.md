@@ -13,6 +13,9 @@ cmi5 Working Group Meeting Minutes – September 30th, 2016
 * David Pesce - Exputo
 * Dennis Hall - Learning Templates
 * Ray Lowery - Pratt & Whitney
+* Charles Touron - ATSC
+* Billy White - Thrivist
+
  
 **<u>Notes</u>**
 
