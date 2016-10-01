@@ -12,6 +12,7 @@ cmi5 Working Group Meeting Minutes – September 23rd, 2016
 * Dennis Hall - eLearning Templates
 * Amanda Bond - COAR
 * Giovanni Sorrentino - E-CO e-Learning Studio 
+* Ray Lowery - Pratt & Whitney
  
 **<u>Notes</u>**
 
