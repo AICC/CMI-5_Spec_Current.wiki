@@ -32,7 +32,7 @@ They are as follows:
 
 1. **Disregarding the returnURL** - Content does not redirect the browser to the returnURL when exiting. This is minimum compliance requirement of cmi5.  The consequence of this mistake is rather significant, as the learner often cannot return to the the LMS user interface after exit.
 
-2. **LMS provided Activity ID used as Publisher ID** - The content does not not
+2. **LMS provided Activity ID used as Publisher ID** - The content does not use the publisher ID provided in the State API in context activities of the statements it makes, incorrectly using the LMS generated Activity ID instead.
 
 
 ***
