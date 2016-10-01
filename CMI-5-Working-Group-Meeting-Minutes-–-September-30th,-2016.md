@@ -119,7 +119,7 @@ _cmi5 conformance Testing_
 
 **Course Structure**
 
-     * IRI’s – Verify that course structure has valid IRI’s for all ID’s in course structrure.
+     * IRIs – Verify that course structure has valid IRI’s for all ID’s in course structrure.
 
 Test Suite Design Considerations
 
@@ -132,6 +132,7 @@ Test Suite Design Considerations
 **Best Practices**
 
 The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
+
      * The Fetch URL Should be unique for each session
      * Don’t recycle Auth tokens returned from Fetch URL
      * moveOn criteria NotApplicable should not be used in a course structure unless the AU is strictly optional. (a known problem with the default moveOn value.)
