@@ -118,9 +118,11 @@ _cmi5 conformance Testing_
 
 
 **Course Structure**
+
      * IRI’s – Verify that course structure has valid IRI’s for all ID’s in course structrure.
 
 Test Suite Design Considerations
+
      * LMS/LRS – to for testing content/authoring
      * Content – matching examples
      * Content – Course structure – relative and hosted content URLS
