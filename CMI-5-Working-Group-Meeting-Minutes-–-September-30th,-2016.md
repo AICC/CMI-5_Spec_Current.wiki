@@ -20,57 +20,87 @@ cmi5 Working Group Meeting Minutes – September 30th, 2016
 **<u>Notes</u>**
 
 This week the group continued to discuss cmi5 conformance testing.
+cmi5 conformance Testing
+LMS Testing
+1.	LMS must be XAPI/LRS Conformant – (ADL is developing test suite software for this)* LMS vendor provides endpoint & creds to LRS
+o	Direct test suite to LRS communication Rest API only
+o	No client side installs
+o	Test for this would be independent of LMS interface
+2.	LMS must able to import a cmi5 course structure
+o	The LMS MUST support course structures containing more than 1000 AUs
+o	Reject no-conformant course structures
+o	LMS conform to cmi5 launch (Launch Test)
+	Check for Previous abandoned session (see session mgt test scenarios)
+	Launch Statement (written to LRS before actual launch)
+	Write to State API (written to LRS before actual launch)
+	Launch Mechanism
+	All launch params (LRS end-point, actor, registration, activityID, fetchURL)
+	Implement Fetch URL
+	Verify POST method
+	Verify Launch Window (ownWindow or anyWindow) is correct based on course structure
+3.	Reject multiple calls to Fetch URL (LMS receives message = 1st use)
+o	Verify error codes are properly returned for each error condition.
+4.	LMS conform to session management:
+o	LMS must not allow AU to void statements
+o	LMS must either reject or void statements that conflict with the cmi5 "Statement API"
+o	All JSON properties included with non-null values MUST be recorded in the LRS.
+o	Test Scenarios:
+	Abandoned – launch AU and abnormally terminate. Verify that the LMS writes an Abandoned statement in response to the learner launching another AU for the same registration. (Test suite may need a secondary monitor to check LRS statements with higher user credentials)
+	MoveOn (NotApplicable, PassAndCompleted, Passed, Completed) – Launch AU, set status, exit, verify that Satisfied
+	MasteryScore – Verify mastery score appears in the State Document and in Launched Statement.
+5.	Per Test Suite Course structure with Blocks. Block with one AU, Block with mixed AU’s (with met and un met moveOn),
+6.	Test Course Structure (whole structure) with all criteria met.
+7.	LMS must conform to course structure rules
+o	Must write satisfied statement for Block and Course completion
+o	“MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
+o	AnyWIndow / OwnWindow
+Content Testing
+1.	AU conform to cmi5 launch (Launch Test)
+o	Parse Launch Parameters
+o	Call Fetch URL and get Auth Token
+	If HTTP Error occurs – retry
+	If error out – then close
+o	Read from State API
+o	Read Agent Profile
+o	Write Initialized Statement
+	Use Context Template (retrieved from StateAPI)
+o	Write optional statements (conforming manner)
+	cmi5 Defined
+	cmi5 Allowed
+	Use Context Template (retrieved from StateAPI)
+o	Write Terminate Statement
+	Use Context Template (retrieved from StateAPI)
+2.	AU conform to session management:
+o	Validation of Statements 
+	ContextTemplate –Verify that all Statements contains the cmi5 context template elements as provided by state api. (additions allowed, modifications not allowed) 
+	PublisherID - Verify publisherID is in correct location in the content of statements issued by the AU.
+o	Conditions - Test Scenarios – Events/Sequence
+	MasteryScore – Verify that Passed Statements are not issued for Scores below MasteryScore threshold. Verify that Passed Statements are issued if MasteryScore threshold is met.  Verify that Failed Statements are issued when Score is below MasteryScore threshold. 
+1.	Verify that success property of result is set True for Passed, False for Failed.
+2.	Verify the completion property is not present
+	Multiple Statements During a session.  Verify that AU does not issue multiple cmi5 defined verbs in a session.
+	ReturnURL - Verify AU navigates to the ReturnURL specified (in State API) on exit.
+	Initialize – Verify that AU issues Initialized Statement as the first statement of a session.
+	
 
-1.       The content MUST use the returnUrl when it is provided in the state (and we always provide it).  (Section 10 of the spec) Here is an example of the State value for LMS.LaunchData from my session this morning:
-```javascript
-{
-        "contextTemplate": {
-                        "contextActivities": {
-                                        "grouping": [{
-                                                        "objectType": "Activity",
-                                                        "id": "vendorX://presentations/ED5D5005-8081-4279-8634-44D806BD3B35/presentation"
-                                        }]
-                        },
-                        "extensions": {
-                                        "https://w3id.org/xapi/cmi5/context/extensions/sessionid": "97"
-                        },
-                        "launchMode": "Normal",
-                        "masteryScore": 0.8,
-                        "moveOn": "CompletedAndPassed",
-                        "launchMethod": "AnyWindow",
-                        "returnURL": "https%3a%2f%2fwww2.virtualtrainingassistant.com%2fdemo%2fLearnerConnection%2fMenu8.aspx%3f%26Page%3dcmi5Return%26k%3dWlNjcEN3NUJTMFU9"
-                        }
-}
-'''
-2. The publisher’s value for activity ID is required in the context grouping, not the activity ID supplied by the LMS.  This is the one place where the publisher’s value is used.  You can see the correct publisher’s ID in the State document above.  
 
-3. In cmi5, the LMS has the ability to override the mastery score.  I modified the AU lesson in the LMS to set the passing score to 60.  Here is the new State value of LMS.LaunchData
+Course Structure
+o	IRI’s – Verify that course structure has valid IRI’s for all ID’s in course structrure.
 
-```javascript
-{
-                "contextTemplate": {
-                                "contextActivities": {
-                                                "grouping": [{
-                                                                "objectType": "Activity",
-                                                                "id": "vendorX://presentations/ED5D5005-8081-4279-8634-44D806BD3B35/presentation"
-                                                }]
-                                },
-                                "extensions": {
-                                                "https://w3id.org/xapi/cmi5/context/extensions/sessionid": "98"
-                                },
-                                "launchMode": "Normal",
-                                "masteryScore": 0.6,
-                                "moveOn": "CompletedAndPassed",
-                                "launchMethod": "AnyWindow",
-                                "returnURL": "https%3a%2f%2fwww2.virtualtrainingassistant.com%2fdemo%2fLearnerConnection%2fMenu8.aspx%3f%26Page%3dcmi5Return%26k%3dNkV3VjBra1BWSVk9"
-                }
-}
-  
-```
-     
-The AU failed to respect the masteryScore as required in section 10 of the spec.  
+Test Suite Design Considerations
+•	LMS/LRS – to for testing content/authoring
+•	Content – matching examples
+•	Content – Course structure – relative and hosted content URLS
+•	Content – cmi5 content simulator
+o	Random Timing
+Best Practices
+The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
+•	The Fetch URL Should be unique for each session
+•	Don’t recycle Auth tokens returned from Fetch URL
+•	moveOn criteria NotApplicable should not be used in a course structure unless the AU is strictly optional. (a known problem with the default moveOn value.)
+•	Always specify a MoveOn Criterion in the course structure for each AU.
 
-The passing score of 80 appears to be hard-coded in the AU.
+
 
 **All Previous CMI-5 Meeting Minutes**
 
