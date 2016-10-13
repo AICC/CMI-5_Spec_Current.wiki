@@ -16,6 +16,10 @@ cmi5 Working Group Meeting Minutes – October 7th, 2016
  
 **<u>Notes</u>**
 
+The group continued to discuss cmi5 conformance testing.
+
+
+
 Best Practices
 The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
  * The Fetch URL Should be unique for each session
