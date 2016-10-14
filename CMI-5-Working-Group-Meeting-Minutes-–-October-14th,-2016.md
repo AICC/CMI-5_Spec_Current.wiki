@@ -23,6 +23,11 @@ Tom King proposed that members of the cmi5 working group consider participation 
 
 **Conformance Testing**
 
+* **Launch Mode** - Since the cmi5 indicates that LMS determines the value of Launch Mode, there are no launch mode compliance test scenarios for LMS systems other than the presence of a valid value for launch mode in the State API. 
+* **Multi Session Test Scenarios (LMS)** - At this point, the group has determined the for the following Multi Session test scenarios:  
+     - Multi-Session Scenario (PassedAndCompleted moveOn) 
+     - Multi-Session Scenario (Completed moveOn)
+     - Multi-Session Scenario (Passed moveOn)  
 
 
 **All Previous CMI-5 Meeting Minutes**
