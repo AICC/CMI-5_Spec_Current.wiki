@@ -21,11 +21,8 @@ The group continued to discuss cmi5 conformance testing.
 
 
 Best Practices
-The following are new cmi5 Best Practices proposed as a result of compliance testing discussions:
- * The Fetch URL Should be unique for each session
- * Don’t recycle Auth tokens returned from Fetch URL
- * moveOn criteria NotApplicable should not be used in a course structure unless the AU is strictly optional. (a known problem with the default moveOn value.)
- * Always specify a MoveOn Criterion in the course structure for each AU.
+The following are new cmi5 Best Practices proposed as a result of compliance testing discussions in this meeting:
+
  * AU Best Practice for Mastery score - If the LMS issues a Mastery Score AND the AU does not have the notion of a SCORE then the AU should not issue Passed or Failed statements.  
  * LMS Best Practice for Mastery score – LMS should not add mastery scores to AU course structure entries if they are not present.  (as the AU may not be designed to issue scores).
 
