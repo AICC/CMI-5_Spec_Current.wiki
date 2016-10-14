@@ -4,6 +4,7 @@ cmi5 Working Group Meeting Minutes – September 14th, 2016
 
 * Bill McDonald - cmi5 working group leader
 * Benard Bouyt - Airbus
+* Giovanni Sorrentino - E-CO e-Learning Studio
 * Art Werkenthin - RISC
 * Brian Miller - Rustici Software 
 * Henry Ryng - inXsol
