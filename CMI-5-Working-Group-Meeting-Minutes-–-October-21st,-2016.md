@@ -19,7 +19,7 @@ cmi5 Working Group Meeting Minutes – October 21st, 2016
 
 The GotoMeeting conference ID has expired for cmi5 weekly working group conferences (note: this happens yearly).  Please register again at the new cmi5 GotoMeeting Conference link:
 
-     https://attendee.gotowebinar.com/register/9046440103353328899
+[https://attendee.gotowebinar.com/register/9046440103353328899](https://attendee.gotowebinar.com/register/9046440103353328899)
 
 The cmi5 gitHub webpages have been updated to reflect this change.
 
