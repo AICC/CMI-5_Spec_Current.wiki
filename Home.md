@@ -13,8 +13,8 @@ Since cmi5 is an "xAPI profile", many cmi5 participants have an interest in xAPI
 * Email List (Managed by Mail Chimp) : http://eepurl.com/bjlA01
 
 ### Working Documents
-The following are "informal" working documents used for collaboration between meetings.  These documents change frequently are not formally reviewed/controlled using the Pull Request Process. 
-[[cmi5 Group Working Documents|cmi5 Group Working Documents]]
+The following are "informal" working documents used for collaboration between meetings.  
+[[See cmi5 Group Working Documents|cmi5 Group Working Documents]]
 
 ## cmi5 Meeting Minutes
 * [[CMI 5 Working Group Meeting Minutes – October 21st, 2016|CMI 5 Working Group Meeting Minutes – October 21st, 2016]]
