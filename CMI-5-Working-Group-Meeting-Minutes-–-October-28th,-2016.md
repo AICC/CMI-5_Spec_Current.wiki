@@ -20,7 +20,7 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 
 **Best Practices**
 
-The group review best practices that were discussed from the last several weeks.  It was agreed that each best practice proposed would be added to the issues list (one best practice per issue) and 
+The group review best practices that were discussed from the last several weeks.  It was agreed that each best practice proposed would be added to the issues list (one best practice per issue).  Each best practice issue will be reviewed and a pull request to 
 
 
 **Working Document Drafts**
