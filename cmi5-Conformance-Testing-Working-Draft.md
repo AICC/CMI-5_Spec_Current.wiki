@@ -29,19 +29,18 @@
 
 **<u>LMS Testing Scenarios:</u>**
 
-**Abandoned – launch AU and abnormally terminate.** Verify that the LMS writes an Abandoned statement in response to the learner launching another AU for the same registration. (Test suite may need a secondary monitor to check LRS statements with higher user credentials)
+* **Abandoned** – launch AU and abnormally terminate. Verify that the LMS writes an Abandoned statement in response to the learner launching another AU for the same registration. (Test suite may need a secondary monitor to check LRS statements with higher user credentials)
 
-**MoveOn (NotApplicable, PassAndCompleted, Passed, Completed)** – Launch AU, set status, exit, verify that Satisfied
-* MasteryScore – Verify mastery score appears in the State Document and in Launched Statement.
-* Multi-Session Scenario (PassedAndCompleted moveOn) – AU is launched, user completes material (Completed Statement), exits, relaunches to take embedded Asssessment, issues Passed Statement, exit. 
-
-**Test Setup**  
-* Course Structure: Single AU in a Block.
-* Simulated AU design with an embedded Assessment – that generates a Passed Statement
-* Simulated AU design to issue complete Statement after viewing content.
-     * Multi-Session Scenario (Completed moveOn)
-     * Multi-Session Scenario (Passed moveOn)
-     * Launch Mode we don’t test.  (LMS determines) - 
+* **MoveOn** (NotApplicable, PassAndCompleted, Passed, Completed) – Launch AU, set status, exit, verify that Satisfied
+* *MasteryScore** – Verify mastery score appears in the State Document and in Launched Statement.
+* **Multi-Session Scenario** (PassedAndCompleted moveOn) – AU is launched, user completes material (Completed Statement), exits, relaunches to take embedded Asssessment, issues Passed Statement, exit. 
+     * **Test Setup**  
+          * Course Structure: Single AU in a Block.
+          * Simulated AU design with an embedded Assessment – that generates a Passed Statement
+          * Simulated AU design to issue complete Statement after viewing content.
+* Multi-Session Scenario (Completed moveOn)
+* Multi-Session Scenario (Passed moveOn)
+* Launch Mode we don’t test.  (LMS determines) - 
 
 **Verify**
 
