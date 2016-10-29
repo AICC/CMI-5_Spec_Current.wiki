@@ -1,21 +1,25 @@
 #cmi5 Working Group Wiki
-####Register For CMI-5 Working Group Conferences
-The CMI-5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
+###Register For cmi5 Working Group Conferences
+The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
 * Registration URL: https://attendee.gotowebinar.com/register/834085493171125249
 
-#####Related Meetings - xAPI Working Group Conferences
+## cmi5 Meeting Minutes
+[[cmi5 weekly meeting minutes |cmi5 Group Working Documents]]
+
+###Related Meetings - xAPI Working Group Conferences
 Since cmi5 is an "xAPI profile", many cmi5 participants have an interest in xAPI specification development. This meeting discusses xAPI specification and conformance testing issues. This groups meets on Wednesday at 2:30pm US Eastern time on the first 3 weeks of every month.  You can register for this meeting at the link below:
 
 * Registration URL: https://attendee.gotowebinar.com/register/279276321478091778
 
-###Subscribe to CMI-5 Mailing list
+###Subscribe to cmi5 Mailing list
 * Email List (Managed by Mail Chimp) : http://eepurl.com/bjlA01
 
 ### Working Documents
 The following are "informal" working documents used for collaboration between meetings.  
 [[See cmi5 Group Working Documents|cmi5 Group Working Documents]]
 
-## cmi5 Meeting Minutes
+  
+
 * [[CMI 5 Working Group Meeting Minutes – October 21st, 2016|CMI 5 Working Group Meeting Minutes – October 21st, 2016]]
 * [[CMI 5 Working Group Meeting Minutes – October 14th, 2016|CMI 5 Working Group Meeting Minutes – October 14th, 2016]]
 * [[CMI 5 Working Group Meeting Minutes – October 7th, 2016|CMI 5 Working Group Meeting Minutes – October 7th, 2016]]
