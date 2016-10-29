@@ -24,8 +24,9 @@ The group review best practices that were discussed from the last several weeks.
 
 
 **Working Document Drafts**
-The group agreed to use the Wiki for informal working document drafts prior to adding a document to the GitHub repo (and use formal pull requests, etc.).  The Working Drafts areas is at the following link
+The group agreed to use the Wiki for informal working document drafts prior to adding a document to the GitHub repo (and use formal pull requests, etc.).  The Working Drafts areas is at the following link:
 
+[[Working Documents |https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-Group-Working-Documents]]
 
 **All Previous cmi5 Meeting Minutes**
 
