@@ -3,6 +3,7 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 **<u>Attendees</u>**
 
 * Bill McDonald - cmi5 working group leader
+* Benard Bouyt - Airbus
 * Andy Johnson - ADL
 * Brian Miller - Rustici Software 
 * Ben Clark - Rustici Software  
@@ -10,6 +11,11 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 * David Pesce - Exputo
 * Dennis Hall - Learning Templates
 * Ray Lowery - Pratt & Whitney
+* Art Werkenthin - RISC
+* Marco Montanari - University of Rome
+* Laurana Alves - Beyond Learn
+* Bret Wienraub - Aura Software LLC 
+
 
 
  
