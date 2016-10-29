@@ -66,12 +66,12 @@
           2. Verify the Passed is issued in a different session
           3. Verify that after both Complete & Passed Statements are issued for the single AU that the LMS does NOT issue a “Satisfied Statement”
 
-2.	Per Test Suite Course structure with Blocks. Block with one AU, Block with mixed AU’s (with met and un met moveOn),
-3.	Test Course Structure (whole structure) with all criteria met.
-4.	LMS must conform to course structure rules
-o	Must write satisfied statement for Block and Course completion
-o	“MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
-o	AnyWIndow / OwnWindow
+2. Per Test Suite Course structure with Blocks. Block with one AU, Block with mixed AU’s (with met and un met moveOn),
+3. Test Course Structure (whole structure) with all criteria met.
+4. LMS must conform to course structure rules
+     * Must write satisfied statement for Block and Course completion
+     * “MoveOn” ? – Verify that Satisfy Statements are written for given Move Criteria
+     * AnyWIndow / OwnWindow
 
 ***
 
