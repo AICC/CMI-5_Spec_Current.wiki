@@ -3,7 +3,7 @@
 ***
 
 ### cmi5 Weekly Meeting Minutes
-[[cmi5 weekly meeting minutes |]]
+[[cmi5 weekly meeting minutes | cmi5 Working Group Meeting Minutes]]
 
 ###Register For cmi5 Working Group Conferences
 The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
