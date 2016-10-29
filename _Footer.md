@@ -1,1 +1,1 @@
-###cmi5 Working Group Wiki
+<p align=center>cmi5 Working Group Wiki</p>
