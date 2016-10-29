@@ -1,7 +1,7 @@
 ***
 ![](https://cloud.githubusercontent.com/assets/1656316/9965238/bc9deb2c-5de9-11e5-9954-63aa03873f88.png)
 # cmi5 Working Group Wiki
-***
+
 
 ### cmi5 Weekly Meeting Minutes
 [[cmi5 weekly meeting minutes | cmi5 Working Group Meeting Minutes]]
