@@ -76,34 +76,35 @@
 ##Content Testing
 
 1. AU conform to cmi5 launch (Launch Test)
-* Parse Launch Parameters
-* Call Fetch URL and get Auth Token
-     * If HTTP Error occurs – retry
-     * If error out – then close
-* Read from State API
-* Read Agent Profile
-* Write Initialized Statement
-     * Use Context Template (retrieved from StateAPI)
-* Write optional statements (conforming manner)
-     * cmi5 Defined
-     * cmi5 Allowed
-     * Use Context Template (retrieved from StateAPI)
-* Write Terminate Statement
-     * Use Context Template (retrieved from StateAPI)
+     * Parse Launch Parameters
+     * Call Fetch URL and get Auth Token
+          * If HTTP Error occurs – retry
+          * If error out – then close
+     * Read from State API
+     * Read Agent Profile
+     * Write Initialized Statement
+          * Use Context Template (retrieved from StateAPI)
+     * Write optional statements (conforming manner)
+          * cmi5 Defined
+          * cmi5 Allowed
+          * Use Context Template (retrieved from StateAPI)
+     * Write Terminate Statement
+          * Use Context Template (retrieved from StateAPI)
 2. AU conform to session management:
-* Validation of Statements
-     * ContextTemplate –Verify that all Statements contains the cmi5 context template elements as provided by state api. (additions allowed, modifications not allowed)
-     * PublisherID - Verify publisherID is in correct location in the content of statements issued by the AU.
-* Conditions - Test Scenarios – Events/Sequence
-     * MasteryScore – (If Score is present) Verify that Passed Statements are not issued for Scores below MasteryScore threshold. Verify that Passed Statements are issued if MasteryScore threshold is met. Verify that Failed Statements are issued when Score is below MasteryScore threshold.  
+     * Validation of Statements
+          * ContextTemplate –Verify that all Statements contains the cmi5 context template elements as provided by state api. (additions allowed, modifications not allowed)
+          * PublisherID - Verify publisherID is in correct location in the content of statements issued by the AU.
+     * Conditions - Test Scenarios – Events/Sequence
+          * MasteryScore – (If Score is present) Verify that Passed Statements are not issued for Scores below MasteryScore threshold. Verify that Passed Statements are issued if MasteryScore threshold is met. Verify that Failed Statements are issued when Score is below MasteryScore threshold.  
 3. Verify that success property of result is set True for Passed, False for Failed.
 4. Verify the completion property is not present
-* Multiple Statements During a session. Verify that AU does not issue multiple cmi5 defined verbs in a session.
-* ReturnURL - Verify AU navigates to the ReturnURL specified (in State API) on exit.
-* Initialize – Verify that AU issues Initialized Statement as the first statement of a session.
+     * Multiple Statements During a session. Verify that AU does not issue multiple cmi5 defined verbs in a session.
+     * ReturnURL - Verify AU navigates to the ReturnURL specified (in State API) on exit.
+     * Initialize – Verify that AU issues Initialized Statement as the first statement of a session.
 5. Launch Mode – Review & Browse
-* AU must not send Passed, Failed, or Completed Statements.
-6. **Agent Profile Data Model** - AU must make a call to Profile API for cmiLearnerPreferences Document 
+     * AU must not send Passed, Failed, or Completed Statements.
+
+**Agent Profile Data Model** - AU must make a call to Profile API for cmiLearnerPreferences Document 
 Course Structure
  * IRIs – Verify that course structure has valid IRI’s for all ID’s in course structrure.
 Test Suite Design Considerations
@@ -111,7 +112,7 @@ Test Suite Design Considerations
  * Content – matching examples
  * Content – Course structure – relative and hosted content URLS
  * Content – cmi5 content simulator
-       * Random Timing
+      * Random Timing
 
 
 
