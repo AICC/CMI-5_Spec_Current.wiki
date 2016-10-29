@@ -1,5 +1,3 @@
-#cmi5 Conformance Testing Working Draft
-
 
 ##LMS Testing
 
