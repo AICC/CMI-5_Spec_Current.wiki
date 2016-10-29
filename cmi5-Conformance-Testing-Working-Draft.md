@@ -41,35 +41,30 @@
 * Multi-Session Scenario (Completed moveOn)
 * Multi-Session Scenario (Passed moveOn)
 * Launch Mode we don’t test.  (LMS determines) - 
+* **Verify**
+     1. Verify that Completed is issued in one of the sessions
+    2. Verify the Passed is issued in a different session
+    3. Verify after both Complete & Passed Statements are issued that the moveOn behavior (for “true”) the LMS issues a “Satisfied” statement for the block and the course.
+* Block Rollup Scenario (PassedAndCompleted moveOn) – AU is launched, user completes material (Completed Statement), exits, relaunches to take embedded Asssessment, issues Passed Statement, exit. 
+     * Test Setup.  
+          * Course Structure: Single AU in nested blocks (3-Levels).
+          * Simulated AU design with an embedded Assessment – that generates a Passed Statement
+          * Simulated AU design to issue complete Statement after viewing content.
+     * Verify
+          1. Verify that Completed is issued in one of the sessions
+          2. Verify the Passed is issued in a different session
+          3. Verify after both Complete & Passed Statements are issued that the moveOn behavior (for “true”) the LMS issues a “Satisfied” statement for each block and the course
+* Default “Not Applicable” MoveOn – Scenario.  All AUs have no moveOn criteria (or Not Applicable criteria).  Verify that Satisfied statements is issued for the course (and respective blocks) on registration.
+* Multi-Session/Multi AU Scenario (PassedAndCompleted moveOn) – A single AU is launched, user completes material (Completed Statement), exits, relaunches to take embedded Asssessment, issues Passed Statement, exit.  (the other AU is not launched) 
+     * Test Setup.  
+          * Course Structure: 2 AU’s in a Block.
+          * Simulated AU design with an embedded Assessment – that generates a Passed Statement
+          * Simulated AU design to issue complete Statement after viewing content.
 
-**Verify**
-
-1. Verify that Completed is issued in one of the sessions
-2. Verify the Passed is issued in a different session
-3. Verify after both Complete & Passed Statements are issued that the moveOn behavior (for “true”) the LMS issues a “Satisfied” statement for the block and the course.
-     * Block Rollup Scenario (PassedAndCompleted moveOn) – AU is launched, user completes material (Completed Statement), exits, relaunches to take embedded Asssessment, issues Passed Statement, exit. 
-1.	Test Setup.  
-* Course Structure: Single AU in nested blocks (3-Levels).
-* Simulated AU design with an embedded Assessment – that generates a Passed Statement
-* Simulated AU design to issue complete Statement after viewing content.
-
-Verify
-
-1. Verify that Completed is issued in one of the sessions
-2. Verify the Passed is issued in a different session
-3. Verify after both Complete & Passed Statements are issued that the moveOn behavior (for “true”) the LMS issues a “Satisfied” statement for each block and the course
-     * Default “Not Applicable” MoveOn – Scenario.  All AUs have no moveOn criteria (or Not Applicable criteria).  Verify that Satisfied statements is issued for the course (and respective blocks) on registration.
-	Multi-Session/Multi AU Scenario (PassedAndCompleted moveOn) – A single AU is launched, user completes material (Completed Statement), exits, relaunches to take embedded Asssessment, issues Passed Statement, exit.  (the other AU is not launched) 
-1. Test Setup.  
-* Course Structure: 2 AU’s in a Block.
-* Simulated AU design with an embedded Assessment – that generates a Passed Statement
-* Simulated AU design to issue complete Statement after viewing content.
-
-**Verify**
-
-1. Verify that Completed is issued in one of the sessions
-2. Verify the Passed is issued in a different session
-3. Verify that after both Complete & Passed Statements are issued for the single AU that the LMS does NOT issue a “Satisfied Statement”
+     *Verify*
+          1. Verify that Completed is issued in one of the sessions
+          2. Verify the Passed is issued in a different session
+          3. Verify that after both Complete & Passed Statements are issued for the single AU that the LMS does NOT issue a “Satisfied Statement”
 
 2.	Per Test Suite Course structure with Blocks. Block with one AU, Block with mixed AU’s (with met and un met moveOn),
 3.	Test Course Structure (whole structure) with all criteria met.
