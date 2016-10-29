@@ -22,8 +22,6 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 
 The group review best practices and consolidated the list of all them discussed in the last several weeks.  It was agreed that each best practice proposed would be added to the issues list (one best practice per issue).  Each best practice issue will be reviewed and a pull request will be made to the ["Best Practices" page](http://aicc.github.io/CMI-5_Spec_Current/best_practices/) on the [cmi5 gitHub website](http://aicc.github.io/CMI-5_Spec_Current/)
 
-> gh-pages/best_practices
-
 
 **Working Document Drafts**
 
