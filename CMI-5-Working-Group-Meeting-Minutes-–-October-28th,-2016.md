@@ -20,6 +20,6 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
-**CMI-5 on GitHub:**
+**cmi5 on GitHub:**
 
 https://github.com/AICC/CMI-5_Spec_Current
