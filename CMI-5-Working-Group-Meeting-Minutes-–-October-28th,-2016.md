@@ -20,9 +20,10 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 
 **Common cmi5 Implementation Errors - returnUrl**
 
-Art Werkenthin reported to the group that content tool and content authors are still having difficulty understanding that the **_returnUrl_** MUST be used by the content when provided be the LMS.
+Art Werkenthin reported to the group that content tool vendors and content authors are still having difficulty understanding that the cmi5 state property,  **_returnUrl_**, MUST be used by the content when provided be the LMS.
 
-See Art's Article: [What is the cmi5 returnUrl?](http://risc-inc.com/cmi5-returnurl/)
+See Art's Article: 
+* [What is the cmi5 returnUrl?](http://risc-inc.com/cmi5-returnurl/)
 
 
 **Best Practices**
