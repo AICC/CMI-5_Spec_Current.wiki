@@ -19,7 +19,12 @@ cmi5 Working Group Meeting Minutes – October 28th, 2016
 **<u>Notes</u>**
 
 **Best Practices**
+
 The group review best practices that were discussed from the last several weeks.  It was agreed that each best practice proposed would be added to the issues list (one best practice per issue) and 
+
+
+**Working Document Drafts**
+The group agreed to use the Wiki for informal working document drafts prior to adding a document to the GitHub repo (and use formal pull requests, etc.).  The Working Drafts areas is at the following link
 
 
 **All Previous cmi5 Meeting Minutes**
