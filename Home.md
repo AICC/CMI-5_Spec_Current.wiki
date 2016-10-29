@@ -4,7 +4,9 @@
 
 
 ### cmi5 Weekly Meeting Minutes
-[[cmi5 weekly meeting minutes | cmi5 Working Group Meeting Minutes]]
+The cmi5 working group meets weekly to discuss cmi5 topics (specification issues, best practices, and conformance testing).
+
+* **[[See cmi5 weekly meeting minutes | cmi5 Working Group Meeting Minutes]]**
 
 ###Register For cmi5 Working Group Conferences
 The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
@@ -21,6 +23,6 @@ Since cmi5 is an "xAPI profile", many cmi5 participants have an interest in xAPI
 
 ### Working Documents
 The following are "informal" working documents used for collaboration between meetings.  
-[[See cmi5 Group Working Documents|cmi5 Group Working Documents]]
+* [[See cmi5 Group Working Documents|cmi5 Group Working Documents]]
 
 ***
