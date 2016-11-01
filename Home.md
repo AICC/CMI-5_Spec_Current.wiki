@@ -10,7 +10,7 @@ The cmi5 working group meets weekly to discuss cmi5 topics (specification issues
 
 ###Register For cmi5 Working Group Conferences
 The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  It you would like to participate (or just "listen in") please register at link below:
-* Registration URL: https://attendee.gotowebinar.com/register/834085493171125249
+* Registration URL: https://attendee.gotowebinar.com/register/9046440103353328899
 
 
 ###Related Meetings - xAPI Working Group Conferences
