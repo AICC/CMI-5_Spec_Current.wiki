@@ -15,12 +15,16 @@ cmi5 Working Group Meeting Minutes – November 4th, 2016
 **<u>Notes</u>**
 
 **Best Practices**
+
 The group reviewed changes to the Wiki and the (issues) backlog of best practices.  The following best practices were refined during the meeting (as shown below) and will be added to the "Best Practices" website page. 
  
 **Common Mistakes**
+
 The group also discussed the creation of a "Common Mistakes" page based on common cmi5 implementation mistakes observed by the cmi5 working group. 
 
 **PENS**
+
+
 
 ***
 **<u>Best Practices</u>**
