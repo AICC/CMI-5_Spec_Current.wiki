@@ -24,6 +24,9 @@ The group also discussed the creation of a "Common Mistakes" page based on commo
 
 **PENS**
 
+Tom King, the original author of the PENS (Package Exchange Notification Services) specification is starting an new effort to update PENS to include cmi5 packages (and other needed improvements).  The group is just starting and will begin scoping efforts soon.  Please see the gitHub repo link below for updates and information on how to participate:
+
+* [https://github.com/ADL-AICC/PENS](https://github.com/ADL-AICC/PENS)
 
 
 ***
