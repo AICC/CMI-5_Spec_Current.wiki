@@ -58,7 +58,7 @@ The group determined the example in Section 10 (under contextTemplate) was incor
 
 **No cmi5 working group meeting November 25th**
 
-Due to the US Thanksgiving Day holiday there will be no cmi5 working group meeting next week.
+Due to the US Thanksgiving Day holiday, there will be no cmi5 working group meeting next week.
 
 ***
 
