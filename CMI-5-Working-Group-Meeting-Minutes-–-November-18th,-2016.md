@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – November 18th, 2016
 * Patrick Selby - LexisNexus
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
-* Christopher Thompson - 
+* Christopher Thompson - Medcom Inc
 
 
 **<u>Notes</u>**
