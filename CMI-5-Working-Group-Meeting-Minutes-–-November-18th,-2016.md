@@ -23,7 +23,9 @@ The group reviewed changes to the Wiki and the (issues) backlog of best practice
 **Spec Errata**
 
 
+**No cmi5 working group meeting November 25th**
 
+Due to the US Thanksgiving Day holiday there will be no cmi5 working group meeting next week.
 
 **All Previous cmi5 Meeting Minutes**
 
