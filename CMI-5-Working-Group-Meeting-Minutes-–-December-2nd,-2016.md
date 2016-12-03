@@ -30,9 +30,9 @@ The group continue to discuss the status of early cmi5 adoption with content aut
 
 The group added a new best practice for the absence of returnURL.
 
-**Best Practice #8 – In the absence of returnURL, the AU should close browser window to exit.**
+> **Best Practice #8 – In the absence of returnURL, the AU should close browser window to exit.**
 
-If the content is not provided a “returnURL” – the best practice to exit an AU is to close the Window (window.close() or direct the learner to manually close the browser window).
+> If the content is not provided a “returnURL” – the best practice to exit an AU is to close the Window (window.close() or direct the learner to manually close the browser window).
 
 
 ***
@@ -64,8 +64,14 @@ If the content is not provided a “returnURL” – the best practice to exit a
 
 
 ***
-
 **"Why cmi5? Topics" for cmi5 github.io website**
+
+Why CMI5 ?
+* Content As Service Scenario – You can host on external Hosts (different than LMS)
+* Record what you want. (Multiple learning scenarios )
+* cmi5 Session Envelope (grouped statements for launch session)
+* Better Windowing on launch (Mobile)
+* More Secure (fetchURL authentication)
 
 
 ***
