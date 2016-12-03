@@ -35,14 +35,15 @@ The group continue to discuss the status of early cmi5 adoption with content aut
      * **Consequence:**  Since the best practice for LMS systems is to use the returnURL, the consequence of this mistake is rather significant, as the learner cannot return to the LMS user interface after exit.  This is also a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
 
 
-* **Mistake #2 -Using the Activity ID as Publisher ID**
+* **Mistake #2 - Using the Activity ID as Publisher ID**
 
      * **Mistake:**  The content (AU) does not use the publisher ID provided in the State API in context activities of the statements it makes, incorrectly using the LMS generated Activity ID instead.
      * **Consequence:**	 The consequence of this mistake is that the data in statements are incorrectly documented.  This is also a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
 
-3.	Disregarding the masteryScore
-Mistake: The content (AU) does not issue the proper statements (Passed) when the score is above the masteryScore (as provided in the State API by the LMS).  Instead it uses its own internally specified score threshold to determine mastery.
-Consequence:	The consequence of this mistake is that the content is incorrectly issuing passed or failed statements.  The AU is ignoring the masteryScore as provided by the LMS administrator (or course structure as it currently exists).  This is also a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
+* **Mistake #3 - Disregarding the masteryScore**
+
+     * **Mistake:** The content (AU) does not issue the proper statements (Passed) when the score is above the masteryScore (as provided in the State API by the LMS).  Instead it uses its own internally specified score threshold to determine mastery.
+     * **Consequence:**	The consequence of this mistake is that the content is incorrectly issuing passed or failed statements.  The AU is ignoring the masteryScore as provided by the LMS administrator (or course structure as it currently exists).  This is also a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
 
 4.	Automatic Satisfaction (Course Completion) immediately on Course Registration –
 Mistake: A course structure has not included moveOn Criteria for ANY of its AU’s.
