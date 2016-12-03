@@ -66,7 +66,9 @@ The group added a new best practice for the absence of returnURL.
 ***
 **"Why cmi5? Topics" for cmi5 github.io website**
 
-Why CMI5 ?
+The group discussed topics for the "Why cmi5" page on the cmi5 github.io website.  These topics will serve to explain the benefits of cmi5. The group can up with the following topics at this meeting and will continue to refine them.
+
+_Why CMI5 ?_
 * Content As Service Scenario – You can host on external Hosts (different than LMS)
 * Record what you want. (Multiple learning scenarios )
 * cmi5 Session Envelope (grouped statements for launch session)
