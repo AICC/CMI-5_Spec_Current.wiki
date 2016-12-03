@@ -28,7 +28,7 @@ The group continue to discuss the status of early cmi5 adoption with content aut
 
 **Best Practices**
 
-The 
+The group added a new best practice for the absence of returnURL.
 
 **Best Practice #8 – In the absence of returnURL, the AU should close browser window to exit.**
 
