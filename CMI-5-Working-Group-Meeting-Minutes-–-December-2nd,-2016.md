@@ -45,12 +45,13 @@ The group continue to discuss the status of early cmi5 adoption with content aut
      * **Mistake:** The content (AU) does not issue the proper statements (Passed) when the score is above the masteryScore (as provided in the State API by the LMS).  Instead it uses its own internally specified score threshold to determine mastery.
      * **Consequence:**	The consequence of this mistake is that the content is incorrectly issuing passed or failed statements.  The AU is ignoring the masteryScore as provided by the LMS administrator (or course structure as it currently exists).  This is also a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
 
-4.	Automatic Satisfaction (Course Completion) immediately on Course Registration –
-Mistake: A course structure has not included moveOn Criteria for ANY of its AU’s.
-Consequence:	The consequence of this mistake is that the course is immediately satisfied on registration (without the learner launching ANY AUs in the course).  While this does technically conform to requirements of cmi5, it is likely NOT the intent of the course designer.
-5.	Not respecting Browse and Review Launch Modes
-Mistake: Launch mode values (of Browse and Review) provided by the LMS in the State Document are ignored by the AU.  
-Consequence:	The consequence of this mistake is that the AU incorrectly issues cmi5 statements other than initialized and terminated.  This is a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
+* **Mistake #4 - Automatic Satisfaction (Course Completion) immediately on Course Registration**
+     * **Mistake:** A course structure has not included moveOn Criteria for ANY of its AU’s.
+     * **Consequence:**	The consequence of this mistake is that the course is immediately satisfied on registration (without the learner launching ANY AUs in the course).  While this does technically conform to requirements of cmi5, it is likely NOT the intent of the course designer.
+
+* **Mistake #5 - Not respecting Browse and Review Launch Modes**
+     * **Mistake:** Launch mode values (of Browse and Review) provided by the LMS in the State Document are ignored by the AU.  
+     * **Consequence:** The consequence of this mistake is that the AU incorrectly issues cmi5 statements other than initialized and terminated.  This is a violation of the minimum conformance requirements of cmi5 and the AU is not conformant.
 
 
 ***
