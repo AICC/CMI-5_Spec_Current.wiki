@@ -14,6 +14,9 @@ cmi5 Working Group Meeting Minutes – December 2nd, 2016
 
 
 **<u>Notes</u>**
+
+The group discusses cmi5 adoption, best practices, and cmi5 promotion with "Why cmi5?" topics.
+
 ***
 
 **cmi5 Promotion/Adoption**
@@ -24,6 +27,12 @@ The group continue to discuss the status of early cmi5 adoption with content aut
 ***
 
 **Best Practices**
+
+The 
+
+**Best Practice #8 – In the absence of returnURL, the AU should close browser window to exit.**
+
+If the content is not provided a “returnURL” – the best practice to exit an AU is to close the Window (window.close() or direct the learner to manually close the browser window).
 
 
 ***
