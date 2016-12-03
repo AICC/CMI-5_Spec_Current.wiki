@@ -18,7 +18,7 @@ cmi5 Working Group Meeting Minutes – December 2nd, 2016
 
 **cmi5 Promotion/Adoption**
 
-The group continue to discuss the status of early cmi5 adoption with content authorring tools.
+The group continue to discuss the status of early cmi5 adoption with content authoring tools.
 
 
 ***
