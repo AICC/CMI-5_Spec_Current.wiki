@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – December 2nd, 2016
 * David Pesce - Exputo
 * Christopher Thompson - Medcom Inc
 * Henry Ryng - InXSOL
-* Giovanini
+* Giovanni Sorrentino - E-CO e-Learning Studio
 
 
 **<u>Notes</u>**
