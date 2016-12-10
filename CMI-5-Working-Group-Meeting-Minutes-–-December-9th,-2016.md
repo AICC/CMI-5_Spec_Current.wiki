@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – December 9th, 2016
 * Christopher Thompson - Medcom Inc
 * Henry Ryng - InXSOL
 * Giovanni Sorrentino - E-CO e-Learning Studio
-
+* Marco Montanari - Sapienza University of Rome
 
 **<u>Notes</u>**
 
