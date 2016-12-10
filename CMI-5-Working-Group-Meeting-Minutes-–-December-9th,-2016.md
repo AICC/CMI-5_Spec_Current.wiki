@@ -20,7 +20,7 @@ The group discussed cmi5 adoption, best practices, and cmi5 promotion with "Why 
 
 Christopher Thompson proposed that their should be best practices for cmi5 course structures to avoid the type of confusion created with SCORM and AICC specifications over how to "package and install" a course.
 
-Possible Best practices include:
+Possible best practices include:
 * A naming convention for the courses structure ZIP file (one that possbily indicates whether it contains media or external references, or both)
 * Always using a ZIP file (even if it only contains just the cmi5.xml file)
 
