@@ -17,10 +17,13 @@ cmi5 Working Group Meeting Minutes – December 9th, 2016
 The group discussed cmi5 adoption, best practices, and cmi5 promotion with "Why cmi5?" topics.
 
 **cmi5 enabled content authoring tools**
+
 The group discussed authoring tool developer plan for cmi5 adoption and recent cmi5 enabled feature sets.
 
 **cmi5 promotion**
+
 The group discussed topics for the "Why cmi5" page on the cmi5 github.io website.  
+
 
 **All Previous cmi5 Meeting Minutes**
 
