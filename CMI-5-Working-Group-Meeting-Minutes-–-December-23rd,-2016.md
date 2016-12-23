@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – December 23rd, 2016
 
 The group continued it discussion of "Why cmi5?" topics and started a detailed comparison table for SCORM vs. cmi5.
 
-The following is an initial draft discussed during the meeting ..
+The following is an initial draft discussed during the meeting:
 
 |Feature|SCORM|cmi5|Comments(SCORM)|Comments(cmi5)|cmi5 Team Rationale|
 | ------------- |:-------------|:-----|:-----|:-----|:-----|
