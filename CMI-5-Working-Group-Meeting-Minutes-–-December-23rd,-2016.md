@@ -11,6 +11,12 @@ cmi5 Working Group Meeting Minutes – December 23rd, 2016
 
 **<u>Notes</u>**
 
+**Best Practices**
+
+The group agreed to revisit the discussion on Course Structure/Course Package best practices
+
+**SCORM vs. cmi5**
+
 The group continued it discussion of "Why cmi5?" topics and started a detailed comparison table for SCORM vs. cmi5.
 
 The following is an initial draft discussed during the meeting:
