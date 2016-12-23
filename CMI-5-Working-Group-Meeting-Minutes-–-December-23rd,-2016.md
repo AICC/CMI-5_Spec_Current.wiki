@@ -21,7 +21,7 @@ The group continued it discussion of "Why cmi5?" topics and started a detailed c
 
 The following is an initial draft discussed during the meeting:
 
-|Feature|SCORM|cmi5|Comments(SCORM)|Comments(cmi5)|cmi5 Team Rationale|
+|Feature|SCORM|cmi5|Comments (SCORM)|Comments (cmi5)|cmi5 Team Rationale|
 |---|---|---|---|---|---|
 |Content package|YES|YES|Zip file with XML manifest|Zip file with XML course structure XML file with or without zip|Zip is required if content being transferred|Content does not have to copy copied to the LMS server and can be hosted anywhere.|
 |Objectives|YES|YES|Objectives Metadata that can be used for sequencing logic.|Objectives Metadata. Does not affect course behavior|The cmi5 team avoided using objectives data to affect course behavior due to complexity of logic involved and lack of consensus.
