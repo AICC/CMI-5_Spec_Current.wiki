@@ -16,7 +16,7 @@ cmi5 Working Group Meeting Minutes – February 2nd, 2017
 
 **<u>Notes</u>**
 
-The group continued to work on a SCORM vs cmi5 comparison document.  The group drafted a table would be targeted for users of authoring tools, LMS systems, and content but not developers implementing cmi5/xapi features. 
+The group continued to work on a SCORM vs cmi5 comparison document.  The group drafted a high level table targeted to an audience that uses SCORM authoring tools, LMS systems, and SCORM content (but does not have technical knowledge of SCORM API use).
 
 
 > | Feature | SCORM | cmi5 | Description |
