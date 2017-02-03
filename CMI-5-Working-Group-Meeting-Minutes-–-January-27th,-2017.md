@@ -16,7 +16,12 @@ mi5 Working Group Meeting Minutes – January 27th, 2017
 
 **<u>Notes</u>**
 
-The group continued to work on a SCORM vs cmi5 comparison document.
+The group continued to work on a SCORM vs cmi5 comparison document.  It was agreed that an additional comparison table was needed for the next level of detail after the executive summary.  This table would be targeted for users of authoring tools, LMS systems, and content but not developers implementing cmi5/xapi features. 
+
+> SCORM User Table (Not SCORM implementer) - Comparison
+> * My content could reside in places other than my LMS
+> * More choices for data collection (SCORM you got a list, cmi5 you have a shorter list – but can add your own to it)
+	
 
 
 **All Previous cmi5 Meeting Minutes**
