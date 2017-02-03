@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – December 23rd, 2016
+cmi5 Working Group Meeting Minutes – January 6th, 2017
 
 **<u>Attendees</u>**
 
