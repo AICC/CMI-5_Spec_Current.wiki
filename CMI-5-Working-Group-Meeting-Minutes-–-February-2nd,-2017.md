@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – February 2nd, 2017
 * Charles Touron – USARMY CAC
 * Henry Ryng -InXSOL
 * Christopher Thompson - 
-* Giovanni Sorrento - 
+* Giovanni Sorrentino – E-CO e-Learning Studio
 * David Pesce - Exputo
 
 
