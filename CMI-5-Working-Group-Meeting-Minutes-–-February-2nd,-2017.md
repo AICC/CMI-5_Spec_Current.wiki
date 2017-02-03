@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – February 2nd, 2017
 * Ben Clark – Rustici Software
 * Charles Touron – USARMY CAC
 * Henry Ryng -InXSOL
-* Christopher Thompson - 
+* Christopher Thompson – Medcom Inc.
 * Giovanni Sorrentino – E-CO e-Learning Studio
 * David Pesce - Exputo
 
