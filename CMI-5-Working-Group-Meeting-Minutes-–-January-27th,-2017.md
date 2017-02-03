@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – January 27th, 2017
 * Freddie O'Connell – Rustici Software
 * Charles Touron – USARMY CAC
 * Henry Ryng -InXSOL
-* Christopher Thompson - 
+* Christopher Thompson – Medcom Inc.
 * Giovanni Sorrento - 
 * David Pesce - Exputo
 
