@@ -4,6 +4,7 @@ cmi5 Working Group Meeting Minutes – January 27th, 2017
 
 * Bill McDonald - cmi5 working group leader
 * Andy Johnson – ADL
+* Art Werkenthin - RISC, inc
 * Ben Clark – Rustici Software
 * Brian Miller – Rustici Software
 * Freddie O'Connell – Rustici Software
