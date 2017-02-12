@@ -6,11 +6,13 @@ cmi5 Working Group Meeting Minutes – February 9th, 2017
 * Andy Johnson – ADL
 * Art Werkenthin - RISC, inc
 * Ben Clark – Rustici Software
+* Brian Miller – Rustici Software
 * Charles Touron – USARMY CAC
-* Henry Ryng -InXSOL
+* Dennis Hall - eLearning Templates
 * Christopher Thompson – Medcom Inc.
 * Giovanni Sorrentino – E-CO e-Learning Studio
 * David Pesce - Exputo
+* Ray Lowery - Pratt & Whitney
 
 
 **<u>Notes</u>**
