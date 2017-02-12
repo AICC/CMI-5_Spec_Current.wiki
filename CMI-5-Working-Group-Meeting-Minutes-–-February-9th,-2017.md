@@ -17,7 +17,9 @@ cmi5 Working Group Meeting Minutes – February 9th, 2017
 
 **<u>Notes</u>**
 
-The group continued to work on a SCORM vs cmi5 comparison document.  More refinement was done on the tables, removing "rationale" and consolidating comments.  The document's current state is as follows:
+The group continued to work on a SCORM vs cmi5 comparison document.  More refinement was done on the tables, removing "rationale" and consolidating comments.  
+
+The document's current state is as follows:
 
 
 > ## Executive Summary
@@ -76,7 +78,7 @@ The group continued to work on a SCORM vs cmi5 comparison document.  More refine
 > | Centralized Content | No | Yes | SCORM didn&#39;t allow content to be distributed, much less allow it to be centralized.Cmi5 enables the notion of having a course in one location and accessed through multiple users and even through multiple authentication/authorizations. |
 > | Offline/Intermittent Play (Groundwork from Browserless Feature) | No | Yes | SCORM could only work offline if a custom player was used.  Content couldn&#39;t adjust to make this happen.cmi5 content can make an adjustment to work offline. |
 > | Instructor/Student &quot;Real-time&quot; Interactions | No | Yes | SCORM Instructors and Learners would be tracked completely separately with no means of data sharingCmi5 does not have specific feature for this, but use of xAPI allows for modular approaches that could enable sharing of information from the LRS.  |
-> | Flexible Content Types | No | Yes | SCORM classifications of content were &quot;SCO&quot; and &quot;asset&quot;xAPI allows for many activity types, which could allow (cmi5 doesn&#39;t implement this) specific behaviors for defined content types. |
+> | Flexible Content Types | No | Yes | SCORM classifications of content were &quot;SCO&quot; and &quot;asset&quot;  (cmi5 doesn&#39;t implement this) but xAPI allows for many activity types, which could allow  specific behaviors for defined content types. |
 
 **All Previous cmi5 Meeting Minutes**
 
