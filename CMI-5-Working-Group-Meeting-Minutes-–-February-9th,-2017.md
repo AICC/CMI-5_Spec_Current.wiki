@@ -44,10 +44,10 @@ The document's current draft is as follows:
 
 > | **Feature** | **SCORM** | **cmi5** | **Description** |
 > | --- | --- | --- | --- |
-> | Track &quot;anything&quot; | No | Yes | SCORM is constrained to a defined set of data elements.cmi5 allows you to define your own data elements in addition to predefined elements |
+> | Track &quot;anything&quot; | No | Yes | SCORM is constrained to a defined set of data elements.  cmi5 allows you to define your own data elements in addition to predefined elements |
 > | Mobile Friendly | No | Yes | A mobile app cannot be tracked with SCORM, but can with cmi5. |
 > | Host content anywhere | No | Yes | All SCORM content must reside in the LMS, cmi5 has no such restrictions (content can be located anywhere). |
-> | Can you get your data? | No | Yes | Most LMSs do not expose all of the data collected with SCORM.With cmi5, you can access to all the data in standard way.You can make your own report writers. |
+> | Can you get your data? | No | Yes | Most LMSs do not expose all of the data collected with SCORM.  With cmi5, you can access to all the data in standard way.You can make your own report writers. |
 > | Offline Friendly | No | Yes | SCORM requires a continuous connection to a LMS and cmi5 does not. It is therefore possible to design offline cmi5 content. |
 > | Extensibility | No | Yes | With cmi5, you can collect any data you want from your learning content.Your LMS will use an LRS to support cmi5.  With an LRS you can build a learning ecosystem beyond the LMS, easily connecting to other systems. |
 
@@ -61,7 +61,7 @@ The document's current draft is as follows:
 > | --- | --- | --- | --- |
 > | Content Package | YES | YES | SCORM has a package containing local content with an XML manifest that details course structure and all resources. cmi5 has an XML course structure that can reference remote or local content. Both have a ZIP file for transferring content (locally).|
 > | Objectives | YES | YES | SCORM has Objectives Metadata that can be used for sequencing logic (called &quot;simple sequencing&quot;).cmi5 has objective metadata that does not affect course behavior.   |
-> | Remediation | YES | NO | With SCORM remediation can be implemented by &quot;simple sequencing&quot; logic rules.cmi5 has no remediation rules.  Remediation is content and LMS vendor specific. |
+> | Remediation | YES | NO | With SCORM remediation can be implemented by &quot;simple sequencing&quot; logic rules.  cmi5 has no remediation rules.  Remediation is content and LMS vendor specific. |
 > | Prerequisites | Yes | No | With SCORM prerequisites can be implemented by &quot;simple sequencing&quot; logic rules.cmi5 has the notion of &quot;MoveOn&quot; criteria for completion of individual AU or groups of AU |
 > | Content Launch | Yes | Yes | JavaScript parent/opener with JavaScript communication object/API. The LMS determines how the content is redirected/launched to (pop up window, iframe, redirect) Launch URL with parameters for Web services communication. The course structure settings determine windowing (&quot;own window&quot; or &quot;any window&quot;) |
 > | Communication Interface | Yes | Yes | JavaScript communication object/API. Restful Web Service (xAPI) |
@@ -75,9 +75,9 @@ The document's current draft is as follows:
 > | Data Readability | No | Yes | Could not read SCORM data directly, reliance on Database. cmi5 – the xAPI based JSON / Document structure allows for common definition. |
 > | Data Portability | No | Yes | SCORM data did not allow for easy import/export.With cmi5 its (xAPI based) JSON structure allows for easy portability across known/popular database architectures and exported to other systems |
 > | Scalable Data Size | No | Yes | SCORM had a notion of controlling the size of data fields. cmi5 does not proscribe data size. |
-> | Centralized Content | No | Yes | SCORM didn&#39;t allow content to be distributed, much less allow it to be centralized.Cmi5 enables the notion of having a course in one location and accessed through multiple users and even through multiple authentication/authorizations. |
-> | Offline/Intermittent Play (Groundwork from Browserless Feature) | No | Yes | SCORM could only work offline if a custom player was used.  Content couldn&#39;t adjust to make this happen.cmi5 content can make an adjustment to work offline. |
-> | Instructor/Student &quot;Real-time&quot; Interactions | No | Yes | SCORM Instructors and Learners would be tracked completely separately with no means of data sharingCmi5 does not have specific feature for this, but use of xAPI allows for modular approaches that could enable sharing of information from the LRS.  |
+> | Centralized Content | No | Yes | SCORM didn&#39;t allow content to be distributed, much less allow it to be centralized.  cmi5 enables the notion of having a course in one location and accessed through multiple users and even through multiple authentication/authorizations. |
+> | Offline/Intermittent Play (Groundwork from Browserless Feature) | No | Yes | SCORM could only work offline if a custom player was used.  Content couldn&#39;t adjust to make this happen.  cmi5 content can make an adjustment to work offline. |
+> | Instructor/Student &quot;Real-time&quot; Interactions | No | Yes | SCORM Instructors and Learners would be tracked completely separately with no means of data sharing.  cmi5 does not have specific feature for this, but use of xAPI allows for modular approaches that could enable sharing of information from the LRS.  |
 > | Flexible Content Types | No | Yes | SCORM classifications of content were &quot;SCO&quot; and &quot;asset&quot;  (cmi5 doesn&#39;t implement this) but xAPI allows for many activity types, which could allow  specific behaviors for defined content types. |
 
 **All Previous cmi5 Meeting Minutes**
