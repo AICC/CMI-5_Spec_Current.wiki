@@ -19,7 +19,7 @@ cmi5 Working Group Meeting Minutes – February 9th, 2017
 
 The group continued to work on a SCORM vs cmi5 comparison document.  More refinement was done on the tables, removing "rationale" and consolidating comments.  
 
-The document's current state is as follows:
+The document's current draft is as follows:
 
 
 > ## Executive Summary
