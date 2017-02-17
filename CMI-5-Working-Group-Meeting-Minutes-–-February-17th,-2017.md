@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – February 17th, 2017
 * Giovanni Sorrentino – E-CO e-Learning Studio
 * David Pesce - Exputo
 * Ray Lowery - Pratt & Whitney
-* Simon Ward - Britsafe
+* Simon Ward - British Safety Council
 * Xavier Hahn - Mind On Site
 * Henry Ryng - InXSOL
 * Steven Warwick - Health Decisions
