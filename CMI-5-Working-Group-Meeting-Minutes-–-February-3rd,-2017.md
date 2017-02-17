@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – February 2nd, 2017
+cmi5 Working Group Meeting Minutes – February 3rd, 2017
 
 **<u>Attendees</u>**
 
