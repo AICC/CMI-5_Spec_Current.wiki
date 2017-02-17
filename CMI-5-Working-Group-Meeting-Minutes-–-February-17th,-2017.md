@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – February 17th, 2017
 * Simon Ward - Britsafe
 * Xavier Hahn - Mind On Site
 * Henry Ryng - InXSOL
-* Steven Warwick - 
+* Steven Warwick - Health Decisions
 
 **<u>Notes</u>**
 
