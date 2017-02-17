@@ -1,3 +1,11 @@
+
+***
+
+# Working Draft as of Feb 17th, 2017
+##cmi5 vs SCORM Comparison Document
+
+***
+
 Overview
 
 Executive Summary
@@ -37,17 +45,16 @@ The following is a side-by-side comparison of SCORM to cmi5 at a detailed featur
 
 | **Feature** | **SCORM** | **cmi5** | **Comments** |
 | --- | --- | --- | --- |
-| Content Package | YES | YES | SCORM has a package containing local content with an XML manifest that details course structure and all resources. cmi5 has an XML course structure that can reference remote or local content. Both have a ZIP file for transferring content (locally). |
+| Content Package | YES | YES | SCORM has a package containing local content with an XML manifest that details course structure and all resources.cmi5 has an XML course structure that can reference remote or local content.Both have a ZIP file for transferring content (locally). |
 | Objectives | YES | YES | SCORM has Objectives Metadata that can be used for sequencing logic (called &quot;simple sequencing&quot;).cmi5 has objective metadata that does not affect course behavior.   |
 | Remediation | YES | NO | With SCORM remediation can be implemented by &quot;simple sequencing&quot; logic rules.cmi5 has no remediation rules.  Remediation is content and LMS vendor specific. |
-| Prerequisites | Yes | No | With SCORM,  prerequisites can be implemented by &quot;simple sequencing&quot; logic rules.cmi5 has the notion of &quot;MoveOn&quot; criteria for completion of individual AU or groups of AU. |
-| Content Launch | Yes | Yes | SCORM uses as JavaScript parent/opener with JavaScript communication object/API provided by the LMS. The LMS determines how the content is redirected/launched to (pop up window, iframe, re-direct). The Content must discover the object/API.cmi5 uses a lLaunch URL with parameters for Web services communication. The course structure settings determine windowing (&quot;own window&quot; or &quot;any window&quot;) used by the LMS to launch the content. The content uses query string parameters to discover thexAPI endpointfor recording data. |
-| Communication Interface | Yes | Yes | SCORM uses a LMS-provided JavaScript runtime communication object/API that the content discovers and makes calls and receivesresponses..cmi5 uses a RESTfulRestfulwWeb sService (xAPI) that the content uses to send requests/receive responses with JSON data structures. |
-| Course Metadata | Yes | Yes | SCORM has IMS manifest that uses the LOM metadata specification to describe content (SCO&#39;s).cmi5 has a Activity Definition, State API, cCourse sStructure file with defined content (AU) metadata and is extensible for content vendor-specific metadata. |
-| Additional Authorization Protocols | No | Yes | All communication with JavaScript made injection very easy. Use of tokens and fetch URL is more secure. |
-| Content Defined Data | No | Yes | SCORM data collection is restricted to No fields beyond those defined in data elements defined in the SCORM Data Model. With cmi5,there is a smaller set of defined data elements than SCORM and is highly extensible through the uUse of xAPI allows any data to be tracked.  These Statements would be cmi5-allowed. |
-| Browser-less Capability | No | Yes | For all practical purposes, SCORM is dependent on browser delivery due to the use of JavaScript API/object for communication.  - Technically not possible. cmi5 uses a RESTful web service(- Use of xAPI)and allowsuse a a JSON data format,  and HTTP, neither of which rely on a browser. |
-| Distributed Content | No | Yes | With All SCORM all content is required  needed to be located in the package and typic. With cmi5, no such restrictions. |
+| Prerequisites | Yes | No | With SCORM, prerequisites can be implemented by &quot;simple sequencing&quot; logic rules.cmi5 has the notion of &quot;MoveOn&quot; criteria for completion of individual AU or groups of AU. |
+| Content Launch | Yes | Yes | SCORM uses as JavaScript parent/opener with JavaScript communication object/API provided by the LMS. The LMS determines how the content is redirected/launched to (pop up window, iframe, re-direct). The Content must discover the object/API.cmi5 uses a launch URL with parameters for Web services communication. The course structure settings determine windowing (&quot;own window&quot; or &quot;any window&quot;) used by the LMS to launch the content. The content uses query string parameters to discover the xAPI endpoint for recording data. |
+| Communication Interface | Yes | Yes | SCORM uses a LMS-provided JavaScript runtime communication object/API that the content discovers and makes calls and receives responses.cmi5 uses a RESTful web service (xAPI) that the content uses to send requests/receive responses with JSON data structures. |
+| Course Metadata | Yes | Yes | SCORM has IMS manifest that uses the LOM metadata specification to describe content (SCO&#39;s). cmi5 has a course structure file with defined content (AU) metadata and is extensible for content vendor-specific metadata. |
+| Content Defined Data | No | Yes | SCORM data collection is restricted to data elements defined in the SCORM Data Model. With cmi5, there is a smaller set of defined data elements than SCORM and is highly extensible through the use of xAPI.   |
+| Browser-less Capability | No | Yes | For all practical purposes, SCORM is dependent on browser delivery due to the use of JavaScript API/object for communication.  cmi5 uses a RESTful web service (xAPI) and use a JSON data format, neither of which rely on a browser. |
+| Distributed Content | No | Yes | With SCORM all content is required to be located in the package and typicWith cmi5, no such restrictions. |
 | Flexible Technology Stack | No | Yes | SCORM required JavaScript and XML. cmi5 only relies on HTTP, which would be hard to replace. |
 | Data Access | No | Yes | In SCORM, the only specification protocol for returning data was available at Run-Time for the current user within current SCO only.  Access to data required access to the Database (which is outside the scope of SCORM.cmi5 uses xAPI which has querying (GET Requests) built-in to allow return of data.  LRSs cannot be write-only. All elements of data are exposed in a defined manner.). |
 | Data Readability | No | Yes | Could not read SCORM data directly, reliance on Database. cmi5 – the xAPI based JSON / Document structure allows for common definition. |
