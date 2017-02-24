@@ -8,7 +8,7 @@ The following products that have currently implemented cmi5:
 * [iSpring Solutions iSpring Suite (Content Authoring Tool)](http://www.ispringsolutions.com/)
 * [Rustici Software SCORM Engine (LMS Middleware)](http://scorm.com/scorm-solved/scorm-engine/)
 * [Rustici Software SCORM Driver (Content Middleware)](http://scorm.com/scorm-solved/scorm-driver/driver-cmi5/)
-* [Rustici Software SCORM Cloud (LRS)](http://scorm.com/scorm-solved/scorm-cloud-features/)
+* [Rustici Software SCORM Cloud (LMS/LRS)](http://scorm.com/scorm-solved/scorm-cloud-features/)
 
 The following companies have announced plans to support cmi5 
 
