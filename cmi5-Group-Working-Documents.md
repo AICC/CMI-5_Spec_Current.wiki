@@ -4,6 +4,6 @@ _**Note: The following are "informal" working documents used for collaboration b
 
 * [[cmi5 Conformance Testing Working Draft | cmi5 Conformance Testing Working Draft]]
 * [[cmi5 vs SCORM Comparison Document | cmi5 vs SCORM Comparison Document]]
-
+* [[cmi5 vs SCORM Comparison Document | cmi5 vs SCORM Comparison Document]]
 
 ***
