@@ -1,0 +1,33 @@
+cmi5 Working Group Meeting Minutes – March 3rd, 2017
+
+**<u>Attendees</u>**
+
+* Bill McDonald - cmi5 working group leader
+* Brian Miller – Rustici Software
+* Art Werkenthin - RISC, Inc.
+* Dennis Hall - eLearning Templates
+* Christopher Thompson – Medcom Inc.
+* Giovanni Sorrentino – E-CO e-Learning Studio
+* Xavier Hahn - Mind On Site
+* Henry Ryng - InXSOL
+* Steven Warwick - Health Decisions
+
+**<u>Notes</u>**
+
+**<u>SCORM vs cmi5 comparison Document</u>** 
+
+The group continued to work on a SCORM vs cmi5 comparison document.  More refinement was done on the detailed comparison table.  The following changes were made:
+* Remove the entry for "Flexible Technology Stack" as it was redundant.
+* Rename "Browser less Capability" to "Client Agnostic" 
+* Modified definition for "Distributed Content"
+
+**<u>Issue </u>** 
+
+
+**All Previous cmi5 Meeting Minutes**
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**cmi5 on GitHub:**
+
+https://github.com/AICC/CMI-5_Spec_Current
