@@ -1,7 +1,7 @@
 
 ***
 
-# Working Draft as of Mar 3rd, 2017
+# Working Draft as of Mar 10th, 2017
 ##cmi5 vs SCORM Comparison Document
 
 ***
