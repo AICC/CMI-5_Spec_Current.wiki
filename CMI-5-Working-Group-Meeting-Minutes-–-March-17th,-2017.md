@@ -41,7 +41,11 @@ The cmi5 adoption document was modified to add the following:
 
 **<u>Related xAPI Community Groups</u>** 
 
-The group discussed a list of existing xAPI community groups and their level of activity.   
+The group discussed a list of existing xAPI community groups and their level of activity.  It is desired to establish a a regular status update from representatives of these groups.
+
+**<u>ADL Website - cmi5 references</u>** 
+
+The group discussed the inconsistent naming of cmi5 on the ADL website and missing references to the cmi5 project after the website re-organization.  Bill McDonald will coordinate with Rob Chadwick (ADL) to update references to the cmi5 project.
 
 
 **<u>Discussion for next week</u>** 
