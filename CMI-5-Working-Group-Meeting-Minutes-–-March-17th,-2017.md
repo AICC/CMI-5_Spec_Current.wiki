@@ -22,8 +22,14 @@ cmi5 Working Group Meeting Minutes – March 10th, 2017
 
 **<u>SCORM vs cmi5 comparison Document</u>** 
 
-The group continued to work on a SCORM vs cmi5 comparison document.  More refinement was done on the detailed comparison table.  The following changes were made:
+The group finished work on a SCORM vs cmi5 comparison document.  More refinement was done on the detailed comparison table.  The following changes were made:
 
+* **Offline Use** - was removed
+* **Instructor/Student "Real-time" Interactions** - was removed
+* **Support for Non-traditional Learning Types** - was added
+* **Flexible Content Types** - was modified
+
+The completed SCORM vs cmi5 comparison document will be added to the cmi5 GitHub.io site
 
 [See current working draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
 
