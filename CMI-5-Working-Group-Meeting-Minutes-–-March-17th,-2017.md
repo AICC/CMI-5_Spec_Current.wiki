@@ -29,7 +29,6 @@ The group finished work on a SCORM vs cmi5 comparison document.  More refinement
 * **Support for Non-traditional Learning Types** - was added
 * **Flexible Content Types** - was modified
 
-The completed SCORM vs cmi5 comparison document will be added to the cmi5 GitHub.io site
 
 **<u>cmi5 adoption</u>** 
 
