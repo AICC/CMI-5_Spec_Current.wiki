@@ -1,7 +1,5 @@
 # cmi5 Adoption (draft)
 
-***
-
 The following products that have currently implemented cmi5:
 
 * [RISC Inc. Virtual Training Assistant™ (LMS)](http://risc-inc.com/)
