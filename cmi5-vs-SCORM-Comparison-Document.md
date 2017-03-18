@@ -1,13 +1,11 @@
 
 ***
 
-# Working Draft as of Mar 10th, 2017
+# Working Draft as of Mar 17th, 2017
 ##cmi5 vs SCORM Comparison Document
 
 ***
-Overview
-
-Executive Summary
+### Executive Summary
 
 SCORM is a technical standard developed by Advanced Distributed Learning Initiative (ADL) over 16 years ago that governs how online learning content and Learning Management Systems (LMSs) communicate with each other.  It is the mature de facto industry standard for e-learning interoperability the pre-dates mobile learning and IOT.
 
@@ -23,7 +21,7 @@ cmi5 provides the following functionality that SCORM does not:
 
 
 
-SCORM vs. cmi5 Comparison for L&amp;D Professionals
+**<u>SCORM vs. cmi5 Comparison for L&amp;D Professionals</u>**
 
 The following table provides a high level comparison of SCORM to cmi5 for learning &amp; development professionals who develop/deliver SCORM content.
 
@@ -38,7 +36,7 @@ The following table provides a high level comparison of SCORM to cmi5 for learni
 
 
 
-SCORM vs. cmi5 Detailed Comparison
+**<u>SCORM vs. cmi5 Detailed Comparison</u>**
 
 The following is a side-by-side comparison of SCORM to cmi5 at a detailed feature level.
 
@@ -59,6 +57,5 @@ The following is a side-by-side comparison of SCORM to cmi5 at a detailed featur
 | Data Readability | No | Yes | With SCORM, the structure of data is not defined so the data format varies from system to system.cmi5 is xAPI based with a standardized JSON / document structure. |
 | Data Portability | No | Yes | SCORM runtime data does not allow for easy import/export. The cmi5 JSON structure allows for easy portability across systems. |
 | Distributed Content | No | Yes | Native SCORM content effectively does not support distributed content delivery.cmi5 natively enables distribute content delivery. |
-| Offline/Intermittent Play (Groundwork from Browserless Feature) | No | Yes | SCORM could only work offline if a custom player was used.  Content couldn&#39;t adjust to make this happen.cmi5 content can make an adjustment to work offline. |
-| Instructor/Student &quot;Real-time&quot; Interactions | No | Yes | SCORM Instructors and Learners would be tracked completely separately with no means of data sharingCmi5 does not have specific feature for this, but use of xAPI allows for modular approaches that could enable sharing of information from the LRS.  |
-| Flexible Content Types | No | Yes | SCORM classifications of content were &quot;SCO&quot; and &quot;asset&quot;xAPI allows for many activity types, which could allow (cmi5 doesn&#39;t implement this) specific behaviors for defined content types. |
+| Flexible Content Types | No | Yes | In SCORM, content types are limited to &quot;SCO&quot; and &quot;asset&quot;cmi5 uses xAPI which allows for many activity types. |
+| Support for Non-traditional Learning Types | No | Yes | SCORM is constrained to single-user, self-paced, browser-based learning.Since cmi5, is xAPI based it does not have these constraints. |
