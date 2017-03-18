@@ -31,20 +31,32 @@ The group finished work on a SCORM vs cmi5 comparison document.  More refinement
 
 The completed SCORM vs cmi5 comparison document will be added to the cmi5 GitHub.io site
 
-[See current working draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
-
-
- best practice for cmi5 content. 
-
 **<u>cmi5 adoption</u>** 
 
+The cmi5 adoption document was modified to add the following:
+
+> If you have a cmi5 enabled product and would like it to be added to this list, please notify us on our GitHub issues list. (use “cmi5 Adoption List” Label). (link to issues list)
+>
+>
+> The cmi5 working group has not tested or certified these products for cmi5 compliance.  (Nor does it endorse or certify product quality.)
+
+**<u>Related xAPI Community Groups</u>** 
+
+The group discussed a list of existing xAPI community groups and their level of activity.   
 
 
+**<u>Discussion for next week</u>** 
+* Review updates to cmi5 github io site (http://aicc.github.io/CMI-5_Spec_Current/)
+   * cmi5 vs SCORM Comparision Document
+   * cmi5 adoption document
+* Draft a press release for cmi5 comparision document 
+* Discuss Best Practices for Error Conditions
 
-**All Previous cmi5 Meeting Minutes**
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
-**cmi5 on GitHub:**
+**<u>cmi5 on GitHub:</u>** 
 
 https://github.com/AICC/CMI-5_Spec_Current
