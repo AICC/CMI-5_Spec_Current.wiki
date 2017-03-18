@@ -1,4 +1,4 @@
-Mar 17th, 2017
+Rev Mar 17th, 2017
 
 # cmi5 vs SCORM Comparison
 
