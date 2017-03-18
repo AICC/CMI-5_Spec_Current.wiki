@@ -1,10 +1,7 @@
+Mar 17th, 2017
 
-***
+# cmi5 vs SCORM Comparison
 
-# Working Draft as of Mar 17th, 2017
-##cmi5 vs SCORM Comparison Document
-
-***
 ### Executive Summary
 
 SCORM is a technical standard developed by Advanced Distributed Learning Initiative (ADL) over 16 years ago that governs how online learning content and Learning Management Systems (LMSs) communicate with each other.  It is the mature de facto industry standard for e-learning interoperability the pre-dates mobile learning and IOT.
@@ -21,7 +18,7 @@ cmi5 provides the following functionality that SCORM does not:
 
 
 
-**<u>SCORM vs. cmi5 Comparison for L&amp;D Professionals</u>**
+### SCORM vs. cmi5 Comparison for L&amp;D Professionals
 
 The following table provides a high level comparison of SCORM to cmi5 for learning &amp; development professionals who develop/deliver SCORM content.
 
@@ -36,7 +33,7 @@ The following table provides a high level comparison of SCORM to cmi5 for learni
 
 
 
-**<u>SCORM vs. cmi5 Detailed Comparison</u>**
+### SCORM vs. cmi5 Detailed Comparison
 
 The following is a side-by-side comparison of SCORM to cmi5 at a detailed feature level.
 
