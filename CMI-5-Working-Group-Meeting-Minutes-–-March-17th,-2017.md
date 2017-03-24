@@ -14,7 +14,7 @@ cmi5 Working Group Meeting Minutes – March 17th, 2017
 * David Pesce - Exputo
 * Clayton Miller - NexPort Engineering
 * Tom King - Bluewater
-* Charles Touron - 
+* Charles Touron - USARMY CAC
 
 
 
