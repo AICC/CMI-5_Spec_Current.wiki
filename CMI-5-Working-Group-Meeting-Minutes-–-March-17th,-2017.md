@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – March 17th, 2017
 * Steven Warwick - Health Decisions
 * Ray Lowery - Pratt & Whitney
 * David Pesce - Exputo
-* Clayton Miller - NextReport Engineering
+* Clayton Miller - NexPort Engineering
 * Tom King - Bluewater
 * Charles Touron - 
 
