@@ -14,6 +14,7 @@ cmi5 Working Group Meeting Minutes – March 17th, 2017
 * David Pesce - Exputo
 * Clayton Miller - NextReport Engineering
 * Tom King - Bluewater
+* Charles Touron - 
 
 
 
