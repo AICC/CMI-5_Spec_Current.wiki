@@ -21,7 +21,7 @@ cmi5 Working Group Meeting Minutes – March 31st, 2017
 **<u>Notes</u>**
 
 * ADL update of press release draft
-* Art W to re-issue press release and new cmi5 article at FocusON - June 20th
+* Art W to re-issue press release and new cmi5 article at FocusON - June 20th - SanDiego
 * expansion of SCORM vs cmi5 detail table
 * Best Practices - add error handling
 * Disconnected Use discussion
