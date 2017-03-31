@@ -14,7 +14,7 @@ cmi5 Working Group Meeting Minutes – March 31st, 2017
 * David Pesce - Exputo
 * Clayton Miller - NexPort Engineering
 * Ediana Gomez - ELearning TEKnologies, LLC
-* Giovanni Sorrentino -
+* Giovanni Sorrentino – E-CO e-Learning Studio
 
 
 
