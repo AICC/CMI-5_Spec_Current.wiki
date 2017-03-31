@@ -24,10 +24,10 @@ cmi5 Working Group Meeting Minutes – March 31st, 2017
 * Art W to re-issue press release and new cmi5 article at FocusON - June 20th
 * expansion of SCORM vs cmi5 detail table
 * Best Practices - add error handling
-
 * Disconnected Use discussion
+* Future Feature - Fetch/Simplify Launch
 * Offline events discussion
-
+*
 **<u>Discussion for next week</u>** 
 * Best Practices - add error handling
 * Expanded Defintions of SCORm vs cmi5
