@@ -1,4 +1,3 @@
-DRAFT
 cmi5 Working Group Meeting Minutes – March 31st, 2017
 
 **<u>Attendees</u>**
