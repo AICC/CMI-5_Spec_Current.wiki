@@ -45,4 +45,4 @@ https://github.com/AICC/CMI-5_Spec_Current/wiki
 
 **<u>cmi5 on GitHub:</u>** 
 
-https://github.com/AICC/CMI-5_Spec_Current
+http://aicc.github.io/CMI-5_Spec_Current/
