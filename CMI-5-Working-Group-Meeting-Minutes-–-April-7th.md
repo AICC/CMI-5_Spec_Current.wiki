@@ -40,6 +40,8 @@ The group developed detailed sections for the following items in the detailed co
 * Remediation
 * Prerequisites
 
+See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
+
 And changed the description language for _Prerequisites_ as follows:
 
 > With SCORM, prerequisites can be implemented by "simple sequencing" logic rules. cmi5 has the notion of "MoveOn" criteria for the completion of individual AU’s.
