@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – March 24th, 2017
 * Clayton Miller - NexPort Engineering
 * Christopher Thompson -
 * Patrick Selby - LexisNexis
-* Charles Touron - 
+* Charles Touron - USARMY CAC
 
 
 **<u>Notes</u>**
