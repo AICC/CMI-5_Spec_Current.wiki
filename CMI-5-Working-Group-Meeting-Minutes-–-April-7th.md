@@ -16,6 +16,13 @@ cmi5 Working Group Meeting Minutes – April 7th, 2017
 
 **<u>Notes</u>**
 
+**cmi5 adoption/promotion**
+
+The group discussed maintenance of the cmi5 adopters page (http://aicc.github.io/CMI-5_Spec_Current/adoption/) and agreed not to place vendor press release links on it.
+The discussion was prompted by the discovery of a press release this week from an LMS vendor announcing cmi5 support.
+The group will instead reach out to vendors making such announcements and ask if they would like to be added.
+
+
 **New Best Practices**
 
 The group agreed to add the following best practices:
