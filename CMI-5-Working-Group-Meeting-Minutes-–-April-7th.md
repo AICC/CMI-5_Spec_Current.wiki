@@ -16,6 +16,29 @@ cmi5 Working Group Meeting Minutes – April 7th, 2017
 
 **<u>Notes</u>**
 
+**New Best Practices**
+
+The group agreed to add the following best practices:
+
+> **Best Practice #9**  - If an AU sends a statement that doesn’t conform to cmi5, the LMS should reject it (see section 6.3 of cmi5 specification) and return an HTTP error 403.
+
+> **Best Practice #10** - LMS Administrators should use caution when changing the moveOn property: the AU may not have the capability of sending statements required by any moveOn value that was not in the original course structure. It is recommended that all changes to course structures after import be tested prior to learner assignment.
+
+**SCORM vs cmi5 Comparison Document**
+
+The group developed detailed sections for the following items in the detailed comparisons table:
+
+* Content Package
+* Objectives
+* Remediation
+* Prerequisites
+
+And changed the description language for _Prerequisites_ as follows:
+
+> With SCORM, prerequisites can be implemented by "simple sequencing" logic rules. cmi5 has the notion of "MoveOn" criteria for the completion of individual AU’s.
+
+
+
 **<u>Discussion for next week</u>** 
 * Expanded Definitions of SCORM vs cmi5
 
