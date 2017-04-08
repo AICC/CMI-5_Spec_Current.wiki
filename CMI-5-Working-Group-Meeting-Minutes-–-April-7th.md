@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – April 7th, 2017
 * David Pesce - Exputo
 * Clayton Miller - NexPort Engineering
 * Giovanni Sorrentino – E-CO e-Learning Studio
-* Charles Touron - 
+* Charles Touron – USARMY CAC
 
 
 
