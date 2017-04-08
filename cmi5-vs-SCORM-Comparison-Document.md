@@ -56,3 +56,42 @@ The following is a side-by-side comparison of SCORM to cmi5 at a detailed featur
 | Distributed Content | No | Yes | Native SCORM content effectively does not support distributed content delivery.cmi5 natively enables distribute content delivery. |
 | Flexible Content Types | No | Yes | In SCORM, content types are limited to &quot;SCO&quot; and &quot;asset&quot;cmi5 uses xAPI which allows for many activity types. |
 | Support for Non-traditional Learning Types | No | Yes | SCORM is constrained to single-user, self-paced, browser-based learning.Since cmi5, is xAPI based it does not have these constraints. |
+
+
+### **Content Package**
+
+SCORM has a package containing local content with an XML manifest that details course structure and all resources. cmi5 has an XML course structure that can reference remote or local content. Both have a ZIP file for transferring content (locally).
+
+The cmi5 Course Package is defined in section 14.0 of the cmi5 Specification.
+
+There are basically two formats for the package.  It can either be zipped (using either Zip32 or Zip64) or not zipped.  The Zip64 option is for larger cmi5 packages.  This is an improvement over SCORM where Zip32 was the standard package format.
+
+For packages that do not include content media, a cmi5 package can simply be an XML file (which has the course structure and fully qualified links to the content).
+
+For any content you include in the cmi5 course package, you must use relative URL&#39;s in the course structure.  It will be the job of the LMS to position your content on the web server so that your relative URL&#39;s work properly (in the same manner as SCORM).
+
+### **Objectives**
+
+SCORM has Objectives Metadata that can be used for sequencing logic (called &quot;simple sequencing&quot;). cmi5 has objective metadata that does not affect course behavior.
+
+Given the experience with SCORM, cmi5 was intentionally designed to not include sequencing rules in the course structure.  The rationale being that the customers of course structures would rather choose their own sequencing rules based on their business needs.
+
+### **Remediation**
+
+With SCORM remediation can be implemented by &quot;simple sequencing&quot; logic rules.  cmi5 has no remediation rules. Remediation is content and LMS vendor specific.  (for the same reasons stated for Objectives)
+
+### **Prerequisites**
+
+With SCORM, prerequisites can be implemented by &quot;simple sequencing&quot; logic rules. cmi5 has the notion of &quot;MoveOn&quot; criteria for completion of individual AU&#39;s.
+
+Each assignable unit (AU) in a cmi5 course has an associated &quot;moveOn&quot; property (see Section 13.1.4 of the cmi5 specification).  The cmi5 moveOn value is used by the LMS to determine if the AU has been sufficiently completed in order to &quot;move on&quot; to the next AU.  The following values are allowed for the moveOn property.
+
+- **Passed -** If the LMS receives a statement with the verb &quot;Passed&quot;, then the LMS will consider the AU satisfied.
+- **Completed** - If the LMS receives a statement with the verb &quot;Completed&quot;, then the LMS will consider the AU satisfied.
+
+- **CompletedAndPassed** - In this case the LMS must receive two statements; one with the cmi5 verb &quot;Completed&quot; and one with the cmi5 verb &quot;Passed&quot;.  The AU is considered satisfied only when both statements have been received.
+- **CompletedOrPassed** - If the LMS receives a statement with either of the cmi5 verbs &quot;Completed&quot; or &quot;Passed&quot;, then the LMS will consider the AU satisfied.
+- **NotApplicable** - The LMS will consider the AU satisfied as soon as the student registers for the course.
+
+It is important to note that there is nothing in the specification to prevent the LMS Administrator from changing the cmi5 moveOn criteria (see Section 10 of the cmi5 specification).  For this reason the specification requires that the LMS write the current value of the moveOn property to the State API document.
+
