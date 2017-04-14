@@ -39,8 +39,7 @@ The group created the following section to describe _Content Launch_ in more det
 > cmi5 uses a launch URL with parameters for Web services communication.
 > The content uses query string parameters to discover the xAPI endpoint for recording data.  This method of discovery is more reliable as the query string is always available to the content.
 
-
-
+See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
 
 
 
