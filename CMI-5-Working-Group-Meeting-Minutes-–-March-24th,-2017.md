@@ -7,7 +7,7 @@ cmi5 Working Group Meeting Minutes – March 24th, 2017
 * Art Werkenthin - RISC, Inc.
 * Dennis Hall - Learning Templates
 * Clayton Miller - NexPort Engineering
-* Christopher Thompson -
+* Christopher Thompson – Medcom Inc.
 * Patrick Selby - LexisNexis
 * Charles Touron - USARMY CAC
 
