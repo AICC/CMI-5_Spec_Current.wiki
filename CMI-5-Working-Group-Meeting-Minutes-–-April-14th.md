@@ -25,9 +25,10 @@ GitHub markdown is not properly displaying headings in the cmi5 spec. Andy Johns
 **SCORM vs. cmi5 Comparison Document**
 
 The group updated the _Content Launch_ entry for the detailed comparison table as follows:
-
-> | Content Launch | Yes | Yes | SCORM uses a JavaScript parent/opener with JavaScript communication object/API provided by the LMS.  cmi5 uses a launch URL with parameters for Web services communication.  This launch mechanism does not necessarily require a browser and content can reside on different domains/platforms.  Content can be launched in a mobile app with cmi5. |
+> | **Feature** | **SCORM** | **cmi5** | **Comments** |
 > | --- | --- | --- | --- |
+> | Content Launch | Yes | Yes | SCORM uses a JavaScript parent/opener with JavaScript communication object/API provided by the LMS.  cmi5 uses a launch URL with parameters for Web services communication.  This launch mechanism does not necessarily require a browser and content can reside on different domains/platforms.  Content can be launched in a mobile app with cmi5. |
+
 
 The group created the following section to describe _Content Launch_ in more detail (re purposing previous table entry):
 
