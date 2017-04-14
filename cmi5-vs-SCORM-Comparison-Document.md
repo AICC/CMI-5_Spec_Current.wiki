@@ -98,3 +98,6 @@ Each assignable unit (AU) in a cmi5 course has an associated &quot;moveOn&quot; 
 
 It is important to note that there is nothing in the specification to prevent the LMS Administrator from changing the cmi5 moveOn criteria (see Section 10 of the cmi5 specification).  For this reason the specification requires that the LMS write the current value of the moveOn property to the State API document.
 
+### **Content Launch**
+
+SCORM uses a JavaScript parent/opener with a JavaScript communication object/API provided by the LMS.  The content must discover the object/API via recursively searching the browser window tree. cmi5 uses a launch URL with parameters for Web services communication. The content uses query string parameters to discover the xAPI endpoint for recording data.  This method of discovery is more reliable as the query string is always available to the content.
