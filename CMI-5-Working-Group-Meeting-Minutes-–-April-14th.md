@@ -22,23 +22,24 @@ Another LMS vendor put out a press release this week for cmi5.  Dennis Hall will
 
 GitHub markdown is not properly displaying headings in the cmi5 spec. Andy Johnson will research this issue.
 
+**SCORM vs. cmi5 Comparison Document**
 
-**SCORM vs cmi5 Comparison Document**
+The group updated the _Content Launch_ entry for the detailed comparison table as follows:
 
-The group simplified the entry for _Content Launch_ in the detailed comparison table and moved the original wording to a separate section.
+> | Content Launch | Yes | Yes | SCORM uses a JavaScript parent/opener with JavaScript communication object/API provided by the LMS.  cmi5 uses a launch URL with parameters for Web services communication.  This launch mechanism does not necessarily require a browser and content can reside on different domains/platforms.  Content can be launched in a mobile app with cmi5. |
+> | --- | --- | --- | --- |
+
+The group created the following section to describe _Content Launch_ in more detail (re purposing previous table entry):
+
+> **Content Launch**
+>
+> SCORM uses a JavaScript parent/opener with a JavaScript communication object/API provided by the LMS.
+> The content must discover the object/API via recursively searching the browser window tree.
+> cmi5 uses a launch URL with parameters for Web services communication.
+> The content uses query string parameters to discover the xAPI endpoint for recording data.  This method of discovery is more reliable as the query string is always available to the content.
 
 
 
-cmi5 uses a launch URL with parameters for Web services communication. 
-
-This launch mechanism does not necessarily require a browser and content can reside on different domains/platforms.  Content can be launched in a mobile app with cmi5.
-
-
-See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
-
-And changed the description language for _Prerequisites_ as follows:
-
-> With SCORM, prerequisites can be implemented by "simple sequencing" logic rules. cmi5 has the notion of "MoveOn" criteria for the completion of individual AU’s.
 
 
 
