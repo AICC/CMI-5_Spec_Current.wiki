@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – April 14th, 2017
 * Dennis Hall - Learning Templates
 * Clayton Miller - NexPort Engineering
 * Henry Ryng - InXSOL
-* Christopher Thompson - 
+* Christopher Thompson – Medcom Inc.
 
 
 **<u>Notes</u>**
