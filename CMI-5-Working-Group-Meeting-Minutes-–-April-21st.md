@@ -18,6 +18,10 @@ cmi5 Working Group Meeting Minutes – April 21st, 2017
 
 **<u>Notes</u>**
 
+**Issue #542 - questions to fully understand cmi5 quartz spec**
+
+The group discussed this issue ([See Issue #542](https://github.com/AICC/CMI-5_Spec_Current/issues/542) ) which asked how the AU could retrieve the Learners email address for the purposes of sending messages to the learner.  The group determined that, while it is possible to do in cmi5 (using state or actor profiles), there is no standardized way to implement it.  
+
 **SCORM vs. cmi5 Comparison Document**
 
 The group made the following changes to the SCORM vs cmi5 comparison details table.
