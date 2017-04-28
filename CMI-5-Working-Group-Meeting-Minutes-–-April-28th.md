@@ -21,6 +21,12 @@ cmi5 Working Group Meeting Minutes – April 28th, 2017
 
 **SCORM vs. cmi5 Comparison Document**
 
+Remove the following entries from the detailed comparison table (as redundant):
+
+* Support for Non-traditional Learning Types
+* Flexible Content Types
+* Communication Interface
+
 
 
 See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
