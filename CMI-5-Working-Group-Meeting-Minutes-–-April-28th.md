@@ -1,0 +1,35 @@
+cmi5 Working Group Meeting Minutes – April 28th, 2017
+
+**<u>Attendees</u>**
+
+* Bill McDonald - cmi5 working group leader
+* Andy Johnson - ADL
+* Ben Clark - Rustici Software
+* Dennis Hall - Learning Templates
+* Clayton Miller - NexPort Engineering
+* Ray Lowery - Pratt & Whitney
+* Christopher Thompson – Medcom Inc.
+* Steven Warwick - Health Decisions
+* David Pesce - Exputo
+* Patrick Selby - LexisNexis
+
+**<u>Notes</u>**
+
+**SCORM vs. cmi5 Comparison Document**
+
+
+
+See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
+
+
+
+**<u>Discussion for next week</u>** 
+* Expanded Definitions of SCORM vs cmi5
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
