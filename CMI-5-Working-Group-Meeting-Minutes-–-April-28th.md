@@ -15,6 +15,10 @@ cmi5 Working Group Meeting Minutes – April 28th, 2017
 
 **<u>Notes</u>**
 
+**Entitlement Key** 
+
+
+
 **SCORM vs. cmi5 Comparison Document**
 
 
