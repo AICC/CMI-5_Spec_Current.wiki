@@ -27,6 +27,9 @@ Remove the following entries from the detailed comparison table (as redundant):
 * Flexible Content Types
 * Communication Interface
 
+Update the _Client Agonistic_ description to combine verbiage from _Communication Interface_
+
+
 
 
 See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
