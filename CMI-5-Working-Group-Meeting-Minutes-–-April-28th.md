@@ -57,6 +57,10 @@ See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cm
 
 **Entitlement Key** 
 
+The group had a lengthy discussion about how _entitlementKey_ is used to support content as service (CaaS).
+
+Negotiation between the LMS and the content service for keys was determined to be out of scope for cmi5.
+
 ***
 **<u>Discussion for next week</u>** 
 * Complete last 3 entries - Data Access, Readability, and Portability
