@@ -39,7 +39,7 @@ Update the _Client Agonistic_ description to combine verbiage from _Communicatio
 See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
 
 
-
+***
 **<u>Discussion for next week</u>** 
 * Complete last 3 entries - Data Access, Readability, and Portability
 * Discuss approach to compliance testing
