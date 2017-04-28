@@ -15,9 +15,7 @@ cmi5 Working Group Meeting Minutes – April 28th, 2017
 
 **<u>Notes</u>**
 
-***
 
-**Entitlement Key** 
 
 
 
@@ -33,7 +31,7 @@ The group agreed to the following changes:
 * Flexible Content Types
 * Communication Interface
 
-Update the _Client Agonistic_ description to combine verbiage from _Communication Interface_
+#2 - Update the _Client Agonistic_ description to combine verbiage from _Communication Interface_
 
 
 
@@ -43,6 +41,7 @@ Update the _Client Agonistic_ description to combine verbiage from _Communicatio
 >
 > Since cmi5 does not rely on JavaScript, a web-browser is not required for content delivery.  Because of this, content can be developed in any programming language that can support HTTP communication.
 
+#3 - Create _Distributed Content_ Descrption
 
 > **Distributed Content**
 >
@@ -54,7 +53,9 @@ Update the _Client Agonistic_ description to combine verbiage from _Communicatio
 
 
 See [new draft sections here](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-vs-SCORM-Comparison-Document)
+***
 
+**Entitlement Key** 
 
 ***
 **<u>Discussion for next week</u>** 
