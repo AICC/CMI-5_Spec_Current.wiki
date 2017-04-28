@@ -114,3 +114,11 @@ For all practical purposes, SCORM is dependent on browser delivery due to the us
 
 Since cmi5 does not rely on JavaScript, a web-browser is not required for content delivery.  Because of this, content can be developed in any programming language that can support HTTP communication.
 
+### **Distributed Content**
+
+With SCORM all content is required to be located in the package and typically stored on the same domain as the LMS.  With cmi5, content does not have to be in the package and can be located on any domain/local device.
+
+The cmi5 course structure (cmi5.xml) can contain either relative or fully qualified URLs to the content launch point. Content can be hosted in central locations allowing for automated updates and simple distribution for content discovery.  Content can also by dynamically created and configured at runtime if hosted.
+
+The cmi5 course structure also provides for an “entitlementKey” which allows for content for metered access to content as a service.
+
