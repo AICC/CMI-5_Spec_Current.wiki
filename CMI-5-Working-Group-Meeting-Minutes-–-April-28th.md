@@ -15,13 +15,19 @@ cmi5 Working Group Meeting Minutes – April 28th, 2017
 
 **<u>Notes</u>**
 
+***
+
 **Entitlement Key** 
 
 
 
+***
+
 **SCORM vs. cmi5 Comparison Document**
 
-Remove the following entries from the detailed comparison table (as redundant):
+The group agreed to the following changes:
+
+#1 - Remove the following entries from the detailed comparison table (as redundant):
 
 * Support for Non-traditional Learning Types
 * Flexible Content Types
@@ -29,6 +35,7 @@ Remove the following entries from the detailed comparison table (as redundant):
 
 Update the _Client Agonistic_ description to combine verbiage from _Communication Interface_
 
+***
 
 
 
