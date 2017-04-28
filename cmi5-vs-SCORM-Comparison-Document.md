@@ -100,12 +100,6 @@ It is important to note that there is nothing in the specification to prevent th
 
 SCORM uses a JavaScript parent/opener with a JavaScript communication object/API provided by the LMS.  The content must discover the object/API via recursively searching the browser window tree. cmi5 uses a launch URL with parameters for Web services communication. The content uses query string parameters to discover the xAPI endpoint for recording data.  This method of discovery is more reliable as the query string is always available to the content.
 
-### **Communication Interface**
-
-SCORM uses a LMS-provided JavaScript runtime communication object/API that the content discovers and makes calls and receives responses.  cmi5 uses a RESTful web service (xAPI) that the content uses to send requests/receive responses with JSON data structures.
-
-Since cmi5 does not rely on JavaScript, a web-browser is not required for content delivery.  Because of this, content can be developed in any programming language that can support HTTP communication.
-
 ### **Course Metadata**
 
 SCORM has an IMS manifest that uses the LOM metadata specification to describe content (SCO&#39;s). cmi5 has a course structure file with defined content (AU) metadata and is extensible for content vendor-specific metadata. With cmi5, the course structure file can reference content from anywhere, it does not have be hosted on the same system.  The cmi5 course structure is only references the URL for the content, it does not contain all assets as SCORM does.  Like SCORM, cmi5 is also extensible.
