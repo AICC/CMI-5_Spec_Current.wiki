@@ -122,11 +122,11 @@ The cmi5 course structure (cmi5.xml) can contain either relative or fully qualif
 The cmi5 course structure also provides for an “entitlementKey” which allows for content for metered access to content as a service.
 
 
-**Data Access**
+### **Data Access**
 
 In SCORM, the only specification protocol for returning data was available at Run-Time for the current user within current SCO only. Access to data requires access to the Database (which is outside the scope of SCORM).  cmi5 uses xAPI which has bulk data retrieval capabilities (using GET Requests) built-in to allow return of data. LRSs cannot be write-only. All requests for data subject to security policies.
 
-**Data Portability**
+### **Data Portability**
 
 SCORM does not allow for standardized system integration.  cmi5 uses xAPI which provides a standard journaling-based data format well suited for transport.
 
