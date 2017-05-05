@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – May 5th, 2017
 * Charles Touron - 
 * Christopher Thompson – Medcom Inc.
 * David Pesce - Exputo
-* Giovanni Sorrentino - 
+* Giovanni Sorrentino – E-CO e-Learning Studio
 * Henry Ryng - InXSOL
 * Art Werkenthin - RISC Technology
 * Kevin Schippler - IBM
