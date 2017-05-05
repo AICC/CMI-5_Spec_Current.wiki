@@ -1,4 +1,4 @@
-Draft Rev Apr 28th, 2017
+Draft Rev May 5th, 2017
 
 # cmi5 vs SCORM Comparison
 
