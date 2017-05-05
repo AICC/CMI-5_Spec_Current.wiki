@@ -31,8 +31,8 @@ The group agreed to the following changes:
 
 ***
 **<u>Discussion for next week</u>** 
-* Complete last 3 entries - Data Access, Readability, and Portability
-* Discuss approach to compliance testing
+* Review xAPI Compliance Testing Team's methodology
+* Discuss approach to cmi5 compliance testing
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
