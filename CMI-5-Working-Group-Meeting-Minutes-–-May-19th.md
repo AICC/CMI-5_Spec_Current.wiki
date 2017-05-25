@@ -20,6 +20,11 @@ Tom Creighton from ADL presented the process and procedures from the ADL LRS Con
 
 * [The slides can be found here](https://drive.google.com/open?id=0B-zSoKlPb_5PYnNzb1M3WXRyazVMUnRwd3ByR0Z1UVR5ZURv)
 
+Other useful links:
+ 
+* Mocha Test suite: https://github.com/adlnet/lrs-conformance-test-suite
+* Conf Reqs: https://github.com/adlnet/xapi-lrs-conformance-requirements
+
 ***
 **<u>Discussion for next week</u>** 
 * Discuss approach to cmi5 compliance testing
