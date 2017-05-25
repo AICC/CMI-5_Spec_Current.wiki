@@ -18,8 +18,8 @@ cmi5 Working Group Meeting Minutes – May 19th, 2017
 ***
 Tom Creighton from ADL presented the process and procedures from the ADL LRS Conformance Test Suite:  
 
-* [The slides can be found here](https://drive.google.com/open?id=0B-zSoKlPb_5PYnNzb1M3WXRyazVMUnRwd3ByR0Z1UVR5ZURv)
-* [[Detailed Meeting Notes | May 19, 2017 (Meeting Notes)]]
+* [The presentation can be found here](https://drive.google.com/open?id=0B-zSoKlPb_5PYnNzb1M3WXRyazVMUnRwd3ByR0Z1UVR5ZURv)
+* [[Detailed Meeting Notes here | May 19, 2017 (Meeting Notes)]]
 
 Other useful links:
  
