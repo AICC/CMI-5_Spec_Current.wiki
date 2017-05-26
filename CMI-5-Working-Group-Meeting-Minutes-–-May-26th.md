@@ -15,6 +15,7 @@ cmi5 Working Group Meeting Minutes – May 26th, 2017
 
 **<u>Notes</u>**
 
+***
 The group continued its discussion on cmi5 conformance testing based on its review of the ADL LRS conformance tests.  The 
 
 ***
@@ -41,7 +42,10 @@ Given the "sequential nature" of cmi5, the group agreed the following structure 
 ***
 **cmi5 Conformance Testing Requirements**
 
-After some discussion, the group agreed that the best approach was create a 
+After some discussion, the group agreed that the best approach was create a list of index-able testing requirements in a similar manner to the [xAPI LRS Conformance Requirements document](https://adl.gitbooks.io/xapi-lrs-conformance-requirements/content/)
+
+
+
 
 ***
 **<u>Discussion for next week</u>** 
