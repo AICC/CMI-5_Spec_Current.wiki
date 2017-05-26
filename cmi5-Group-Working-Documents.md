@@ -6,4 +6,5 @@ _**Note: The following are "informal" working documents used for collaboration b
 * [[cmi5 vs SCORM Comparison Document | cmi5 vs SCORM Comparison Document]]
 * [[cmi5 Adoption (Draft Document) | cmi5 Adoption (Draft Document)]]
 * [[May 19, 2017 (Meeting Notes) | May 19, 2017 (Meeting Notes)]]
+* [[cmi5 Conformance Testing Requirements Draft | cmi5 Conformance Testing Requirements Draft]]
 ***
