@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – June 2nd, 2017
 * Henry Ryng (InXSOL)
 * Ray Lowery (Pratt & Whitney)
 * Steven Warwick - Health Decisions
-* Charles Touron - 
+* Charles Touron – USARMY CAC
 
 
 **<u>Notes</u>**
