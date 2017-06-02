@@ -9,7 +9,8 @@ cmi5 Working Group Meeting Minutes – June 2nd, 2017
 * Dennis Hall (Learning Templates)
 * Henry Ryng (InXSOL)
 * Ray Lowery (Pratt & Whitney)
-* Charles Touron
+* Steven Warwick - Health Decisions
+* Charles Touron - 
 
 
 **<u>Notes</u>**
