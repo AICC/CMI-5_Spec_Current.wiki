@@ -16,7 +16,7 @@ cmi5 Working Group Meeting Minutes – June 2nd, 2017
 **<u>Notes</u>**
 
 ***
-The group continued drafting cmi5 Conformance Testing Requirements:
+The group continued drafting the cmi5 Conformance Testing Requirements document.  The following requirements were added:
 
 > 4.2 Learning Management Systems (LMS)
 
