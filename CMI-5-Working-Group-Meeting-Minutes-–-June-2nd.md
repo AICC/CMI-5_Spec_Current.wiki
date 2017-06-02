@@ -22,7 +22,7 @@ The group continued drafting the cmi5 Conformance Testing Requirements document.
 
 > * **cmi5\_4.2\_1**  Learning Management System (LMS): The LMS MUST (have access to) be able to retrieve all Resource data (from the Statement API, etc., including attachments and extensions) about another distinct user across multiple sessions for that user.
 
-> **Reference the following Requirements:**
+> _Reference the following Requirements..._
 
 > 4.3 Optional JSON Values
 
