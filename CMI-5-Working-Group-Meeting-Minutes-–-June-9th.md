@@ -17,6 +17,7 @@ The group discussed the following issues:
 **[Issue #546 - What is a "course registration"?](https://github.com/AICC/CMI-5_Spec_Current/issues/546)**
 
 
+
 **[Issue #549 - Are multiple overlapping launched sessions in one registration allowed?](https://github.com/AICC/CMI-5_Spec_Current/issues/549)** 
 
 The short answer to this question is "No".  If the same AU is launched (with the same registration) before its previous launch session is closed, the LMS must issue an Abandoned statement.  See specification reference below:
