@@ -22,6 +22,7 @@ The short answer to this question is "No".  If the same AU is launched (with the
 
 > In the absence of a "Terminated" statement, the LMS MUST make the determination if an AU abnormally terminated a session by monitoring new statement or state API requests made for the same learner/course registration for a different AU. The LMS MUST record an "Abandoned" statement on behalf of the AU indicating an abnormal session termination. After recording an "Abandoned" statement, the LMS MUST NOT allow any additional statements to be recorded for that session.
 
+This issue was closed.
 
 ***
 
