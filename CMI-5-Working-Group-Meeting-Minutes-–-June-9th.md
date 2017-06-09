@@ -16,12 +16,18 @@ The group discussed the following issues:
 
 **[Issue #546 - What is a "course registration"?](https://github.com/AICC/CMI-5_Spec_Current/issues/546)**
 
-The term "course registration" is referred to multiple times in the spec but not clearly defined.  
+The term "course registration" is referred to multiple times in the spec but not clearly defined.  Upon searching the specification the following reference was found.
 
-**3.0 Definitions**
-* **Registration** - LMS learner enrollment in the course.  (Registration ID uniquely identifies this)
-* **Session** – A period of time marked by the launch of an AU until its termination.
-* **Activity** – In this spec it is representative of an AU or the Object of a statement with objectType of “Activity”. Thus the granularity can be anything from a single AU course down to a specific interaction.
+> **10.0 xAPI State Data Model**
+
+> _registration_: Registration id representing the LMS learner enrollment in the course. This MUST match Registration ID used by the LMS at AU launch time.
+
+This was not considered sufficient and other items were found to need clarification. As a result of this discussion, the group proposed the addition of the following clarifying definitions to the spec:
+
+> **3.0 Definitions**
+> * **Registration** - LMS learner enrollment in the course.  (Registration ID uniquely identifies this)
+> * **Session** – A period of time marked by the launch of an AU until its termination.
+> * **Activity** – In this spec it is representative of an AU or the Object of a statement with objectType of “Activity”. Thus the granularity can be anything from a single AU course down to a specific interaction.
 
 
 
