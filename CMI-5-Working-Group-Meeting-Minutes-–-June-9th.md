@@ -6,7 +6,7 @@ cmi5 Working Group Meeting Minutes – June 9th, 2017
 * Dennis Hall (Learning Templates)
 * Henry Ryng (InXSOL)
 * Ray Lowery (Pratt & Whitney)
-* Christopher Thompson (
+* Christopher Thompson (Medcom, Inc.)
 
 
 **<u>Notes</u>**
