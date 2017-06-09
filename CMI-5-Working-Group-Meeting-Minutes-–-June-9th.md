@@ -24,6 +24,11 @@ The short answer to this question is "No".  If the same AU is launched (with the
 
 This issue was closed.
 
+
+
+**[Issue #550 -  Should no-fail-after-pass be per registration?](https://github.com/AICC/CMI-5_Spec_Current/issues/550)**
+
+
 ***
 
 
