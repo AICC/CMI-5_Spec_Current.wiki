@@ -53,6 +53,10 @@ The rest of the proposed wording was accepted with out further changes:
 After much discussion it was determined that the specification does not address this scenario, but probably should.  Since this would result in a functional change, the group decided to add this issue to the list for the next major release of cmi5.
 
 
+**[Issue #553 - returnURL vs. returnUrl](https://github.com/AICC/CMI-5_Spec_Current/issues/553)**
+
+The JSON Samples on the [cmi5 website](http://aicc.github.io/CMI-5_Spec_Current/samples/) were found to have errors regarding the capitalization of the "returnURL" property in the LMS.LaunchData state document.  It was improperly shown as "returnUrl". All examples will be corrected.
+
 ***
 
 
