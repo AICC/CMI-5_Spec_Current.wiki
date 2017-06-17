@@ -48,6 +48,9 @@ The rest of the proposed wording was accepted with out further changes:
 > * Only one "Passed" cmi5 defined statement is allowed per registration.
 > * A "Failed" statement must not follow a "Passed" statement (in cmi5 defined statements) per registration.
 
+[Issue #552 - May an LMS change moveOn for a person taking it "during" a registration?](https://github.com/AICC/CMI-5_Spec_Current/issues/552)
+
+After much discussion it was determined that the specification does not address this scenario, but probably should.  Since this would result in a functional change, the group decided to add this issue to the list for the next major release of cmi5.
 
 
 ***
