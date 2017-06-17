@@ -61,7 +61,6 @@ The JSON Samples on the [cmi5 website](http://aicc.github.io/CMI-5_Spec_Current/
 
 
 
-***
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
 
