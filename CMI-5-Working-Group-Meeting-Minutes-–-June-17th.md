@@ -20,6 +20,7 @@ The group discussed the following issues:
 
 **[Issue #546 - What is a "course registration"?](https://github.com/AICC/CMI-5_Spec_Current/issues/546)**
 
+Last week's proposal to resolve this issue was further refined to clarify registration.  The following clarifying language will be added to the specification:
 
 > **3.0 Definitions**
 
@@ -30,7 +31,11 @@ The group discussed the following issues:
 
 **[Issue #550 -  Should no-fail-after-pass be per registration?](https://github.com/AICC/CMI-5_Spec_Current/issues/550)**
 
-To address this issue - the group agreed to the the following changes to clarify Verb ordering rules:
+The changes proposed from last week were discussed and it was determined that the role of timestamps in determining the sequence [see section 9.7](https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_spec.md#timestamp) of statements needed to be emphasized so the following language was added:
+
+> _For all requirements listed below including language involving order, the order is determined by the value of the timestamp property._
+
+The rest of the proposed wording was accepted with out further changes:
 
 > AU Verb Ordering Rules within an AU session are as follows:
 > * Verbs MUST NOT be duplicated (in cmi5 defined statements).
