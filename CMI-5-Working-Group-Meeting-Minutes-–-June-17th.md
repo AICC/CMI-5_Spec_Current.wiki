@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – June 9th, 2017
+cmi5 Working Group Meeting Minutes – June 17th, 2017
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – June 9th, 2017
 * Dennis Hall (Learning Templates)
 * Henry Ryng (InXSOL)
 * Ray Lowery (Pratt & Whitney)
-* Clayton Miller ()
+* Clayton Miller (NextPort Engineering)
 * David Pesce (Exputo)
 * Christopher Thompson (Medcom, Inc.)
 
@@ -20,10 +20,13 @@ The group discussed the following issues:
 
 **[Issue #546 - What is a "course registration"?](https://github.com/AICC/CMI-5_Spec_Current/issues/546)**
 
+
 > **3.0 Definitions**
-> * **Registration** - LMS learner enrollment in the course.  (Registration ID uniquely identifies this)
-> * **Session** – A period of time marked by the launch of an AU until its termination.
+
+> * **Registration** - An enrollment instance of a learner in a course. (Registration ID uniquely identifies this)
+> * **Session** – A period of time marked by the launch of an AU until its termination (or abandonment).
 > * **Activity** – In this spec it is representative of an AU or the Object of a statement with objectType of “Activity”. Thus the granularity can be anything from a single AU course down to a specific interaction.
+
 
 **[Issue #550 -  Should no-fail-after-pass be per registration?](https://github.com/AICC/CMI-5_Spec_Current/issues/550)**
 
