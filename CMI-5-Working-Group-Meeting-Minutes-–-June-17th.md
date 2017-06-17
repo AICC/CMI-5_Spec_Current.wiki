@@ -3,9 +3,13 @@ cmi5 Working Group Meeting Minutes – June 9th, 2017
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
+* Art Werkenthin (RISC, Inc)
+* Brian Miller (Rustici Software)
 * Dennis Hall (Learning Templates)
 * Henry Ryng (InXSOL)
 * Ray Lowery (Pratt & Whitney)
+* Clayton Miller ()
+* David Pesce (Exputo)
 * Christopher Thompson (Medcom, Inc.)
 
 
