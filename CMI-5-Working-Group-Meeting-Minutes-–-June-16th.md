@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – June 17th, 2017
+cmi5 Working Group Meeting Minutes – June 16th, 2017
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
