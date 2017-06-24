@@ -11,6 +11,8 @@ cmi5 Working Group Meeting Minutes – June 23rd, 2017
 * Clayton Miller (NextPort Engineering)
 * David Pesce (Exputo)
 * Christopher Thompson (Medcom, Inc.)
+* Steven Warwick - Health Decisions
+* Giovanni Sorentino –(E-CO e-Learning Studio)
 
 
 **<u>Notes</u>**
