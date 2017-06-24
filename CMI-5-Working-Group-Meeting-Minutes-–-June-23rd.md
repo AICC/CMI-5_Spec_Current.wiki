@@ -53,7 +53,7 @@ The group will discuss this revision further next week.
 
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
-* Issue..
+* Discuss Issue #556
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
