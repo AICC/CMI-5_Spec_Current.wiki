@@ -17,6 +17,8 @@ cmi5 Working Group Meeting Minutes – June 23rd, 2017
 
 **<u>Notes</u>**
 
+The group discussed the following issues and continued work on the cmi5 testing requirements document.
+
 **[Issue #548 - Conflict of Satisfied Rules with Session Rules](https://github.com/AICC/CMI-5_Spec_Current/issues/548)**
 
 This issue deals with confusion over ordering rules for LMS issued statements versus AU issued statements.  The group determined that the best way to address this issue was to add clarifying language for LMS issued statements as follows to **[section 9.3 Verbs](https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_spec.md#verbs)** :
