@@ -43,6 +43,8 @@ To resolve this, Art Werkenthin has proposed the following revision section 8.1 
 
 > **AU Usage:** The AU MUST get the activityId value from the query string. The AU MUST use the activityId value as the id property of the Object in all "cmi5 defined" statements.
 
+The groups will discuss this revision further next week.
+
 ***
 
 
