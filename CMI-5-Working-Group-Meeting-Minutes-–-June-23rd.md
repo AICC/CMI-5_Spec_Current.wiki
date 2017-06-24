@@ -27,8 +27,21 @@ This issue deals with confusion over ordering rules for LMS issued statements ve
 > * LMS MUST NOT issue more than one abandoned statement in a session
 > * LMS MUST NOT issue more than one waived statement per session and MUST not issue more than one waived statement per registration per AU.
  
+**[Issue #556 - Section 8.1 AU usage for activityId inconsistent with 9.4](https://github.com/AICC/CMI-5_Spec_Current/issues/556)**
 
+Section 9.4 of the specification indicates that 
 
+> When the Object is the AU, the value of the Object's "id" property for a given AU MUST match the activityId defined in the launch URL.
+
+Section 8.1 as written is inconsistent with Section 9.4 and prevents AU's from issuing "cmi5 allowed" statements with  activity ids determined by the AU (which is not the intent for "cmi5 allowed" statements). 
+
+To resolve this, Art Werkenthin has proposed the following revision section 8.1 :
+
+> **8.1 Launch Method**
+
+> **activityId**
+
+> **AU Usage:** The AU MUST get the activityId value from the query string. The AU MUST use the activityId value as the id property of the Object in all "cmi5 defined" statements.
 
 ***
 
