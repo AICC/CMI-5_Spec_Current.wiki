@@ -14,10 +14,10 @@ cmi5 Working Group Meeting Minutes – June 30th, 2017
 
 **<u>Notes</u>**
 
-The group discussed the following issues and continued work on the cmi5 testing requirements document.
-
 **Testing Requirements Document**
 
+The group continued work on the cmi5 testing requirements document.
+[See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 **[Issue #543 - "langstring" not well specified ](https://github.com/AICC/CMI-5_Spec_Current/issues/543)**
 
@@ -36,7 +36,7 @@ The group agreed on the following new best practice:
 
 > **Best Practice #12 – Fetch URL Method errors**
 
-> The fetch URL should return a 4xx HTTP () error if an HTTP method other than POST is used.
+> The fetch URL should return a 4xx HTTP error if an HTTP method other than POST is used.
  
 
 **<u>Discussion for next week</u>** 
