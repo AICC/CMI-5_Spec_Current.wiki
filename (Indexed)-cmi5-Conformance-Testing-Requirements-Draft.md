@@ -1,4 +1,4 @@
-### _Draft as of June 02, 2017_
+### _Draft as of June 30, 2017_
 
 # **Structure**
 
@@ -20,13 +20,14 @@
 
 # **Testing Requirements Document**
 
-1.0 Overview
 
-1.1 Scope
+**1.0 Overview**
 
-2.0 References
+**1.1 Scope**
 
-3.0 Definitions
+**2.0 References**
+
+**3.0 Definitions**
 
 * **cmi5\_3.0\_1**  Internationalized Resource Identifier (IRI): All id&#39;s must conform to RFC 3987
 
@@ -56,7 +57,7 @@
 
 6.1 Course Structures
 
-**cmi5\_6.1\_1**  Learning Management System (LMS): The LMS MUST be able to import and process course structures containing more than 1000 AU&#39;s.
+* **cmi5\_6.1\_1**  Learning Management System (LMS): The LMS MUST be able to import and process course structures containing more than 1000 AU&#39;s.
 
 6.2 LMS State API Requirements
 
@@ -106,11 +107,37 @@
 
 * **cmi5\_8.1\_9**  actor - Assignable Unit (AU): The AU MUST get the actor value from the query string. The AU MUST use the actor value in API calls that require an &quot;actor&quot; property when sending xAPI requests.
 
+* **cmi5\_8.1\_10**  registration - Learning Management System (LMS):  The LMS MUST place a UUID value for registration id in the query string.
+
+* **cmi5\_8.1\_11**  registration - Assignable Unit (AU):  The AU MUST use the registration id provided query string in API calls that require a &quot;registration id&quot; when sending xAPI requests.
+
+* **cmi5\_8.1\_12**  activityId- Learning Management System (LMS):  The LMS MUST generate an activityId for the AU and place its value in the query string.
+
+* **cmi5\_8.1\_13**  activityId- Learning Management System (LMS):  The activityId generated MUST NOT match the AU&#39;s id (publisher id) from the course structure
+
+* **cmi5\_8.1\_14**  activityId- Learning Management System (LMS):  The LMS MUST use the same generated activityId on all subsequent launches (for the same AU) within the same registration. The LMS SHOULD use the same generated activityId (for the same AU) for all registrations.
+
+* **cmi5\_8.1\_13**  activityId- Assignable Unit (AU):  The AU MUST get the activityId value from the query string and use the activityId value in API calls that require an &quot;activity id&quot; when issuing cmi5 defined statements.
+
 8.2 Authorization Token Fetch URL
 
 8.2.1 Overview
 
+* **cmi5\_8.2.1\_1**         Learning Management System (LMS):  The LMS MUST include a _ **fetch** _ name/value pair in the launch URL.
+
+* **cmi5\_8.2.1\_2** Learning Management System (LMS):  The _ **fetch** _ URL MUST accept POST requests and MUST NOT accept GET requests.
+
+* **cmi5\_8.2.1\_3** Assignable Unit (AU):  The AU MUST issue only one request to the _ **fetch** _ URL.
+
+* **cmi5\_8.2.1\_4** Assignable Unit (AU):  The AU MUST NOT issue any type of HTTP requests other than POST to the _ **fetch** _ URL.
+
+* **cmi5\_8.2.1\_5** Learning Management System (LMS):  The LMS must return an auth token in a the JSON structure specified from a valid fetch URL call.
+
 8.2.2 Definition: auth-token
+
+* **cmi5\_8.2.2\_1** Learning Management System (LMS):  The LMS MUST return an HTTP status code of &quot;200&quot; for a valid (POST) request to the fetch URL.
+
+* **cmi5\_8.2.2\_2** Assignable Unit (AU):  The AU MUST place the authorization token returned from the fetch URL in the Authorization headers of all HTTP requests made to the LRS endpoint.
 
 8.2.3 Errors
 
