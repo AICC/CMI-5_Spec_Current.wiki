@@ -16,6 +16,9 @@ cmi5 Working Group Meeting Minutes – June 30th, 2017
 
 The group discussed the following issues and continued work on the cmi5 testing requirements document.
 
+**Testing Requirements Document**
+
+
 **[Issue #543 - "langstring" not well specified ](https://github.com/AICC/CMI-5_Spec_Current/issues/543)**
 
 The type xs:language is part of the XML XSD which references RFC 4646 (and its successors) which RFC
