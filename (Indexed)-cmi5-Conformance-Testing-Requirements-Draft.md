@@ -1,4 +1,4 @@
-### _Draft as of June 30, 2017_
+### _Draft as of July 7, 2017_
 
 # **Structure**
 
@@ -152,7 +152,6 @@
 
 * **cmi5_9.1_1**  Assignable Unit (AU):  The AU MUST assign a statement id property in UUID format for all statements it issues.
 
- 
 9.2 Actor
 
 * **cmi5_9.2_1**  Learning Management System (LMS):  The LMS MUST provide an actor object with an objectType of "Agent" and MUST contain an "account" as defined in the xAPI specification.
