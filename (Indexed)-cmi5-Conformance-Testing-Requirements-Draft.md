@@ -139,19 +139,25 @@
 
 * **cmi5\_8.2.2\_2** Assignable Unit (AU):  The AU MUST place the authorization token returned from the fetch URL in the Authorization headers of all HTTP requests made to the LRS endpoint.
 
-8.2.3 Errors
 
-8.2.3.1 Duplicate call to fetch URL
-
-8.2.3.2 Error Values
-
-8.3 Other Launch Environments
+**No Test Requirements**
+   * 8.2.3 Errors
+   * 8.2.3.1 Duplicate call to fetch URL
+   * 8.2.3.2 Error Values
+   * 8.3 Other Launch Environments
 
 9.0 xAPI Statement Data Model
 
 9.1 Statement ID
 
+* **cmi5_9.1_1**  Assignable Unit (AU):  The AU MUST assign a statement id property in UUID format for all statements it issues.
+
+ 
 9.2 Actor
+
+* **cmi5_9.2_1**  Learning Management System (LMS):  The LMS MUST provide an actor object with an objectType of "Agent" and MUST contain an "account" as defined in the xAPI specification.
+* **cmi5_9.2_2**  Learning Management System (LMS):  The Actor object defined by the LMS must be used as the actor in all cmi5 defined statements made by the LMS.
+* **cmi5_9.2_3**  Assignable Unit (AU):  The Actor object defined by the LMS must be used as the actor in all cmi5 defined statements made by the AU.
 
 9.3 Verbs
 
