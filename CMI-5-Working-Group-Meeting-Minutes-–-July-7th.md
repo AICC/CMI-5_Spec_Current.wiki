@@ -20,7 +20,7 @@ The group continued work on the cmi5 testing requirements document.
 
 **Reasonable Time period between Launched and Initialized Statements**
 
-The group discussed the language in Section 9.3.1 and 9.3.2 specifying a "reasonable period of time" between between Launched and Initialized Statements.  The group decided that the spec was sufficiently clear on the requirement of their sequence and that "should" language regarding time period between them was confusing and should be removed to clarify.
+The group discussed the language in Section 9.3.1 and 9.3.2 specifying a "reasonable period of time" between between Launched and Initialized Statements.  The group decided that the spec was sufficiently clear on the requirement of their sequence and that "should" language regarding time period between them was confusing and should be removed to clarify (as follows):
 
 > **9.3.1 Launched**
 
