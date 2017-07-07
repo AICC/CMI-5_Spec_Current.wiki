@@ -22,6 +22,13 @@ The group continued work on the cmi5 testing requirements document.
 
 The group discussed the language in Section 9.3.1 and 9.3.2 specifying a "reasonable period of time" between between Launched and Initialized Statements.  The group decided that the spec was sufficiently clear on the requirement of their sequence and that "should" language regarding time period between them was confusing and should be removed to clarify.
 
+> **9.3.1 Launched**
+
+> **Usage** - A "Launched" statement is used to indicate that the LMS has launched the AU. 
+
+> **9.3.2 Initialized**
+
+> **Usage** - An "Initialized" statement is used by the AU to indicate that it has been fully initialized.
 
 
 **Best Practices**
