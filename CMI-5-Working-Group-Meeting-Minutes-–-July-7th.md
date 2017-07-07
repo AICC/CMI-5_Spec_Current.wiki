@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – July 7th
 * Ray Lowery (Pratt & Whitney)
 * Dennis Hall (eLearning Templates)
 * Christopher Thompson (Medcom, Inc.)
-* Charles Touron ()
+* Charles Touron - USARMY CAC
 
 **<u>Notes</u>**
 
