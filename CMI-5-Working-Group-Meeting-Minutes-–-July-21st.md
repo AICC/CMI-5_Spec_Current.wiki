@@ -11,6 +11,7 @@ cmi5 Working Group Meeting Minutes – July 14th
 * Christopher Thompson (Medcom, Inc.)
 * Clayton Miller (NextPort Engineering)
 * David Pesce (Exputo)
+* Giovanni Sorentino –(E-CO e-Learning Studio)
 
 **<u>Notes</u>**
 
