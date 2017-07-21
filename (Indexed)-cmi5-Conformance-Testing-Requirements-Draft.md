@@ -1,4 +1,4 @@
-### _Draft as of July 7, 2017_
+### _Draft as of July 21, 2017_
 
 # **Structure**
 
@@ -18,8 +18,7 @@
 - Referenced by test scenarios
 - External References to xAPI Testing Document
 
-# **Testing Requirements Document**
-
+**Testing Requirements Document**
 
 **1.0 Overview**
 
@@ -81,7 +80,7 @@
 
 7.1.3 Types of Statements
 
-* **cmi5\_7.1.3\_1**  If &quot;cmi5 allowed&quot; statements are posted by the AU, they MUST occur between cmi5 &quot;Initialized&quot; and &quot;Terminated&quot; statements in the same session.
+* **cmi5\_7.1.3\_1**  If &quot;cmi5 allowed&quot; statements are posted by the AU, they MUST occur between cmi5 &quot;initialized&quot; and &quot;terminated&quot; statements in the same session.
 
 * **cmi5\_7.1.3\_2**  (Place holder) &quot;cmi5 allowed&quot; statements are not considered in cmi5 defined session management and completion rules.
 
@@ -139,42 +138,93 @@
 
 * **cmi5\_8.2.2\_2** Assignable Unit (AU):  The AU MUST place the authorization token returned from the fetch URL in the Authorization headers of all HTTP requests made to the LRS endpoint.
 
+8.2.3 Errors
 
-**No Test Requirements**
-   * 8.2.3 Errors
-   * 8.2.3.1 Duplicate call to fetch URL
-   * 8.2.3.2 Error Values
-   * 8.3 Other Launch Environments
+8.2.3.1 Duplicate call to fetch URL
+
+8.2.3.2 Error Values
+
+8.3 Other Launch Environments
 
 9.0 xAPI Statement Data Model
 
 9.1 Statement ID
 
-* **cmi5_9.1_1**  Assignable Unit (AU):  The AU MUST assign a statement id property in UUID format for all statements it issues.
+* **cmi5\_9.1\_1** Assignable Unit (AU):  The AU MUST assign a statement id property in UUID format for all statements it issues.
 
 9.2 Actor
 
-* **cmi5_9.2_1**  Learning Management System (LMS):  The LMS MUST provide an actor object with an objectType of "Agent" and MUST contain an "account" as defined in the xAPI specification.
-* **cmi5_9.2_2**  Learning Management System (LMS):  The Actor object defined by the LMS must be used as the actor in all cmi5 defined statements made by the LMS.
-* **cmi5_9.2_3**  Assignable Unit (AU):  The Actor object defined by the LMS must be used as the actor in all cmi5 defined statements made by the AU.
+* **cmi5\_9.2\_1** Learning Management System (LMS):  The LMS MUST provide an actor objectwith an objectType of &quot;Agent&quot; and MUST contain an &quot;account&quot; as defined in the xAPI specification.
+
+* **cmi5\_9.2\_2** Learning Management System (LMS):  The Actor object defined by the LMS must be used as the actor in all cmi5 defined statements made by the LMS.
+
+* **cmi5\_9.2\_3** Assignable Unit (AU):  The Actor object defined by the LMS must be used as the actor in all cmi5 defined statements made by the AU.
 
 9.3 Verbs
 
+* **cmi5\_9.3\_1** Assignable Unit (AU):  The AU MUST NOT issue duplicate verbs (in cmi5 defined statements) within an AU session. (see cmi5 verbs…)
+
+* **cmi5\_9.3\_2** Assignable Unit (AU):  The AU MUST NOT use a Passed and a Failed verb (in cmi5 defined statements) within an AU session.
+
+* **cmi5\_9.3\_4** Assignable Unit (AU):  The AU MUST issue a Terminated (cmi5 defined) statement as its last statement in a session.
+
+* **cmi5\_9.3\_6** Assignable Unit (AU):  The AU MUST issue only one Passed (cmi5 defined) statement per ActivityId per registration.
+
+* **cmi5\_9.3\_7** Assignable Unit (AU):  The AU MUST NOT issue a Failed (cmi5 defined) statement following a Passed (cmi5 defined) statement per ActivityId per registration.
+
+* **cmi5\_9.3\_8** Learning Management System (LMS):  All statements from AUs must be recorded to the LRS.
+
+* **cmi5\_9.3\_9** Learning Management System (LMS):  LMS MUST NOT issue more than one abandoned (cmi5 defined) statement for a session  id.
+
+* **cmi5\_9.3\_10** Learning Management System (LMS):  LMS MUST NOT issue more than one waived statement per session per AU and MUST not issue more than one waived statement per registration per AU.
+
 9.3.1 Launched
+
+* **cmi5\_9.3.1\_1** Learning Management System (LMS):  The LMS MUST issue a Launched (cmi5 defined) statement before launching an AU.
+
+* **cmi5\_9.3.1\_2** Learning Management System (LMS):  The LMS MUST NOT issue multiple Launched (cmi5 defined) statements for given a session id.
 
 9.3.2 Initialized
 
+* **cmi5\_9.3.2\_1** Assignable Unit (AU):  The AU MUST issue a Initialized (cmi5 defined) statement as its first statement in a session.
+
+* **cmi5\_9.3.2\_2** Assignable Unit (AU):  The AU MUST NOT issue more than one Initialized (cmi5 defined) statement in a session.
+
 9.3.3 Completed
+
+* **cmi5\_9.3.3\_1** Assignable Unit (AU):  The AU MUST issue only one Completed (cmi5 defined) statement per ActivityId per registration.
+
+* **cmi5\_9.3.3\_2** _Assignable Unit (__AU):  __The AU MUST issue a (cmi5 defined) statement containing the &quot;completed&quot; verb when the learner has experienced all relevant material in an AU._ _(testing is subject to AU instructions – human inspection – not automatable)_
 
 9.3.4 Passed
 
+* **cmi5\_9.3.4\_1** _Assignable Unit (__AU):  __The AU MUST record a (cmi5 defined) statement containing the &quot;passed&quot; verb when the learner has attempted and passed the AU._ _(testing is subject to AU instruction – human inspection – not automatable)_
+
+* **cmi5\_9.3.4\_2** _Assignable Unit (__AU):  _. If a &quot;passed&quot; (cmi5 defined) statement contains a (scaled) score and the LMS Launch Data contains a &quot;masteryScore&quot;, then the (scaled) score MUST be equal to or greater than the masteryScore
+
 9.3.5 Failed
+
+* **cmi5\_9.3.5\_1** _Assignable Unit (__AU):  __The AU MUST record a_ (cmi5 defined) _statement containing the &quot;failed&quot; verb when the learner has attempted and failed the AU.._ _(testing is subject to AU instruction – human inspection – not automatable)_
+
+* **cmi5\_9.3.5\_2** _Assignable Unit (__AU):  _. If a &quot; failed&quot; (cmi5 defined) statement contains a (scaled) score and the LMS Launch Data contains a &quot;masteryScore&quot;, then the (scaled) score MUST be less than the masteryScore
 
 9.3.6 Abandoned
 
+* **cmi5\_9.3.6\_1** Learning Management System (LMS): The LMS MUST record an &quot;abandoned&quot; (cmi5 defined) statement on behalf of an given AU if the previous session (with the same learner/course registration) of that AU did not include a &quot;terminated&quot; statement(cmi5 defined).
+
+* **cmi5\_9.3.6\_2** Learning Management System (LMS):   After recording an &quot;abandoned&quot; (cmi5 defined) statement for a given session, the LMS MUST NOT allow any additional statements to be recorded for that session.
+
 9.3.7 Waived
 
+* **cmi5\_9.3.7\_1** Learning Management System (LMS): A (cmi5 defined) statement containing a &quot;waived&quot; verb MUST include a &quot;reason&quot; in the extension property of the Statement Result.
+
+* **cmi5\_9.3.7\_2** Learning Management System (LMS):   The LMS MUST generate a unique session id for a (cmi5 defined) statement containing a &quot;waived&quot; verb and MUST NOT issue any other statements (except for cmi5 defined statements with the &quot;satisfied&quot; verb) using that session id.
+
+* **cmi5\_9.3.7\_3** Learning Management System (LMS):   The LMS MUST NOT issue multiple (cmi5 defined) statements with &quot;waived&quot; for the same AU within a course registration.
+
 9.3.8 Terminated
+
+* **cmi5\_9.3.8\_1** Assignable Unit (AU):  The AU MUST record a (cmi5 defined) statement containing the &quot;terminated&quot; verb as the last statement in a session.
 
 9.3.9 Satisfied
 
