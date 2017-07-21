@@ -9,6 +9,8 @@ cmi5 Working Group Meeting Minutes – July 14th
 * Ray Lowery (Pratt & Whitney)
 * Dennis Hall (eLearning Templates)
 * Christopher Thompson (Medcom, Inc.)
+* Clayton Miller (NextPort Engineering)
+* David Pesce (Exputo)
 
 **<u>Notes</u>**
 
