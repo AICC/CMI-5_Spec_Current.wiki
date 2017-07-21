@@ -7,6 +7,8 @@ cmi5 Working Group Meeting Minutes – July 14th
 * Ben Clark (Rustici Software)
 * Henry Ryng (InXSOL)
 * Ray Lowery (Pratt & Whitney)
+* Dennis Hall (eLearning Templates)
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
