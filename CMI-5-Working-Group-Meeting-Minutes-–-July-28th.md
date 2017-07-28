@@ -14,8 +14,9 @@ cmi5 Working Group Meeting Minutes – July 21st
 
 **Testing Requirements Document**
 
-The group continued work on the cmi5 testing requirements document.
-[See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
+The group continued work on the cmi5 testing requirements document. Sections _**9.3.8 Terminated**_ thru _**9.5.2 Success**_ were covered.
+
+* [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 
 **<u>Discussion for next week</u>** 
