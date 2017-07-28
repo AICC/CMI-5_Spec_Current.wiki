@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – July 21st
 * Dennis Hall (eLearning Templates)
 * Christopher Thompson (Medcom, Inc.)
 * David Pesce (Exputo)
-*
+* Charles Touron - USARMY CAC
 
 **<u>Notes</u>**
 
