@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – July 21st
+cmi5 Working Group Meeting Minutes – July 28th
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
