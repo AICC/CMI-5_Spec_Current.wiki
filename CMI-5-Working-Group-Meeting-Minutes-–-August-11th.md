@@ -13,7 +13,18 @@ cmi5 Working Group Meeting Minutes – July 28th
 
 The group had more issues conferencing and used Join.me for this meeting as a work around.  We will hopefully resume meeting next week with our normal GotoMeeting conference.  
 
+**cmi5 Conformance Testing Requirements**
 
+Since attendance was light for this meeting the group deferred discussion on conformance testing requirements.  We will resume next week.
+
+**xAPI Profile Specification**
+
+The group reviewed the the cmi5 example of the draft xAPI profile specification.  
+
+* See [**xapi Profiles**](https://github.com/adlnet/xapi-profiles)
+
+
+This specification provides for a machine readable JSON structure to define the specification, version, verb vocabulary, statement template properties, and statement sequence for xAPI profiles.  
 
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
