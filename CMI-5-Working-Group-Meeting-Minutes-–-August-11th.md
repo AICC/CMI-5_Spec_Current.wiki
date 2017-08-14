@@ -26,6 +26,13 @@ The group reviewed the the cmi5 example of the draft xAPI profile specification.
 
 This specification provides for a machine readable JSON structure to define the specification, version, verb vocabulary, statement template properties, and statement sequence for xAPI profiles.  
 
+**cmi5 Specification errata**
+
+The following pull requests were approved and applied.
+
+* [Pull Request #562 Fix formatting of title sample in 13.1.1](https://github.com/AICC/CMI-5_Spec_Current/pull/563)
+* [Pull Request #563 Remove link to CMI5 Course Structure…](https://github.com/AICC/CMI-5_Spec_Current/pull/562) 
+
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
 
