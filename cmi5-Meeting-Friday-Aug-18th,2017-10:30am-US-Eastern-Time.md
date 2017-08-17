@@ -4,7 +4,9 @@ The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern T
 
 If you would like to participate (or just "listen in") use the following connect information below:
 
-**_For Friday Aug 18th,2017 10:30am US Eastern Time_**
+***
+
+**_For Friday Aug 18th, 2017 10:30am US Eastern Time_**
 
 ***
 
