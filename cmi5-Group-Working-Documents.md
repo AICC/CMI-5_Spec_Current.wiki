@@ -11,4 +11,4 @@ _**Note: The following are "informal" working documents used for collaboration b
 
 Due to technical difficulties with GotoMeeting, please use the following conference information until further notice:
 
-[cmi5 meetings - temporary conferencing info](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-Meeting-Friday-Aug-25th,-2017-10:30am-US-Eastern-Time)
+[cmi5 meetings - temporary conferencing info](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-meeting---Alternate-Conferencing---Amazon-Chime)
