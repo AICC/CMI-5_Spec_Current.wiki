@@ -6,7 +6,7 @@ If you would like to participate (or just "listen in") use the following connect
 
 ***
 
-**_For Friday Aug 18th, 2017 10:30am US Eastern Time_**
+**_For Friday Aug 25th, 2017 10:30am US Eastern Time_**
 
 ***
 
