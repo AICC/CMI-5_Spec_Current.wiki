@@ -1,4 +1,4 @@
-### _Draft as of July 28, 2017_
+### _Draft as of August 18th, 2017_
 
 # **Structure**
 
