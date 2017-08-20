@@ -15,11 +15,14 @@ cmi5 Working Group Meeting Minutes – August 18th
 
 **Web Conferencing Issues**
 
-The group had more issues conferencing and used Amazon Chime for this meeting as a work around.  We will continue to use Amazon Chime until the GotoMeeting issues are resolved.  See this link for Chime Connection information.
+The group had more issues conferencing and used Amazon Chime for this meeting as a work around.  We will continue to use Amazon Chime until the GotoMeeting issues are resolved.  [See this link for Chime Connection information]().
 
-**cmi5 Testing Requirements**
+**Testing Requirements Document**
 
-The group contiunued to work on testing re
+The group resumed work on the cmi5 testing requirements document. Sections _**9.5.3 Completion**_ thru _**9.6.1 Registration**_ were covered.
+
+* [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
+
 
 **cmi5 Best Practices**
 
