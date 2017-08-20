@@ -15,7 +15,7 @@ cmi5 Working Group Meeting Minutes – August 18th
 
 **Web Conferencing Issues**
 
-The group had more issues conferencing and used Amazon Chime for this meeting as a work around.  We will continue to use Amazon Chime until the GotoMeeting issues are resolved.  [See this link for Chime Connection information]().
+The group had more issues conferencing and used Amazon Chime for this meeting as a work around.  We will continue to use Amazon Chime until the GotoMeeting issues are resolved.  [See this link for Chime Connection information](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-meeting---Alternate-Conferencing---Amazon-Chime).
 
 **Testing Requirements Document**
 
