@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – August 28th
+cmi5 Working Group Meeting Minutes – August 4th
 
 _**Meeting was not held this week due to technical difficulties with our conferencing software.**_  
 
