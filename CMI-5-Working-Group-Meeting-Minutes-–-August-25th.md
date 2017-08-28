@@ -2,9 +2,14 @@ cmi5 Working Group Meeting Minutes – August 25th
 
 _**Meeting was not held this week due to low attendance.**_  
 
+**<u>Conferencing Information</u>** 
+We will be using Chime for for conference next week.  See the following link for Chime Connection information.
+
 
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
+
+
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
