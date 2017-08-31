@@ -4,7 +4,7 @@
 
 The cmi5 working group meets every Friday at 10:30 am Eastern US time using Amazon Chime for conferencing.  
 
-It is recommended that you install the Chime client app for best results.
+See connection instructions below:
 
 ***
 ### Meeting Time:
