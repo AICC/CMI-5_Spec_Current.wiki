@@ -3,10 +3,10 @@ cmi5 Working Group Meeting Minutes – September 1st
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (Formerly with ADL)
-* Ray Lowery - Pratt & Whitney
-* David Pesce - Exputo
-* Christopher Thompson - 
-* Sylvian Bidel - 
+* Ray Lowery (Pratt & Whitney)
+* David Pesce (Exputo)
+* Christopher Thompson (Medcom, Inc.)
+* Sylvain Bidel (Telelangue Group)
 
 **<u>Notes</u>**
 **Testing Requirements Document**
