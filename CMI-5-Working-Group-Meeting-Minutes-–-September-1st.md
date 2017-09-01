@@ -24,7 +24,7 @@ Instead, language requiring registration in all statements should be added to se
 
 **Statement ID for LMS Requirement**
 
-In the course of reviewing the registration id,  it was also found that there is no specific requirement for the LMS to provide a statement id.  Although the xAPI specification states that a statement issued without and statement id, would get one automatically assign, the group determined that it would better make it a requirement in a future release. 
+In the course of reviewing the registration id,  it was also found that there is no specific requirement for the LMS to provide a statement id.  Although the xAPI specification states that a statement issued without and statement id, would get one automatically assigned (by the LRS), the group determined that it would better make it a requirement in a future release. 
 
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
