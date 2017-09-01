@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – September 1st
 **<u>Notes</u>**
 **Testing Requirements Document**
 
-The group resumed work on the cmi5 testing requirements document. Sections _**xxx**_ thru _**9.6.2.2 moveOn Category Activity**_ were covered.
+The group resumed work on the cmi5 testing requirements document. Sections _**9.6.2.1 cmi5 Category Activity**_ thru _**9.6.2.2 moveOn Category Activity**_ were covered.
 
 * [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
