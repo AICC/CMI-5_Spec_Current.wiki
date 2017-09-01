@@ -16,9 +16,15 @@ The group resumed work on the cmi5 testing requirements document. Sections _**9.
 * [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 
-**cmi5 Specification**
+**issue #565 cmi5 Registration Id Requirement for All Statement Contexts**
 
+The group discussed this issue and found that section 10 is not the best place to resolve it (in a future cmi5 release).
 
+Instead, language requiring registration in all statements should be added to sections 7.3.1 (AU) and 6.3 (LMS). 
+
+**Statement ID for LMS Requirement**
+
+In the course of reviewing the registration id,  it was also found that there is no specific requirement for the LMS to provide a statement id.  Although the xAPI specification states that a statement issued without and statement id, would get one automatically assign, the group determined that it would better make it a requirement in a future release. 
 
 **<u>Discussion for next week</u>** 
 * Develop cmi5 Conformance Testing Requirements
