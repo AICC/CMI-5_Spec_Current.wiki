@@ -327,7 +327,15 @@
 
 9.6.2.1 cmi5 Category Activity
 
+* **cmi5\_9.6.2.1\_1** Learning Management System (LMS):  The LMS must include An Activity object with an &quot;id&quot; of &quot;https://w3id.org/xapi/cmi5/context/categories/cmi5&quot; in the &quot;category&quot; context activities for all cmi5 defined statements it issues.
+
+* **cmi5\_9.6.2.1\_2** Assignable Unit (AU):  The LMS must include An Activity object with an &quot;id&quot; of &quot;https://w3id.org/xapi/cmi5/context/categories/cmi5&quot; in the &quot;category&quot; context activities for all cmi5 defined statements it issues.
+
 9.6.2.2 moveOn Category Activity
+
+* **cmi5\_9.6.2.2\_1** Learning Management System (LMS):  Waived (cmi5 defined) statements issued by the LMS  MUST have an Activity object with an &quot;id&quot; of &quot;https://w3id.org/xapi/cmi5/context/categories/moveon&quot; in the &quot;category&quot; context activities list. Other statements issued by the LMS MUST NOT include this Activity.
+
+* **cmi5\_9.6.2.2\_2** Assignable Unit (AU):  Passed and Completed (cmi5 defined) statements issued by the AU  MUST have an Activity object with an &quot;id&quot; of &quot;https://w3id.org/xapi/cmi5/context/categories/moveon&quot; in the &quot;category&quot; context activities list. Other statements issued by the AU MUST NOT include this Activity.
 
 9.6.2.3 Publisher ID Grouping Activity
 
