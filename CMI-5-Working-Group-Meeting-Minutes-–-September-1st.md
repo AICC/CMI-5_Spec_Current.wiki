@@ -16,7 +16,7 @@ The group resumed work on the cmi5 testing requirements document. Sections _**9.
 * [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 
-**[issue #565 cmi5 Registration Id Requirement for All Statement Contexts](https://github.com/AICC/CMI-5_Spec_Current/issues/565)**
+**[Issue #565 - cmi5 Registration Id Requirement for All Statement Contexts](https://github.com/AICC/CMI-5_Spec_Current/issues/565)**
 
 The group discussed this issue and found that section 10 is not the best place to resolve it (in a future cmi5 release).
 
