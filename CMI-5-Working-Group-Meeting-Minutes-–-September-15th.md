@@ -7,6 +7,7 @@ cmi5 Working Group Meeting Minutes – September 8th
 * Art Werkenthin (RISC, Inc)
 * Clayton Miller (NextPort)
 * Christopher Thompson (Medcom, Inc.)
+
 **<u>Notes</u>**
 
 **IEEE/LTSC xAPI Technical Advisory Group (TAG)**
