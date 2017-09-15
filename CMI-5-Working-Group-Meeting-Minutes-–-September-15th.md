@@ -22,11 +22,11 @@ See this [LinkedIn Article](https://www.linkedin.com/pulse/ieee-learning-technol
 
 The group resumed work on the cmi5 testing requirements document. 
 
-Section 7.1.3 was updated to add a blanket testing requirement for all statements to include a context template.
+Section 6.3 was updated to add a blanket testing requirement for all LMS statements to include a context template.
 
-> * **cmi5_7.1.3_3**  All "cmi5 allowed" and  “cmi5 defined” statements (issued by either the LMS and AU) must include the “content template” as defined in section 10.0 xAPI State Data Model.
+> * **cmi5_6.3_3**    All "cmi5 allowed" and “cmi5 defined” statements issued by the LMS MUST include the “content template” as defined in section 10.0 xAPI State Data Model.
 
-Sections _**9.6.2.3 Publisher ID Grouping Activity**_ thru _**9.6.3.1 session ID**_ were also covered.
+Sections _**9.6.3.2 masteryScore**_ thru _**9.7 Timestamp**_ were also covered.
 
 * [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
