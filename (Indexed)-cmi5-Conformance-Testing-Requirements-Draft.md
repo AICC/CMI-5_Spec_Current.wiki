@@ -1,4 +1,4 @@
-### _Draft as of Sept 8th, 2017_
+### _Draft as of Sept 15th, 2017_
 
 # **Structure**
 
@@ -62,6 +62,8 @@
 
 * **cmi5\_6.3\_2**  The LMS MUST Void statements that are NOT rejected AND conflict with the &quot;Statement API&quot; requirements as defined in Section 9
 
+* **cmi5\_6.3\_3**    All &quot;cmi5 allowed&quot; and &quot;cmi5 defined&quot; statements issued by the LMS MUST include the &quot;content template&quot; as defined in section 10.0 xAPI State Data Model.
+
 7.0 AU Requirements
 
 7.1 AU Statement API Requirements
@@ -80,7 +82,9 @@
 
 * **cmi5\_7.1.3\_2**  (Place holder) &quot;cmi5 allowed&quot; statements are not considered in cmi5 defined session management and completion rules.
 
-* **cmi5\_7.1.3\_3**  All &quot;cmi5 allowed&quot; and  &quot;cmi5 defined&quot; statements (issued by either the LMS and AU) must include the &quot;content template&quot; as defined in section 10.0 xAPI State Data Model.
+* **cmi5\_7.1.3\_3**  All &quot;cmi5 allowed&quot; and  &quot;cmi5 defined&quot; statements issued by the AU must include the &quot;content template&quot; as defined in section 10.0 xAPI State Data Model.
+
+
 
 8.0 Content Launch Mechanisms
 
@@ -132,9 +136,9 @@
 
 8.2.2 Definition: auth-token
 
-* **cmi5\_8.2.2\_1  ** Learning Management System (LMS):  The LMS MUST return an HTTP status code of &quot;200&quot; for a valid (POST) request to the fetch URL.
+* **cmi5\_8.2.2\_1** Learning Management System (LMS):  The LMS MUST return an HTTP status code of &quot;200&quot; for a valid (POST) request to the fetch URL.
 
-* **cmi5\_8.2.2\_2  ** Assignable Unit (AU):  The AU MUST place the authorization token returned from the fetch URL in the Authorization headers of all HTTP requests made to the LRS endpoint.
+* **cmi5\_8.2.2\_2** Assignable Unit (AU):  The AU MUST place the authorization token returned from the fetch URL in the Authorization headers of all HTTP requests made to the LRS endpoint.
 
 8.2.3 Errors
 
@@ -352,25 +356,45 @@
 
 * **cmi5\_9.6.3.1\_2** Learning Management System (LMS):  The LMS MUST record the session ID in context template of LMS.launchdata in the State API (per Section 10) prior to launching an AU.
 
-* **cmi5\_9.6.3.1\_1** Assignable Unit (AU):
-
-
-
 9.6.3.2 masteryScore
+
+* **cmi5\_9.6.3.2\_1** Learning Management System (LMS):  LMS MUST add masteryScore as an extension of context in a &quot;Launched&quot; statement when masteryScore is provided in the LMS.launchdata.
+
+* **cmi5\_9.6.3.2\_2** Assignable Unit (AU):  An AU MUST include the &quot;masteryScore&quot; value when provided in the LMS.launchdata as a context extension for &quot;passed&quot;/&quot;failed&quot; Statements.
 
 9.6.3.3 launchMode
 
+* **cmi5\_9.6.3.3\_1** Learning Management System (LMS):  LMS MUST add launchMode as an extension of context in a &quot;Launched&quot; statement when launchMode is provided in the LMS.launchdata.
+
 9.6.3.4 launchURL
+
+* **cmi5\_9.6.3.4\_1** Learning Management System (LMS):  The LMS MUST put a fully qualified URL equivalent to the one that the LMS used to launch the AU without the name/value pairs included as defined in section 8.1 as a context extension of the &quot;Launched&quot; statement.
+
+
 
 9.6.3.5 publisherId
 
+NA
+
 9.6.3.6 moveOn
+
+* **cmi5\_9.6.3.6\_1** Learning Management System (LMS):  LMS MUST add moveOn as an extension of context in a Launched statement when moveOn is provided in LMS.launchdata.
 
 9.6.3.7 launchParameters
 
+* **cmi5\_9.6.3.7\_1** Learning Management System (LMS):  LMS MUST add launchParametersas an extension of context in a Launched statement when launchParameters is provided in LMS.launchdata.
+
 9.7 Timestamp
 
+* **cmi5\_9.7\_1** Learning Management System (LMS):  All statements issued by the LMS  MUST include a timestamp property in UTC time.
+
+* **cmi5\_9.7\_2** Assignable Unit (AU):  All statements issued by the AU  MUST include a timestamp property in UTC time.
+
 10.0 xAPI State Data Model
+
+* **cmi5\_10\_1** Learning Management System (LMS):
+
+
 
 11.0 xAPI Agent Profile Data Model
 
