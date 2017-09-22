@@ -6,8 +6,9 @@ cmi5 Working Group Meeting Minutes – September 22nd
 * David Pesce (Exputo)
 * Art Werkenthin (RISC, Inc)
 * Clayton Miller (NextPort)
-* Christopher Thompson (Medcom, Inc.)
 * Dennis Hall (Learning Templates)
+* Bernard Bouyt (Airbus)
+* Charles Touron ()
 
 
 **<u>Notes</u>**
