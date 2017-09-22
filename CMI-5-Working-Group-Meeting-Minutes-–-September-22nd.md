@@ -1,0 +1,47 @@
+cmi5 Working Group Meeting Minutes – September 22nd
+
+**<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (Formerly with ADL)
+* David Pesce (Exputo)
+* Art Werkenthin (RISC, Inc)
+* Clayton Miller (NextPort)
+* Christopher Thompson (Medcom, Inc.)
+* Dennis Hall (Learning Templates)
+
+
+**<u>Notes</u>**
+
+**IEEE/LTSC xAPI Technical Advisory Group (TAG)**
+
+
+**cmi5 resources page**
+
+Art Werkenthin shared a new article on re purposing Captivate content for cmi5:
+
+* [Make Any HTML File cmi5-Conformant](https://www.learningsolutionsmag.com/articles/2447/make-any-html-file-cmi5-conformant)
+
+This prompted a discussion on a process for maintaining a list of cmi5 articles/examples on the githiub.io website.
+
+**Conformance Testing**
+
+The group resumed work on the cmi5 testing requirements document. 
+
+Section _**10.0 xAPI State Data Model**_ was partially covered.
+
+* [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
+
+
+
+
+
+**<u>Discussion for next week</u>** 
+* Develop cmi5 Conformance Testing Requirements
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
