@@ -1,4 +1,4 @@
-### _Draft as of Sept 15th, 2017_
+### _Draft as of Sept 22nd, 2017_
 
 # **Structure**
 
@@ -392,7 +392,13 @@ NA
 
 10.0 xAPI State Data Model
 
-* **cmi5\_10\_1** Learning Management System (LMS):
+* **cmi5\_10\_1** Assignable Unit (AU):  The AU MUST NOT modify or delete the LMS.LaunchData State document.
+
+* **cmi5\_10\_2** Assignable Unit (AU):  The  AU MUST NOT overwrite any values provided by the LMS in the contextTemplate.
+
+* **cmi5\_10\_3** Learning Management System (LMS):  LMS MUST include a value for launchMode in LMS.LaunchData State document.
+
+* **cmi5\_10\_4** Assignable Unit (AU):  If the value for launchMode (provided in the LMS.LaunchData State document) is &quot;Browse&quot; or &quot;Review&quot;, then AU MUST NOT issue passed, failed, or completed (cmi5 defined) statements.
 
 
 
@@ -425,3 +431,5 @@ NA
 14.1 Course Packages in ZIP Format
 
 14.2 Course Structure XML Without a ZIP File Package
+
+
