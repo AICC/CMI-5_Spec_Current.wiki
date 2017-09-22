@@ -23,7 +23,7 @@ Art Werkenthin shared a new article on re purposing Captivate content for cmi5:
 
 * [Make Any HTML File cmi5-Conformant](https://www.learningsolutionsmag.com/articles/2447/make-any-html-file-cmi5-conformant)
 
-This prompted a discussion on a process for maintaining a list of cmi5 articles/examples on the githiub.io website.
+This prompted a discussion on a process for maintaining a list of cmi5 articles/examples on the githiub.io website.  The group agreed to create new page called cmi5 resources"
 
 **Conformance Testing**
 
