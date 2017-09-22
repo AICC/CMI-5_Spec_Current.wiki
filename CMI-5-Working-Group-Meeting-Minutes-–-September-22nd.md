@@ -12,7 +12,9 @@ cmi5 Working Group Meeting Minutes – September 22nd
 
 **<u>Notes</u>**
 
-**IEEE/LTSC xAPI Technical Advisory Group (TAG)**
+**[Issue #566 - Does it make sense to create a CMI 5 AU when not using a LMS?](https://github.com/AICC/CMI-5_Spec_Current/issues/566)**
+
+The discussed this issue and determined that it doesn't make that much sense to create an AU unless you have some application ser
 
 
 **cmi5 resources page**
