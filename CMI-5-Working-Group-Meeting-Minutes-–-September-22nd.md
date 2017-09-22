@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – September 22nd
 * Clayton Miller (NextPort)
 * Dennis Hall (Learning Templates)
 * Bernard Bouyt (Airbus)
-* Charles Touron ()
+* Charles Touron (USARMY CAC)
 
 
 **<u>Notes</u>**
