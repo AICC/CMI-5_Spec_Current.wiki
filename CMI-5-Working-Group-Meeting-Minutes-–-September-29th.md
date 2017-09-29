@@ -20,6 +20,10 @@ cmi5 Working Group Meeting Minutes – September 29th
 
 **Verb Registry Issues**
 
+http://xapi.vocab.pub/ontology/
+
+
+
 **Conformance Testing**
 
 The group resumed work on the cmi5 testing requirements document. 
