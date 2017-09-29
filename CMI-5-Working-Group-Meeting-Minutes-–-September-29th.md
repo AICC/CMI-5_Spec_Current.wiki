@@ -15,9 +15,6 @@ cmi5 Working Group Meeting Minutes – September 29th
 
 **<u>Notes</u>**
 
-**[Issue #566 - Does it make sense to create a CMI 5 AU when not using a LMS?](https://github.com/AICC/CMI-5_Spec_Current/issues/566)**
-
-The discussed this issue and determined that it doesn't make that much sense to create an AU unless you have some application serving the role of a LMS.  Designing content as an AU may have some benefit in terms of normalizing statements (but the meth
 
 **Clarification On Course Structure Changes**
 
