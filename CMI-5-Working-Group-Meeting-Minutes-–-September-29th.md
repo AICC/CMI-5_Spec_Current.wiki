@@ -10,8 +10,8 @@ cmi5 Working Group Meeting Minutes – September 29th
 * Bernard Bouyt (Airbus)
 * Charles Touron (USARMY CAC)
 * Ben Clark (Rustici Software)
-* Jermone
-* Mitch Bonneth
+* Jermone (?)
+* Mitch Bonneth ()
 
 **<u>Notes</u>**
 
