@@ -1,4 +1,4 @@
-### _Draft as of Sept 22nd, 2017_
+### _Draft as of Sept 29th, 2017_
 
 # **Structure**
 
@@ -400,6 +400,13 @@ NA
 
 * **cmi5\_10\_4** Assignable Unit (AU):  If the value for launchMode (provided in the LMS.LaunchData State document) is &quot;Browse&quot; or &quot;Review&quot;, then AU MUST NOT issue passed, failed, or completed (cmi5 defined) statements.
 
+* **cmi5_10_5**  Learning Management System (LMS):  The LMS MUST provide a launchParameters value in the state API document.  This value SHOULD be based on the ones provided in the course structure.  The LMS MAY change them based on administrator input.  The resulting value MUST be provided in the state API document.
+ 
+* **cmi5_10_6**  Learning Management System (LMS):  The LMS MUST provide a masteryScore value (from the LMS.LaunchData State document).  This value SHOULD be based on the ones provided in the course structure.  The LMS MAY change them based on administrator input.  The resulting value MUST be provided in the state API document.
+
+* **cmi5_10_7**  Assignable Unit (AU):  If the AU issues a "Passed" statement with a score value included in that statement, then the score MUST be equal to or greater than the masteryScore provided in the LMS.LaunchData State document. (If a masteryScore is provided in the LMS.LaunchData State document)
+
+* **cmi5_10_8**  Assignable Unit (AU):  Assignable Unit (AU):  If the AU issues a "Failed" statement with a score value included in that statement, then the score MUST be equal to or greater than the masteryScore provided in the LMS.LaunchData State document. (If a masteryScore is provided in the LMS.LaunchData State document)
 
 
 11.0 xAPI Agent Profile Data Model
