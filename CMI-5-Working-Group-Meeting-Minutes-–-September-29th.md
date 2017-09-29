@@ -15,8 +15,16 @@ cmi5 Working Group Meeting Minutes – September 29th
 
 **<u>Notes</u>**
 
+**Conformance Testing**
+
+The group resumed work on the cmi5 testing requirements document. 
+
+Section _**10.0 xAPI State Data Model**_ was partially covered.
+
+* [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 **Clarification On Course Structure Changes**
+In the course of discussing testing requirements, the group uncovered issues
 
 **xAPI Vocabulary Registry Issues**
 
@@ -30,14 +38,6 @@ See this website: http://xapi.vocab.pub/ontology/
 
 The group will follow-up with Jason Haag, Tom Creighton, and Jono Poltrack to get a status update on the registry.
 
-
-**Conformance Testing**
-
-The group resumed work on the cmi5 testing requirements document. 
-
-Section _**10.0 xAPI State Data Model**_ was partially covered.
-
-* [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 
 
