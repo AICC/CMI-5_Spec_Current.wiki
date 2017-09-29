@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – September 22nd
+cmi5 Working Group Meeting Minutes – September 29th
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
