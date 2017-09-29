@@ -18,10 +18,17 @@ cmi5 Working Group Meeting Minutes – September 29th
 
 **Clarification On Course Structure Changes**
 
-**Verb Registry Issues**
+**xAPI Vocabulary Registry Issues**
 
-http://xapi.vocab.pub/ontology/
+Members of the group raised concerns about the current state of the ADL hosted xAPI Vocabulary website.
 
+The IRIs for verbs and other xAPI vocabularies used to be URLs to "human-readable" html documents that xAPI practitioners used a reference.  This was very helpful for developers so they could look at existing verbs and understand their meaning/purpose before creating new ones.
+
+Now the URLs now resolve to a new website site that is exceeding difficult for humans to read and is often not reachable behind corporate firewalls.
+
+See this website: http://xapi.vocab.pub/ontology/
+
+The group will follow-up with Jason Haag, Tom Creighton, and Jono Poltrack to get a status update on the registry.
 
 
 **Conformance Testing**
