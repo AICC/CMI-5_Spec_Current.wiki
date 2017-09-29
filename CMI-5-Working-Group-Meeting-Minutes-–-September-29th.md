@@ -24,7 +24,8 @@ Section _**10.0 xAPI State Data Model**_ was partially covered.
 * [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 **Clarification On Course Structure Changes**
-In the course of discussing testing requirements, the group uncovered issues
+
+In the course of discussing testing requirements, the group uncovered issues with spec clarity on masteryScore and LaunchParameters.  The values for these are set in the course structure.  However the course structure can be altered by LMS administrative users after import to suit business needs.  Also content vendors can design AU 
 
 **xAPI Vocabulary Registry Issues**
 
