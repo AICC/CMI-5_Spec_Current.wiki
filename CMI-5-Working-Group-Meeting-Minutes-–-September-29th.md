@@ -25,7 +25,12 @@ Section _**10.0 xAPI State Data Model**_ was partially covered.
 
 **Clarification On Course Structure Changes**
 
-In the course of discussing testing requirements, the group uncovered issues with spec clarity on masteryScore and LaunchParameters.  The values for these are set in the course structure.  However the course structure can be altered by LMS administrative users after import to suit business needs.  Also content vendors can design AU 
+In the course of discussing testing requirements, the group uncovered issues with spec clarity on masteryScore and LaunchParameters.  The values for these are set in the course structure.  However the course structure can be altered by LMS administrative users after import to suit business needs.  Also content vendors can design AU's that may (or may not) implement the use of masteryScore and/or LaunchParameters.  This very closely follows the AICC and SCORM model.  
+
+The confusion arises in specifying what the LMS is required to support when these values are present (even after being modified).
+
+The group agreed that spec language be proposed to clarify this issue.
+
 
 **xAPI Vocabulary Registry Issues**
 
