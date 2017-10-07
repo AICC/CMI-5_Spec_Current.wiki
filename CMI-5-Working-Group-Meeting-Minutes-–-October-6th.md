@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – October 6th
 * Charles Touron (USARMY CAC)
 * Ben Clark (Rustici Software)
 * Henry Ryng - InXSOL
-* Christopher Thompson
+* Christopher Thompson (Medcom, Inc.)
 * Ray Lowery - Pratt & Whitney
 
 
