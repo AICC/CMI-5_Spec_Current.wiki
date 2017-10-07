@@ -26,7 +26,12 @@ Section _**10.0 xAPI State Data Model**_ was partially covered.
 
 **xAPI Vocabulary Registry Update**
 
-Members of the group contacted Jason Haag (ADL) for the status of the xAPI vocabulary registry.  Jason is in the process of a creating a "human readable" website for search/referencing xAPI vocabularies.  The actual IRI's for vocabulary items (e.g. verbs, etc) will resolve to a machine readable site.  Previously, the IRI's resolved to an human readable static website when using a web browser and would return a JSON structure if the HTTP request used the _“Accept: application/json”_ HTTP Header.  
+Members of the group contacted Jason Haag (ADL) for the status of the xAPI vocabulary registry.  Jason is in the process of a creating a "human readable" website for users to search and find definitions for xAPI vocabularies. This site was demonstrated. The actual IRI's for vocabulary items (e.g. verbs, etc) will resolve to a (different) machine readable site.  
+
+Previously, the IRI's resolved to an human readable static webpage (containing all items) when using a web browser and would return a JSON structure if the HTTP request used the _“Accept: application/json”_ HTTP Header.
+
+
+
 
 
 
