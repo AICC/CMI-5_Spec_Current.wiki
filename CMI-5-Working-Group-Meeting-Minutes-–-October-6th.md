@@ -8,6 +8,9 @@ cmi5 Working Group Meeting Minutes – October 6th
 * Dennis Hall (Learning Templates)
 * Charles Touron (USARMY CAC)
 * Ben Clark (Rustici Software)
+* Henry Ryng - InXSOL
+* Christopher Thompson
+* Ray Lowery - Pratt & Whitney
 
 
 **<u>Notes</u>**
@@ -22,6 +25,8 @@ Section _**10.0 xAPI State Data Model**_ was partially covered.
 
 
 **xAPI Vocabulary Registry Update**
+
+Members of the group contacted Jason Haag (ADL) for the status of the xAPI vocabulary registry.  Jason is in the process of a creating a "human readable" website for search/referencing xAPI vocabularies.  The actual IRI's for vocabulary items (e.g. verbs, etc) will resolve to a machine readable site.  Previously, the IRI's resolved to an human readable static website when using a web browser and would return a JSON structure if the HTTP request used the _“Accept: application/json”_ HTTP Header.  
 
 
 
