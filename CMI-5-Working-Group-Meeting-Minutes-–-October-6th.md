@@ -30,7 +30,12 @@ Members of the group contacted Jason Haag (ADL) for the status of the xAPI vocab
 
 Previously, the IRI's resolved to an human readable static webpage (containing all items) when using a web browser and would return a JSON structure if the HTTP request used the _“Accept: application/json”_ HTTP Header.
 
+**Best Practices - moveOn**
 
+
+**entitlementKey**
+
+During the review of testing requirements for section  _**10.0 xAPI State Data Model**_, the group determined that entitlementKey was not clear documented in the normative language and that there were no examples of it in the LMS.launchdata State document.
 
 
 
