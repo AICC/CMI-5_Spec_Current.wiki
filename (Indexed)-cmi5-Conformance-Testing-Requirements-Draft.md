@@ -409,12 +409,25 @@ document if a value for masteryScore is defined in the course structure.
 
 * **cmi5_10_8**  Assignable Unit (AU):  If the returnURL is provided in "LMS.LaunchData", the AU MUST redirect the current browser window to the returnURL when the AU is terminated.
 
+* **cmi5_10_9**  Learning Management System (LMS):  LMS MUST provide an entitlementKey object in "LMS.LaunchData" if an entitlementKey value is present for the AU in the course structure.
+
+* **cmi5_10_10**  Learning Management System (LMS):  LMS MUST set the entitlementKey object property “courseStructure” to the value of entitlementKey.courseStructure present for the AU in the course structure.
 
 11.0 xAPI Agent Profile Data Model
 
+* **cmi5_11_1**  Assignable Unit (AU):  The AU MUST call the agent profile API to retrieve the “cmi5LearnerPreferences” document.
+
 11.1 languagePreference
 
+* **cmi5_11_1_1**  Assignable Unit (AU):  If the AU creates or updates the “cmi5LearnerPreferences” document, the languagePreference property value MUST be a comma-separated list of RFC 5646 Language Tags.
+
+* **cmi5_11_1_2**  Learning Management System (LMS):  If the LMS creates or updates the “cmi5LearnerPreferences” document, the languagePreference property value MUST be a comma-separated list of RFC 5646 Language Tags.
+
 11.2 audioPreference
+
+* **cmi5_11_2_1**  Assignable Unit (AU):  If the AU creates or updates the “cmi5LearnerPreferences” document, the audioPreference property value MUST be either “on” or “off”.
+
+* **cmi5_11_2_2**  Learning Management System (LMS):   If the LMS creates or updates the “cmi5LearnerPreferences” document, the audioPreference property value MUST be either “on” or “off”.
 
 12.0 xAPI Activity Profile Data Model
 
