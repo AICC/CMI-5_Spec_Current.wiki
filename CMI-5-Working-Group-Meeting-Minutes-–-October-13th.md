@@ -22,13 +22,13 @@ Sections _**10.0 xAPI State Data Model**_  thru _**11.2 xAPI State Data Model**_
 
 * [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
-
-**xAPI Vocabulary Registry Update**
-
-
-
 **[Issue #568 returnURL should be encoded in State](https://github.com/AICC/CMI-5_Spec_Current/issues/568)**
 
+Currently there is confusion with content developers whether returnURL is string value or a URL-encoded string value.  The group agreed to add the following clarifying language to emphasize that it is NOT a URL-encoded string value:
+
+> **returnURL**
+
+> **Data Type:** String (Not URL encoded)
 
 **entitlementKey object**
 
