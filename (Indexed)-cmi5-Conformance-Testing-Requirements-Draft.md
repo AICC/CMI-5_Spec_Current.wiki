@@ -434,7 +434,7 @@ document if a value for masteryScore is defined in the course structure.
 13.0 Course Structure Data Requirements
 
 13.1 Course Structure Data Model
-* **cmi5_13_1_1  Learning Management System (LMS):  All leading/trailing whitespace MUST be removed by the LMS on import of the course structure for all of the data elements defined in section 13.
+* **cmi5_13_1_1**  Learning Management System (LMS):  All leading/trailing whitespace MUST be removed by the LMS on import of the course structure for all of the data elements defined in section 13.
 
 
 13.1.1 Course Level Metadata
