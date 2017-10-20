@@ -1,4 +1,4 @@
-### _Draft as of October 13th, 2017_
+### _Draft as of October 20th, 2017_
 
 # **Structure**
 
@@ -434,14 +434,37 @@ document if a value for masteryScore is defined in the course structure.
 13.0 Course Structure Data Requirements
 
 13.1 Course Structure Data Model
+* **cmi5_13_1_1  Learning Management System (LMS):  All leading/trailing whitespace MUST be removed by the LMS on import of the course structure for all of the data elements defined in section 13.
+
 
 13.1.1 Course Level Metadata
+* **cmi5_13_1_1_1**  Course Structure (cmi5.xml):  The course must have an IRI value for the id attribute of the “course” element.
+* **cmi5_13_1_1_2**  Course Structure (cmi5.xml):  The course must have an title element with at least one langstring element containing a descriptive title that identifies the course.
+* **cmi5_13_1_1_3**  Course Structure (cmi5.xml):  The course must have an description element with at least one langstring element containing a verbal description of the course.
 
 13.1.2 Block Metadata
+* **cmi5_13_1_2_1**  Course Structure (cmi5.xml):  The course must have an IRI value for the id attribute of each “block” element. This id MUST be unique within the course structure.
+* **cmi5_13_1_2_2**  Course Structure (cmi5.xml):  Each block element must have an title element with at least one langstring element containing a descriptive title that identifies the block.
+* **cmi5_13_1_2_3**  Course Structure (cmi5.xml):  Each block element must have an description element with at least one langstring element containing a verbal description of the block.
+* **cmi5_13_1_2_4**  Course Structure (cmi5.xml):  If objectives element is present in a block, each of its member objective elements must contain a idref attribute value referencing an objective id.
 
 13.1.3 Objective Metadata
 
+* **cmi5_13_1_3_1**  Course Structure (cmi5.xml):  The objectives element of the course (if present) must have at least one member “objective” element.
+* **cmi5_13_1_3_2**  Course Structure (cmi5.xml):  Each objective element must have an IRI value for the id attribute.
+* **cmi5_13_1_3_3**  Course Structure (cmi5.xml):  Each objective element must have an title element with at least one langstring element containing a descriptive title that identifies the objective.
+* **cmi5_13_1_3_4**  Course Structure (cmi5.xml):  Each objective element must have an description element with at least one langstring element containing a verbal description of the objective.
+
 13.1.4 AU Metadata
+
+* **cmi5_13_1_4_1**  Course Structure (cmi5.xml):  The course must have an IRI value for the id attribute of each “au” element.  This id MUST be unique within the course structure.
+* **cmi5_13_1_4_2**  Course Structure (cmi5.xml):  Each au element must have an title element with at least one langstring element containing a descriptive title that identifies the block.
+* **cmi5_13_1_4_3**  Course Structure (cmi5.xml):  Each au element must have an description element with at least one langstring element containing a verbal description of the block.
+* **cmi5_13_1_4_4**  Course Structure (cmi5.xml):  If objectives element is present in a au, each of its member objective elements must contain a idref attribute value referencing an objective id.
+* **cmi5_13_1_4_5**  Course Structure (cmi5.xml):  Each au element must have a launchMethod attribute with a value of either "OwnWindow" or "AnyWindow"
+* **cmi5_13_1_4_6**  Course Structure (cmi5.xml):  Each au element may have a masteryScore attribute.  If present, its value must be a decimal between 0 and 1.
+* **cmi5_13_1_4_7**  Course Structure (cmi5.xml):  Each au element may have a moveOn attribute.  If present, its value must be one of the following: "Passed"  "Completed","CompletedAndPassed",  "CompletedOrPassed", or “NotApplicable".
+
 
 13.1.5 Vendor Specific Metadata (Extensions)
 
