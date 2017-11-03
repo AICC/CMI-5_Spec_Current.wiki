@@ -2,7 +2,7 @@ cmi5 Working Group Meeting Minutes – October 27th
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
-* Andy Johnson (Formerly with ADL)
+* Andy Johnson (ADL)
 * Clayton Miller (NextPort)
 * Dennis Hall (Learning Templates)
 * Patrick Selby (LexisNexis)
