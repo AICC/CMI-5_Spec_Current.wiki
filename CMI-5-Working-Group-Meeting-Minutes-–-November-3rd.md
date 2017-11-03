@@ -12,6 +12,14 @@ cmi5 Working Group Meeting Minutes – November 3rd
 
 **<u>Notes</u>**
 
+**Conferencing Changes - Switch back to GotoMeeting**
+
+The ADL has resumed funding for the GotoMeeting System - so we will switch back to it (From Amazon Chime) next week.
+
+Everyone is required to re-register. Please register for the new GotoMeeting instance at the link below:
+
+* https://attendee.gotowebinar.com/register/1945911667235446529
+
 **Conformance Testing**
 
 The group resumed work on the cmi5 testing requirements document. 
