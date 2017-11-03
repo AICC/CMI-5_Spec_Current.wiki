@@ -1,4 +1,4 @@
-### _Draft as of October 20th, 2017_
+### _Draft as of November 3rd, 2017_
 
 # **Structure**
 
@@ -457,23 +457,33 @@ document if a value for masteryScore is defined in the course structure.
 
 13.1.4 AU Metadata
 
-* **cmi5_13_1_4_1**  Course Structure (cmi5.xml):  The course must have an IRI value for the id attribute of each “au” element.  This id MUST be unique within the course structure.
-* **cmi5_13_1_4_2**  Course Structure (cmi5.xml):  Each au element must have an title element with at least one langstring element containing a descriptive title that identifies the block.
-* **cmi5_13_1_4_3**  Course Structure (cmi5.xml):  Each au element must have an description element with at least one langstring element containing a verbal description of the block.
-* **cmi5_13_1_4_4**  Course Structure (cmi5.xml):  If objectives element is present in a au, each of its member objective elements must contain a idref attribute value referencing an objective id.
-* **cmi5_13_1_4_5**  Course Structure (cmi5.xml):  Each au element must have a launchMethod attribute with a value of either "OwnWindow" or "AnyWindow"
-* **cmi5_13_1_4_6**  Course Structure (cmi5.xml):  Each au element may have a masteryScore attribute.  If present, its value must be a decimal between 0 and 1.
-* **cmi5_13_1_4_7**  Course Structure (cmi5.xml):  Each au element may have a moveOn attribute.  If present, its value must be one of the following: "Passed"  "Completed","CompletedAndPassed",  "CompletedOrPassed", or “NotApplicable".
-
+* **cmi5_13_1_4_1** Course Structure (cmi5.xml):  The course must have an IRI value for the id attribute of each “au” element.  This id MUST be unique within the course structure.
+* **cmi5_13_1_4_2** Course Structure (cmi5.xml):  Each au element must have an title element with at least one langstring element containing a descriptive title that identifies the block.
+* **cmi5_13_1_4_3** Course Structure (cmi5.xml):  Each au element must have an description element with at least one langstring element containing a verbal description of the block.
+* **cmi5_13_1_4_4** Course Structure (cmi5.xml):  If objectives element is present in a au, each of its member objective elements must contain a idref attribute value referencing an objective id.
+* **cmi5_13_1_4_5** Course Structure (cmi5.xml):  Each au element must have a launchMethod attribute with a value of either "OwnWindow" or "AnyWindow"
+* **cmi5_13_1_4_6** Course Structure (cmi5.xml):  Each au element may have a masteryScore attribute.  If present, its value must be a decimal between 0 and 1.
+* **cmi5_13_1_4_6** Course Structure (cmi5.xml):  Each au element may have a moveOn attribute.  If present, its value must be one of the following: "Passed"  "Completed","CompletedAndPassed",  "CompletedOrPassed", or “NotApplicable".
+* **cmi5_13_1_4_7** Course Structure (cmi5.xml):  Each au element must have a url element URL that references the launch point of the AU.  The URL may be either fully qualified or relative. 
 
 13.1.5 Vendor Specific Metadata (Extensions)
 
 13.2 Course Structure XSD
+* **cmi5_13_2_1** Course Structure (cmi5.xml):  Course Structures must conform to the following XSD: https://w3id.org/xapi/profiles/cmi5/v1/CourseStructure.xsd. 
+* **cmi5_13_2_2** Course Structure (cmi5.xml):  The course structure must be placed in a file called cmi5.xml 
 
 14.0 Course Package
+* **cmi5_14_0_1** Learning Management System (LMS):  The LMS MUST be able to import a course structure from a cmi5.xml file.
+* **cmi5_14_0_2** Learning Management System (LMS):  The LMS MUST be able to import a course structure from a Zip64 file (containing a cmi5.xml file).
+* **cmi5_14_0_3** Learning Management System (LMS):  The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
+
 
 14.1 Course Packages in ZIP Format
 
+* **cmi5_14_1_1** Course Package: The course package (ZIP file) MUST contain the course structure XML file (cmi5.xml) at its root directory
+* **cmi5_14_1_2** Course Package:  Any media not included in a ZIP course package MUST use fully qualified URL references in the Course Structure XML (cmi5.xml)
+* **cmi5_14_1_3** Course Package:  The course package ZIP file format MUST follow the specification defined at https://www.pkware.com/support/zip-app-note (for either Zip 64 or Zip 32).
+
 14.2 Course Structure XML Without a ZIP File Package
 
-
+* **cmi5_14_2_1** Course Structure (cmi5.xml):  When a course structure XML (cmi5.xml) file is provided without a ZIP file package, all URL references MUST be fully qualified.
