@@ -2,7 +2,7 @@ cmi5 Working Group Meeting Minutes – November 3rd
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
-* Andy Johnson (Formerly with ADL)
+* Andy Johnson (ADL)
 * Art Werkenthin (RISC, Inc)
 * Clayton Miller (NextPort)
 * Charles Touron (USARMY CAC)
