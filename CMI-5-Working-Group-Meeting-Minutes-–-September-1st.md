@@ -21,7 +21,7 @@ The group resumed work on the cmi5 testing requirements document. Sections _**9.
 
 The group discussed this issue and found that section 10 is not the best place to resolve it (in a future cmi5 release).
 
-Instead, language requiring registration in all statements should be added to sections 7.3.1 (AU) and 6.3 (LMS). 
+Instead, language requiring registration in all statements should be added to sections 7.1.3 (AU) and 6.3 (LMS). 
 
 **Statement ID for LMS Requirement**
 
