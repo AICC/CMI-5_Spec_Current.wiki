@@ -20,6 +20,10 @@ Everyone is required to re-register. Please register for the new GotoMeeting ins
 
 * https://attendee.gotowebinar.com/register/1945911667235446529
 
+[**Issue #565 - Registration Id Requirement for All Statement Contexts**](https://github.com/AICC/CMI-5_Spec_Current/issues/565)
+
+The group revisited this issue and proposed language for a future release that will require all statements to provide a registration id.
+
 **Conformance Testing**
 
 The group resumed work on the cmi5 testing requirements document. 
