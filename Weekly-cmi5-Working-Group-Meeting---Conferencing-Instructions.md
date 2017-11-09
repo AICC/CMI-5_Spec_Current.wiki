@@ -14,6 +14,10 @@ Every Friday, 10:30am US Eastern Time
 
 > **1. Click to join the meeting:**
 
+> https://attendee.gotowebinar.com/register/1945911667235446529
+
+> May have one week of the old meeting:
+
 > https://chime.aws/4633158639
 
 > Meeting ID: 4633 15 8639
