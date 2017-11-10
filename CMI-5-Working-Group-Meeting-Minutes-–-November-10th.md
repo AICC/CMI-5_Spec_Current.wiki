@@ -35,9 +35,11 @@ At a high level, there will likely be 4 types of tests
 1. AU (Content Tests) for AU's in a cmi5 Course Structure
 1. cmi5 Course Package/Structure Tests
 
+See [[cmi5 Conformance Testing Procedures Draft | cmi5 Conformance Testing Procedures Draft]] for more details.
+
 
 **<u>Discussion for next week</u>** 
-* Develop cmi5 Conformance Testing Procedures.
+* Develop cmi5 Conformance Testing Procedures - Test Course Structure for LMS testing.
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
