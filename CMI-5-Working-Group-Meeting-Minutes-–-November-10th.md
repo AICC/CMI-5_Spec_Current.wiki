@@ -24,7 +24,7 @@ Everyone is required to re-register. If you have not already done so, please reg
 
 **Conformance Testing Procedures**
 
-The group started work on defining cmi5 conformance testing procedures. (i.e. how to test for compliance against the cmi5 test requirements defined in [See Current Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
+The group started work on defining cmi5 conformance testing procedures. (i.e. how to test for compliance against the cmi5 test requirements defined in [cmi5 Conformance Testing Requirements Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/(Indexed)-cmi5-Conformance-Testing-Requirements-Draft)
 
 
 At a high level, there will likely be 4 types of tests
