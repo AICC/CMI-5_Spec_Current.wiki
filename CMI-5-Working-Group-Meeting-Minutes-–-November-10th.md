@@ -7,7 +7,7 @@ cmi5 Working Group Meeting Minutes – November 10th
 * Clayton Miller (NextPort)
 * Ben Clark (Rustici Software)
 * Art Werkenthin (RISC inc)
-* Jim Mezzanotte
+* Jim Mezzanotte (Motivis Learning)
 * Henry Ryng (InXSOL)
 * David Pesce (Exputo)
 
