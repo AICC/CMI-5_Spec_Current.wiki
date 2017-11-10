@@ -9,6 +9,3 @@ _**Note: The following are "informal" working documents used for collaboration b
 * [[cmi5 Conformance Testing Procedures Draft | cmi5 Conformance Testing Procedures Draft]]
 ***
 
-Due to technical difficulties with GotoMeeting, please use the following conference information until further notice:
-
-[cmi5 meetings - temporary conferencing info](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-meeting---Alternate-Conferencing---Amazon-Chime)
