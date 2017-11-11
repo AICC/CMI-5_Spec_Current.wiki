@@ -10,6 +10,7 @@ cmi5 Working Group Meeting Minutes – November 10th
 * Jim Mezzanotte (Motivis Learning)
 * Henry Ryng (InXSOL)
 * David Pesce (Exputo)
+* Dennis Hall (Learning Templates)
 
 **<u>Notes</u>**
 
