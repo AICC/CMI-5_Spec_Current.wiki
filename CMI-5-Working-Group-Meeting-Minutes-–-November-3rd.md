@@ -9,6 +9,7 @@ cmi5 Working Group Meeting Minutes – November 3rd
 * Ray Lowery - Pratt & Whitney
 * Ben Clark (Rustici Software)
 * Art Werkenthin (RISC inc)
+* Dennis Hall (Learning Templates)
 
 **<u>Notes</u>**
 
