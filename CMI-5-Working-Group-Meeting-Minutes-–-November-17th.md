@@ -20,7 +20,7 @@ Due to the (US) Thanksgiving Holiday, there will be no cmi5 working group meetin
 
 The group began drafting reference course structure for performing LMS tests. (for the "Small" Course structure based test).  Currently it is believed that this structure must have at least 5 AU's and one Block to test for moveOn criteria and Satisfied statement handling.
 
-The group is unsure if nested Blocks would be required to meet all testing requirements.
+The group is unsure if nested Blocks would be required to meet all testing requirements.  This will require further discussion.
 
 There is a also open question regarding nested Blocks and "Rollup" Satisfied statements.  (e.g. Does a Block with only Blocks as children require a satisfied statement?)  
 
