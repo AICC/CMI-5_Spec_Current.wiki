@@ -61,4 +61,55 @@
 
 ***
 
+### Small Test Course for LMS Testing
 
+Total AU&#39;s 5
+
+Total Blocks 1
+
+**Block0 ?**
+
+**Block1**
+
+AU1
+
+- launchMethod=&quot;OwnWindow&quot;
+- masteryScore=&quot;0.8501&quot;
+- moveOn=&quot;Passed&quot;
+- &lt;url&gt;
+- &lt;launchParameters&gt;
+- &lt;entitlementKey&gt;
+
+AU2
+
+- launchMethod=&quot;OwnWindow&quot;
+- moveOn=&quot; Completed &quot;
+- &lt;url&gt;
+- &lt;launchParameters&gt;
+- &lt;entitlementKey&gt;
+
+AU3
+
+- launchMethod=&quot;OwnWindow&quot;
+- masteryScore=&quot;0.8501&quot;
+- moveOn=&quot;CompletedAndPassed &quot;
+- &lt;url&gt;
+- &lt;launchParameters&gt;
+- &lt;entitlementKey&gt;
+
+AU4
+
+- launchMethod=&quot;OwnWindow&quot;
+- masteryScore=&quot;0.8501&quot;
+- moveOn=&quot;CompletedOrPassed &quot;
+- &lt;url&gt;
+- &lt;launchParameters&gt;
+- &lt;entitlementKey&gt;
+
+AU5
+
+- launchMethod=&quot;OwnWindow&quot;
+- moveOn=&quot;NotApplicable&quot;
+- &lt;url&gt;
+- &lt;launchParameters&gt;
+- &lt;entitlementKey&gt;
