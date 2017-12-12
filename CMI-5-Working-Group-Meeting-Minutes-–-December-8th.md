@@ -9,6 +9,16 @@ cmi5 Working Group Meeting Minutes – December 8th
 
 **<u>Notes</u>**
 
+**GotoMeeting Conferencing Changes**
+
+_Please note that the conferencing information has changed for the weekly cmi5 working group sessions._
+Please re-register at the link below:
+
+* Registration URL: https://attendee.gotowebinar.com/register/66297639882987523
+* Webinar ID: 671-754-435
+
+
+
 **Conformance Testing Procedures**
 
 The group continued its discussion on Course Structures for the LMS tests.  
