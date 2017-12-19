@@ -12,14 +12,14 @@ cmi5 Working Group Meeting Minutes – December 15th
 
 **<u>Notes</u>**
 
-**GotoMeeting Conferencing Changes**
+**No Meetings Dec 22 & 29**
+The cmi5 working group will not be meeting Dec 22 & 29 due to the holiday season.  Meetings will resume at their normal time on January 5th.
 
+**GotoMeeting Conferencing Changes**
 _Please note that the conferencing information has changed for the weekly cmi5 working group sessions._
-Please re-register at the link below:
+If you have not already done so, please re-register at the link below:
 
 * Registration URL: https://attendee.gotowebinar.com/register/66297639882987523
-* Webinar ID: 671-754-435
-
 
 
 **Conformance Testing Procedures**
@@ -27,6 +27,8 @@ Please re-register at the link below:
 The group continued its discussion on Course Structures for the LMS tests.  
 
 See [[cmi5 Conformance Testing Procedures Draft | cmi5 Conformance Testing Procedures Draft]] for more details.
+
+The group also discussed possible sources of funding for Test suite software development.
 
 
 **<u>Discussion for next meeting</u>** 
