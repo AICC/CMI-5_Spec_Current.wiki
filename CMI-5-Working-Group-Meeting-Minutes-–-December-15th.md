@@ -6,8 +6,8 @@ cmi5 Working Group Meeting Minutes – December 15th
 * Dennis Hall (Learning Templates)
 * Henry Ryng (InXSOL)
 * Art Werekenthin (RISC)
-* Clayton Miller
-* Christopher Thompson
+* Clayton Miller (NextPort)
+* Christopher Thompson (Medcom, Inc.)
 * Sebastian Leks (Synapse)
 
 **<u>Notes</u>**
