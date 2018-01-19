@@ -19,6 +19,7 @@ The group discussed how the testsuite interface may have multiple consoles for i
 "AUx" would be an inspection console to the LRS with alternative credentials (if necessary) to access statements from the LMS.
 
 **External Groups**
+
 Group discussed related activities in the IEEE LTSC - xAPI TAG and the new IEEE ICICLE group
 
 **<u>Discussion for next meeting</u>** 
