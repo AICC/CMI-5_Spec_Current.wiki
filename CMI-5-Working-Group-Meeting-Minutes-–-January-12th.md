@@ -4,7 +4,8 @@ cmi5 Working Group Meeting Minutes – January 12th
 
 **<u>Notes</u>**
 
-Minutes are currently being compiled ....
+The group did meet but no minutes were compiled.  
+The discussion was a review of last week's progress.
 
 
 **<u>Discussion for next meeting</u>** 
