@@ -7,7 +7,8 @@ cmi5 Working Group Meeting Minutes – January 19th
 * Henry Ryng (InXSOL)
 * Christopher Thompson (Medcom, Inc.)
 * Ben Clark (Rustici Software)
-* Charles Touron ()
+* Charles Touron (USARMY CAC)
+* Ray Lowery (Pratt & Whitney)
 
 **<u>Notes</u>**
 
