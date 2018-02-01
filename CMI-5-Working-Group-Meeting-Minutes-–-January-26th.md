@@ -7,6 +7,7 @@ cmi5 Working Group Meeting Minutes – January 26th
 * Henry Ryng (InXSOL)
 * Christopher Thompson (Medcom, Inc.)
 * Ray Lowery (Pratt & Whitney)
+* Clayton Miller (NextPort)
 
 **<u>Notes</u>**
 
