@@ -15,9 +15,13 @@ cmi5 Working Group Meeting Minutes – January 26th
 
 The group continued discussion on a single AU test.
 
+**cmi5 adoption**
+
+The group discussed new cmi5 adoption by authoring tool and LMS vendors
+
 **External Groups**
 
-Group discussed related activities in the new IEEE ICICLE group.  
+Group discussed related activities in the new IEEE ICICLE group.  ICICLE will have 8 special interest groups.  There may be opportunities for cmi5 representation on "Learning Tech Data Standards group".  
 
 **<u>Discussion for next meeting</u>** 
 * Develop cmi5 Conformance Testing Procedure
