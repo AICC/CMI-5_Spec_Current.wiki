@@ -17,6 +17,7 @@ cmi5 Working Group Meeting Minutes – February 2nd
 
 The group continued discussion on a single AU test.
 
+See [Individual Tests Draft](https://github.com/AICC/CMI-5_Spec_Current/wiki/feb2-2018-extract)
 
 
 **<u>Discussion for next meeting</u>** 
