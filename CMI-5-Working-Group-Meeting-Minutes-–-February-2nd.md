@@ -7,8 +7,8 @@ cmi5 Working Group Meeting Minutes – February 2nd
 * Ben Clark (Rustici Software)
 * Dennis Hall (Learning Templates)
 * Henry Ryng (InXSOL)
+* Charles Touron (USARMY CAC)
 * Christopher Thompson (Medcom, Inc.)
-* Ray Lowery (Pratt & Whitney)
 * Clayton Miller (NextPort)
 
 **<u>Notes</u>**
