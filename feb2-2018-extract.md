@@ -1,5 +1,5 @@
 
-# Individual AU Test (Simple)
+### Individual AU Test (Simple)
 
 Scope:
 
@@ -12,52 +12,54 @@ Setup:
 - LaunchData= AU specific parameters
 - Moveon=Completed
 
+Procedure:
+
 1. Add setup data – import course Structure
-2. Register Learner in course, etc._
+2. Register Learner in course, etc.
 3. **Action: Launch AU**
       * _Result: LaunchConsole (LMS)_
-           * _Launched Statement Issued_
-           * _Write State API Document LMS.launchdata_
-           * _Redirect Browser to AU URL +cmi5 Query string_
+           * Launched Statement Issued
+           * Write State API Document LMS.launchdata
+           * Redirect Browser to AU URL +cmi5 Query string
       * _Result: AU_
-           * _Parse Query String_
-           * _Call Fetch URL – Retrieve Authentication Token_
-           * _Call Fetch URL 2 __nd__ Time to verify Error Issued_
-           * _Read State API Document LMS.launchdata (verify structure)_
-           * _Verify Launch Data Parameters from course structure are the same_
-           * _Write Initialized Statement (success)_
-           * _Present AU UI to learner (with results of checks)_
-           * __OK/Failed list_
+           * Parse Query String_
+           * Call Fetch URL – Retrieve Authentication Token
+           * Call Fetch URL 2nd Time to verify Error Issued
+           * Read State API Document LMS.launchdata (verify structure)
+           * Verify Launch Data Parameters from course structure are the same_
+           * Write Initialized Statement (success)
+           * Present AU UI to learner (with results of checks)
+           * OK/Failed list
 4. **Action: Exit AU  (Button)**
-      * _Write AU specific State API Document (state Id = AUtest, Registration, ActivityId, Actor)_
-      * _Write Terminated Statement (Success)_
-      * _Return To LMS (Use Return URL if provided or Close The AU window)_
+      * Write AU specific State API Document (state Id = AUtest, Registration, ActivityId, Actor)_
+      * Write Terminated Statement (Success)_
+      * Return To LMS (Use Return URL if provided or Close The AU window)
 5. **Action: (re) Launch AU**
       * _Result: LaunchConsole (LMS)_
-           * _Launched Statement Issued_
-           * _Write State API Document LMS.launchdata_
-           * _Redirect Browser to AU URL +cmi5 Query string_
+           * Launched Statement Issued
+           * Write State API Document LMS.launchdata
+           * Redirect Browser to AU URL +cmi5 Query string
       * _Result: AU_
-           * _Parse Query String_
-           * _Call Fetch URL – Retrieve Authentication Token_
-           * _Read State API Document LMS.launchdata (verify structure)_
-      * _Verify Launch Data Parameters from course structure are the same_
-           * _Write Initialized Statement (success)_
-           * _Read AU-Specific State API Document. (Verify contents same)_
-           * _Present AU UI to learner (with results of checks)_
-      * _OK/Failed list_
-      * _Previous Statements_
+           * Parse Query String
+           * Call Fetch URL – Retrieve Authentication Token
+           * Read State API Document LMS.launchdata (verify structure)
+      * Verify Launch Data Parameters from course structure are the same
+           * Write Initialized Statement (success)
+           * Read AU-Specific State API Document. (Verify contents same)
+           * Present AU UI to learner (with results of checks)
+      * OK/Failed list
+      * Previous Statements
 6. **Action: Send &quot;Completed&quot; (Button)**
       * _Result: AU_
-           * _Write Completed Statement (Success)_
+           * Write Completed Statement (Success)
 7. **Action: Exit AU  (Button)**
       * _Result: AU_
-           * _Write Terminated Statement (Success)_
-           * _Return To LMS (Use Return URL if provided or Close The AU window)_
+           * Write Terminated Statement (Success)
+           * Return To LMS (Use Return URL if provided or Close The AU window)
       * _Result: LaunchConsole (LMS)_
-           * _Satisfied Statement Issued – At Course Level_
-           * _Verify Abandon Statement not issued for each session_
-           * _After a reasonable period of time_
+           * Satisfied Statement Issued – At Course Level
+           * Verify Abandon Statement not issued for each session
+           * After a reasonable period of time
 
 # Individual AU Test (One Entrance - Passed)
 
@@ -72,6 +74,8 @@ Setup:
 - LaunchData= AU specific parameters
 - Moveon=Passed
 
+Procedure:
+
 1. **Add setup data – import course Structure**
 2. **Register Learner in course, etc.**
 3. **Action: Launch AU**
@@ -82,7 +86,7 @@ Setup:
       * _Result: AU_
       * _Parse Query String_
       * _Call Fetch URL – Retrieve Authentication Token_
-           * _Call Fetch URL 2 __nd__ Time to verify Error Issued_
+           * _Call Fetch URL 2nd Time to verify Error Issued_
       * _Read State API Document LMS.launchdata (verify structure)_
            * _Verify Launch Data Parameters from course structure are the same_
       * _Write Initialized Statement (success)_
@@ -113,6 +117,8 @@ Setup:
 - LaunchData= AU specific parameters
 - Moveon=Completed
 
+Procedure:
+
 1. **Add setup data – import course Structure**
 2. **Register Learner in course, etc.**
 3. **Action: Launch AU**
@@ -123,7 +129,7 @@ Setup:
       * _Result: AU_
            * Parse Query String
            * Call Fetch URL – Retrieve Authentication Token
-           * Call Fetch URL 2 __nd__ Time to verify Error Issued
+           * Call Fetch URL 2nd Time to verify Error Issued
       * _Read State API Document LMS.launchdata (verify structure)
            * Verify Launch Data Parameters from course structure are the same
            * Write Initialized Statement (success)
@@ -166,6 +172,8 @@ Setup:
 - Fully qualified URL to content
 - LaunchData= AU specific parameters
 - Moveon=Completed, Completed
+
+Procedure:
 
 1. **Add setup data – import course Structure**
 2. **Register Learner in course, etc.**
@@ -212,7 +220,7 @@ Setup:
 
 Scope:
 
-- )
+
 
 Setup:
 
@@ -221,60 +229,60 @@ Setup:
 - LaunchData= AU specific parameters
 - Moveon=Completed
 
-1. **1.** _Add setup data – import course Structure_
-2. **2.** _Register Learner in course, etc._
-3. **3.**** Action: Launch AU**
-  - ** _Result: LaunchConsole (LMS)_
-    - ** _Launched Statement Issued_
-    - ** _Write State API Document LMS.launchdata_
-    - ** _Redirect Browser to AU URL +cmi5 Query string_
-  - ** _Result: AU_
-    - ** _Parse Query String_
-    - ** _Call Fetch URL – Retrieve Authentication Token_
-      - ** _Call Fetch URL 2 __nd__ Time to verify Error Issued_
-    - ** _Read State API Document LMS.launchdata (verify structure)_
-      - ** _Verify Launch Data Parameters from course structure are the same_
-    - ** _Write Initialized Statement (success)_
-    - ** _Present AU UI to learner (with results of checks)_
-      - ** _OK/Failed list_
-4. **4.**** Action: AU Terminate Button (Issue Terminate)**
-  - ** _Result: AU_
-    - ** _Issue Terminate Statement_
-    - ** _Then – Issue Completed Statement (after reasonable time –as defined in se)_
-5. **5.**** Action: Re-Launch AU (new session)**
-  - ** _Result: LaunchConsole (LMS)_
-    - ** _Abandoned Statement Issued_
-    - ** _Launched Statement Issued_
-    - ** _Write State API Document LMS.launchdata_
-    - ** _Redirect Browser to AU URL +cmi5 Query string_
-  - ** _Result: AU_
-    - ** _Parse Query String_
-    - ** _Call Fetch URL – Retrieve Authentication Token_
-      - ** _Call Fetch URL 2 __nd__ Time to verify Error Issued_
-    - ** _Read State API Document LMS.launchdata (verify structure)_
-      - ** _Verify Launch Data Parameters from course structure are the same_
-    - ** _Write Initialized Statement (success)_
-    - ** _Present AU UI to learner (with results of checks)_
-      - ** _OK/Failed list_
-    - **
-6. **6.**** Action: Exit AU  (Button)**
-  -
-    - ** _Write AU specific State API Document (state Id = AUtest, Registration, ActivityId, Actor)_
-    - ** _Write Terminated Statement (Success)_
-    - ** _Return To LMS (Use Return URL if provided or Close The AU window)_
-  - ** _Result: LaunchConsole (LMS)_
-    - ** _Verify No Satisfied Statement_
-    - ** _Verify Abandon Statement not issued for second session_
-      - ** _After a reasonable period of time_
+Procedure:
+
+1. **Add setup data – import course Structure**
+2. **Register Learner in course, etc.**
+3. **Action: Launch AU**
+     * _Result: LaunchConsole (LMS)_
+          * Launched Statement Issued
+          * Write State API Document LMS.launchdata
+          * Redirect Browser to AU URL +cmi5 Query string
+     * _Result: AU_
+          * Parse Query String
+          * Call Fetch URL – Retrieve Authentication Token
+           * Call Fetch URL 2nd Time to verify Error Issued
+     * Read State API Document LMS.launchdata (verify structure)
+     * Verify Launch Data Parameters from course structure are the same
+     * Write Initialized Statement (success)
+     * Present AU UI to learner (with results of checks)
+     * OK/Failed list
+4. **Action: AU Terminate Button (Issue Terminate)**
+     * _Result: AU_
+          * Issue Terminate Statement
+          * Then – Issue Completed Statement (after reasonable time – as defined in setup)
+5. **Action: Re-Launch AU (new session**
+     * Result: LaunchConsole (LMS)
+          * Abandoned Statement Issued
+          * Launched Statement Issued
+          * Write State API Document LMS.launchdata
+          * Redirect Browser to AU URL +cmi5 Query string
+     * _Result: AU_
+          * Parse Query String
+          * Call Fetch URL – Retrieve Authentication Token
+          * Call Fetch URL 2nd Time to verify Error Issued
+          * Read State API Document LMS.launchdata (verify structure)
+          * Verify Launch Data Parameters from course structure are the same
+          * Write Initialized Statement (success)
+          * Present AU UI to learner (with results of checks)
+          * OK/Failed list
+6. **Action: Exit AU  (Button)**
+     * Write AU specific State API Document (state Id = AUtest, Registration, ActivityId, Actor)
+     * Write Terminated Statement (Success)
+     * Return To LMS (Use Return URL if provided or Close The AU window)
+     * Result: LaunchConsole (LMS)
+          * Verify No Satisfied Statement
+          * Verify Abandon Statement not issued for second session
+          * After a reasonable period of time
 
 
 
-**\_Disclaimers/Limits\_**
+*Disclaimers/Limits**
 
 Because compliance cannot be verified – it does not mean that an LMS (or AU) is not cmi5 conformant.
 
 Test suite AU failure to execute due to software/environment conflicts…
 
-**&quot;**** Reasonable Time&quot; set by TestSuite parameters****.  (Procedure will specify)**
+**&quot;Reasonable Time&quot; set by TestSuite parameters. Procedure will specify)**
 
 Rationale: How long a learner user would expect to wait for LMS corrective action due to AU failure - up to 3 seconds
