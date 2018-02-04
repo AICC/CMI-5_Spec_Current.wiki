@@ -61,7 +61,7 @@ Procedure:
            * Verify Abandon Statement not issued for each session
            * After a reasonable period of time
 
-# Individual AU Test (One Entrance - Passed)
+### Individual AU Test (One Entrance - Passed)
 
 Scope:
 
