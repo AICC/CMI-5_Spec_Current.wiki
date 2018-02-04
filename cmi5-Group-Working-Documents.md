@@ -7,5 +7,7 @@ _**Note: The following are "informal" working documents used for collaboration b
 * [[cmi5 Adoption (Draft Document) | cmi5 Adoption (Draft Document)]]
 * [[(Indexed) cmi5 Conformance Testing Requirements Draft | (Indexed) cmi5 Conformance Testing Requirements Draft]]
 * [[cmi5 Conformance Testing Procedures Draft | cmi5 Conformance Testing Procedures Draft]]
+* [[MeetingNotes-Feb-02-2018 | MeetingNotes-Feb-02-2018]]
+
 ***
 
