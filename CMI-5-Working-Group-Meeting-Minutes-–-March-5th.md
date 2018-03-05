@@ -35,6 +35,7 @@ To date, the following LMS Test Scenarios have been drafted:
 
 
 **<u>Discussion for next meeting</u>** 
+
 The group will revisit the existing test scenarios and add the applicable testing cmi5 testing requirements reference numbers to each test scenario.  (e.g."cmi5_8.1_1", "cmi5_8.1_3", etc.) 
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
