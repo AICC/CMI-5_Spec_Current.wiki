@@ -31,10 +31,13 @@ During the process of mapping, it was determined that a new scenario for the fol
 
 * **cmi5_9.3.6_2** Learning Management System (LMS): After recording an "abandoned" (cmi5 defined) statement for a given session, the LMS MUST NOT allow any additional statements to be recorded for that session.
 
-**Testing Requirements - Errata**
+**Testing Requirements**
+
+It the course of mapping testing requirements, the scenario of the LMS "forging" AU statements as identified as potential error condition to test for, but after some discussion, was determined to be "out of scope" for the cmi5 spec.
 
 The group agreed that the wording on the following requirement should be changed to readL
 * **cmi5_9.6.3.6_1** Learning Management System (LMS): LMS MUST add moveOn as an extension of context in a Launched statement provided in LMS.launchdata.
+
 
 
 
