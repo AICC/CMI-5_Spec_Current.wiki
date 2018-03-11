@@ -12,7 +12,8 @@ cmi5 Working Group Meeting Minutes – March 9th
 
 **<u>Notes</u>**
 
-**cmi5 conformance testing**
+**cmi5 Conformance Testing - Mapping Requirements to Scenarios**
+
 The group continued to map cmi5 testing requirements reference numbers to the draft testing scenarios.  The following scenarios were mapped.
 
 1. Individual AU Test (Simple) Simple Launch (Initial and re-entrant) (completed)
@@ -24,9 +25,22 @@ The group continued to map cmi5 testing requirements reference numbers to the dr
     * (See scenario #1 plus the following)
          * cmi5_9.4._5, cmi5_9.5.4.2_1, cmi5_9.3_9, cmi5_9.3.6_1, cmi5_9.3_9
 
+** New Testing Scenarios**
+
+During the process of mapping, it was determined that a new scenario for the following requirement will need to be created:
+
+* **cmi5_9.3.6_2** Learning Management System (LMS): After recording an "abandoned" (cmi5 defined) statement for a given session, the LMS MUST NOT allow any additional statements to be recorded for that session.
+
+** Testing Requirements - Errata **
+
+The group agreed that the wording on the following requirement should be changed to readL
+* **cmi5_9.6.3.6_1** Learning Management System (LMS): LMS MUST add moveOn as an extension of context in a Launched statement provided in LMS.launchdata.
+
+
+
 **<u>Discussion for next meeting</u>** 
 
-The group will revisit the existing test scenarios and add the applicable cmi5 testing requirements reference numbers to each test scenario.  (e.g."cmi5_8.1_1", "cmi5_8.1_3", etc.) 
+The group will continue to map cmi5 testing requirements reference numbers to each test scenario.  (e.g."cmi5_8.1_1", "cmi5_8.1_3", etc.) 
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
