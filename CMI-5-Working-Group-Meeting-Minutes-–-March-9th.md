@@ -38,8 +38,9 @@ During the process of mapping, it was determined that a new scenario for the fol
 * The group agreed that the wording on the following requirement should be changed to read:
      * **cmi5_9.6.3.6_1** Learning Management System (LMS): LMS MUST add moveOn as an extension of context in a Launched statement provided in LMS.launchdata.
 
-* The group agreed to move the testing requirements document to the GitHub repo (from the wiki) for more formal document control (since we are now referencing in scenario drafts)
-
+* The group agreed to move the testing requirements document to the GitHub repo (from the wiki) for more formal document control (since we are now referencing in scenario drafts).
+     
+     * See https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_test_requirments.md
 
 **<u>Discussion for next meeting</u>** 
 
