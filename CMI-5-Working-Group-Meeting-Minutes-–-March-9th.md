@@ -33,12 +33,12 @@ During the process of mapping, it was determined that a new scenario for the fol
 
 **Testing Requirements**
 
-It the course of mapping testing requirements, the scenario of the LMS "forging" AU statements as identified as potential error condition to test for, but after some discussion, was determined to be "out of scope" for the cmi5 spec.
+* It the course of mapping testing requirements, the scenario of the LMS "forging" AU statements as identified as potential error condition to test for, but after some discussion, was determined to be "out of scope" for the cmi5 spec.
 
-The group agreed that the wording on the following requirement should be changed to readL
-* **cmi5_9.6.3.6_1** Learning Management System (LMS): LMS MUST add moveOn as an extension of context in a Launched statement provided in LMS.launchdata.
+* The group agreed that the wording on the following requirement should be changed to read:
+     * **cmi5_9.6.3.6_1** Learning Management System (LMS): LMS MUST add moveOn as an extension of context in a Launched statement provided in LMS.launchdata.
 
-
+* The group agreed to move the testing requirements document to the GitHub repo (from the wiki) for more formal document control (since we are now referencing in scenario drafts)
 
 
 **<u>Discussion for next meeting</u>** 
