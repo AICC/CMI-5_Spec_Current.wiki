@@ -3,8 +3,15 @@ cmi5 Working Group Meeting Minutes – April 6th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-
-
+* Art Werkenthin (RISC, inc)
+* Clayton Miller (NextPort)
+* Ray Lowery (Pratt & Whitney)
+* Jeremy Chapman (Pratt & Whitney)
+* David Pesce (Exputo)
+* Mark Grant (independent)
+* Christopher Thompson
+* Dennis Hall (Learning Templates)
+* Shouming (John) Jiang (independent)
 
 
 **<u>Notes</u>**
