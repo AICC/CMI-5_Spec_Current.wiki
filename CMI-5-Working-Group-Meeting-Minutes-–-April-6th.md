@@ -16,6 +16,10 @@ cmi5 Working Group Meeting Minutes – April 6th
 
 **<u>Notes</u>**
 
+***
+
+
+
 
 **<u>cmi5 Conformance Testing</u>**
 
@@ -23,7 +27,6 @@ The group completed reviewing the (LMS specific) "testing requirements checklist
 
 The group determined that LMS specific features of cmi5 that are optional will be handled in additional tests for "higher levels" of conformance. Minimum conformance will be focused on first.
 
-***
 
 **Requirement Removed** 
 
@@ -82,11 +85,23 @@ The following items need to be added to all LMS Test scenarios:
     > **cmi5_14_0_3 Learning Management System (LMS)**: The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
 
 
+**cmi5 Best Practices - Existing Window**
+
+The following testing requirement will be revised to remove "new window" as it is not in the vocabulary option for _launchMethod_ and may cause confusion over the best practice of using the same browser window to redirect to the AU (and the AU redirecting back)
+
+> **cmi5_8.1_2 Learning Management System (LMS)**: The AU MUST be launched by the LMS using the method specified in the course structure metadata. (new window, redirect existing window, or any window)
+
+
+
+
+***
+
 
 **<u>Discussion for next meeting</u>** 
 
 * Add requirement _cmi5_8.1_2_ to  test scenario #4 - _Individual AU Test (2 AU Course - Abandoned) -  Simple Launch (abandoned 2AU’s)_
 
+* Continue to add other missing requirements on checklist to existing LMS testing scenarios
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
