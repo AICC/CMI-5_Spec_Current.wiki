@@ -16,11 +16,23 @@ cmi5 Working Group Meeting Minutes – April 6th
 
 **<u>Notes</u>**
 
-**cmi5 Conformance Testing**
 
-The group completed reviewing the (LMS specific) "testing requirements checklist" in order to verify which testing requirements were not covered by the current draft of testing scenarios.
+**<u>cmi5 Conformance Testing</u>**
+
+The group completed reviewing the (LMS specific) "testing requirements checklist" in order to verify which testing requirements were not covered by the current draft of testing scenarios.  
+
+The group determined that LMS specific features of cmi5 that are optional will be handled in additional tests for "higher levels" of conformance. Minimum conformance will be focused on first.
+
+***
+
+**Requirement Removed** 
+
+The following requirement is not necessary to test as it is a "roll-up" of other requirements:
+
+> **cmi5_9.4._3 Learning Management System (LMS)**: The LMS must provide an object in all (cmi5 defined) statements.
 
 **New LMS Test Scenarios**
+
 The following requirement as identified as needing a new test scenario created:
 
 > **cmi5_4.2_1 Learning Management System (LMS)**: The LMS MUST (have access to) be able to retrieve all Resource data (from the Statement API, etc., including attachments and extensions) about another distinct user across multiple sessions for that user.
@@ -60,6 +72,15 @@ The following items need to be added to all LMS Test scenarios:
     > **cmi5_10_9 Learning Management System (LMS)**: LMS MUST provide an entitlementKey object in "LMS.LaunchData" if an entitlementKey value is present for the AU in the course structure.
 
     > **cmi5_10_10 Learning Management System (LMS)**: LMS MUST set the entitlementKey object property “courseStructure” to the value of entitlementKey.courseStructure present for the AU in the course structure.
+
+    > **cmi5_13_1_1 Learning Management System (LMS)**: All leading/trailing whitespace MUST be removed by the LMS on import of the course structure for all of the data elements defined in section 13.
+    
+    > **cmi5_14_0_1 Learning Management System (LMS)**: The LMS MUST be able to import a course structure from a cmi5.xml file.
+
+    > **cmi5_14_0_2 Learning Management System (LMS)**: The LMS MUST be able to import a course structure from a Zip64 file (containing a cmi5.xml file).
+
+    > **cmi5_14_0_3 Learning Management System (LMS)**: The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
+
 
 
 **<u>Discussion for next meeting</u>** 
