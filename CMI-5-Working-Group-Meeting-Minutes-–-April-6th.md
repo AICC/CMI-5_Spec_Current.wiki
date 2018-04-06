@@ -47,6 +47,20 @@ The following items need to be added to all LMS Test scenarios:
 
     > **cmi5_9.7_1 Learning Management System (LMS)**: All statements issued by the LMS MUST include a timestamp property in UTC time.
 
+* All scenarios with course structures must add a check for these requirements:
+
+    > **cmi5_10_3 Learning Management System (LMS)**: LMS MUST include a value for launchMode in LMS.LaunchData State document.
+
+    > **cmi5_10_5 Learning Management System (LMS)**: LMS MUST include a value for launchParameters in LMS.LaunchData State document.
+
+    > **cmi5_10_6 Learning Management System (LMS)**: LMS MUST include a value for masteryScore in LMS.LaunchData State document if a value for masteryScore is defined in the course structure.
+
+    > **cmi5_10_7 Learning Management System (LMS)**: LMS MUST include a value for moveOn in LMS.LaunchData State document.
+
+    > **cmi5_10_9 Learning Management System (LMS)**: LMS MUST provide an entitlementKey object in "LMS.LaunchData" if an entitlementKey value is present for the AU in the course structure.
+
+    > **cmi5_10_10 Learning Management System (LMS)**: LMS MUST set the entitlementKey object property “courseStructure” to the value of entitlementKey.courseStructure present for the AU in the course structure.
+
 
 **<u>Discussion for next meeting</u>** 
 
