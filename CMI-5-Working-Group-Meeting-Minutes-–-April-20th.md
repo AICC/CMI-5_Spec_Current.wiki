@@ -34,7 +34,13 @@ The group added checks to all scenarios for the following course structure speci
 * **cmi5_14_0_2 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a Zip64 file (containing a cmi5.xml file).
 * **cmi5_14_0_3 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
 
+The group agreed to add the following requirement to the cmi5 testing requirements document to verify that relative URLs in a cmi5 package are verified:
 
+> **cmi5_14_1_4 Course Package:** Any media included in a ZIP course package MUST use relative URL references in the Course Structure XML (cmi5.xml)
+
+**<u>JSON Examples</u>**
+
+The group agreed that JSON examples should be added to http://aicc.github.io/CMI-5_Spec_Current/samples/ for "Entitlement Key"
 
 ***
 
