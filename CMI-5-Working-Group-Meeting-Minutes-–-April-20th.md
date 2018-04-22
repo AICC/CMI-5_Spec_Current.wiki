@@ -40,7 +40,8 @@ The group agreed to add the following requirement to the cmi5 testing requiremen
 
 **<u>JSON Examples</u>**
 
-The group agreed that JSON examples should be added to http://aicc.github.io/CMI-5_Spec_Current/samples/ for "Entitlement Key"
+The group agreed that JSON examples should be added to http://aicc.github.io/CMI-5_Spec_Current/samples/ for "entitlementKey" JSON structure used in the LMS.launchdata state document.  e.g. 
+> entitlementKey:{courseStructure: "xyz-123-9999"", alternate: "abc-456-1111""}
 
 ***
 
