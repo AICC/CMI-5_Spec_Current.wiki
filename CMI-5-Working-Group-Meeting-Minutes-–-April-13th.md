@@ -31,9 +31,7 @@ cmi5 Working Group Meeting Minutes – April 13th
 
 **<u>Discussion for next meeting</u>** 
 
-* Add requirement _cmi5_8.1_2_ to  test scenario #4 - _Individual AU Test (2 AU Course - Abandoned) -  Simple Launch (abandoned 2AU’s)_
 
-* Continue to add other missing requirements on checklist to existing LMS testing scenarios
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
