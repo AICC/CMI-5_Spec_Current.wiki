@@ -16,13 +16,11 @@ cmi5 Working Group Meeting Minutes – April 13th
 **<u>Notes</u>**
 
 ***
-
-
-
-
 **<u>cmi5 Conformance Testing</u>**
 
+The group agreed to update testing requirement **cmi5_9.5.3_4** to exclude waived :
 
+> **cmi5_9.5.3_4 Learning Management System (LMS):** The LMS must not include the " completion" property for (cmi5 defined) statements _other than waived and completed_
 
 
 
