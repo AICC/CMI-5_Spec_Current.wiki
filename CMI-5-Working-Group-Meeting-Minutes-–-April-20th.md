@@ -19,12 +19,20 @@ cmi5 Working Group Meeting Minutes – April 20th
 
 ***
 
-
-
-
 **<u>cmi5 Conformance Testing</u>**
 
+The group added checks to all scenarios for the following course structure specific testing requirements:
 
+* **cmi5_10_3 Learning Management System (LMS):** LMS MUST include a value for launchMode in LMS.LaunchData State document.
+* **cmi5_10_5 Learning Management System (LMS):** LMS MUST include a value for launchParameters in LMS.LaunchData State document.
+* **cmi5_10_6 Learning Management System (LMS):** LMS MUST include a value for masteryScore in LMS.LaunchData State document if a value for masteryScore is defined in the course structure.
+* **cmi5_10_7 Learning Management System (LMS):** LMS MUST include a value for moveOn in LMS.LaunchData State document.
+* **cmi5_10_9 Learning Management System (LMS):** LMS MUST provide an entitlementKey object in "LMS.LaunchData" if an entitlementKey value is present for the AU in the course structure.
+* **cmi5_10_10 Learning Management System (LMS):** LMS MUST set the entitlementKey object property “courseStructure” to the value of entitlementKey.courseStructure present for the AU in the course structure.
+* **cmi5_13_1_1 Learning Management System (LMS):** All leading/trailing whitespace MUST be removed by the LMS on import of the course structure for all of the data elements defined in section 13.
+* **cmi5_14_0_1 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a cmi5.xml file.
+* **cmi5_14_0_2 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a Zip64 file (containing a cmi5.xml file).
+* **cmi5_14_0_3 Learning Management System (LMS): The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
 
 
 
