@@ -32,7 +32,7 @@ The group added checks to all scenarios for the following course structure speci
 * **cmi5_13_1_1 Learning Management System (LMS):** All leading/trailing whitespace MUST be removed by the LMS on import of the course structure for all of the data elements defined in section 13.
 * **cmi5_14_0_1 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a cmi5.xml file.
 * **cmi5_14_0_2 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a Zip64 file (containing a cmi5.xml file).
-* **cmi5_14_0_3 Learning Management System (LMS): The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
+* **cmi5_14_0_3 Learning Management System (LMS):** The LMS MUST be able to import a course structure from a Zip32 file (containing a cmi5.xml file).
 
 
 
