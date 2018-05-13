@@ -40,6 +40,8 @@ During the review of AU testing requirements the group found that the cmi5 speci
 The group agreed to created a pull request for a future spec release to address this gap.  For the current spec version, the test suite will designed to generate warnings if AU' issue LMS specific statements.
 
 
+See [Prohibition of AU using LMS specific Verbs #575](https://github.com/AICC/CMI-5_Spec_Current/pull/575)
+
 ***
 
 
