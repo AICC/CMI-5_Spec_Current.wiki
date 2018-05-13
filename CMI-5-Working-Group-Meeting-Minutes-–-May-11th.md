@@ -31,7 +31,7 @@ The group had an in-depth discussion about the nature of AU tests and how the wo
 
 The group agreed to the following to the testing requirements document:
 
-> **cmi5_9.5.3_4 Learning Management System (AU):** The AU must set the "completion" property of the result to true for completed (cmi5 defined) statements.
+> **cmi5_9.5.3_5 Assignable Unit (AU):** The AU must set the "completion" property of the result to true for completed (cmi5 defined) statements.
 
 **cmi5 Specification Defects**
 
