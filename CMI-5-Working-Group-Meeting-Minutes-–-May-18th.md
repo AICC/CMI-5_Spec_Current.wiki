@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – May 18th
 * Ray Lowery (Pratt & Whitney)
 * Christopher Thompson()
 * Kirk Chapman ()
-* Henry Ryng (INXSOL)
+* Henry Ryng (inXsol)
 
 **<u>Notes</u>**
 
