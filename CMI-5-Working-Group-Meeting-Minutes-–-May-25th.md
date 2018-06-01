@@ -3,12 +3,7 @@ cmi5 Working Group Meeting Minutes – May 25th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Ben Clark (Rustici Software)
-* Dennis Hall (Learning Templates)
-* Ray Lowery (Pratt & Whitney)
-* Christopher Thompson()
-* Kirk Chapman ()
-* Henry Ryng (inXsol)
+
 
 **<u>Notes</u>**
 
