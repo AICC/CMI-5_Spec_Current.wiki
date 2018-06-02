@@ -3,7 +3,11 @@ cmi5 Working Group Meeting Minutes – May 25th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-
+* Jeremy Chapman (Pratt & Whitney)
+* Ray Lowery (Pratt & Whitney)
+* Clayton Miller (Nexport)
+* Christopher Thompson ()
+* Charles Touron ()
 
 **<u>Notes</u>**
 
