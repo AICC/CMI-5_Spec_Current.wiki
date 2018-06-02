@@ -17,9 +17,22 @@ cmi5 Working Group Meeting Minutes – June 1st
 
 **<u>Notes</u>**
 
-**<u>cmi5 Conformance Testing</u>**
+**cmi5 Conformance Testing**
 
-**<u>cmi5 JSON examples</u>**
+The group reviewed possible options of for cmi5 Test Suite development. An "donated" open source from an LRS vendor (ike the one provided for the LRS test suite) was seen as less likely.  A more likely scenario was seen as BAA funded option or an ADL internal project. 
+ 
+**cmi5 Adoption**
+
+Group members agreed to reach out 2 vendors with cmi5 solutions to add to the cmi5 adopters list.
+
+**cmi5 JSON examples**
+
+Per the previous meeting, the group began reviewing JSON examples to add for the following:
+
+* launchParameters in State Documents (several)
+* entitlementKey (and entitlementKey:alternate) in State Documents (both scenarios)
+* languagePreference, audioPreference in Agent Profile (one or two)
+
 
 
 **<u>Discussion for next meeting</u>** 
