@@ -37,16 +37,17 @@ Per the previous meeting, the group began reviewing JSON examples to add for the
 
 The group agreed to change the example value for launchParameters in 13.1.4 AU Metadata as the existing value  may cause confusion over the datatype.  The example is ambiguous as it appears to be JSON object (when the spec calls for a string value).  Existing example is as follows:
 
->
+
 > **launchParameters**
+>
 > Sample value:
 >
-> <launchParameters>
->
-> {"param1": "Lorem ipsum dolor sit amet", "param2": [1,2,3,4,5],"param3": {"a": 1,"b": 2}}
->
-> </launchParameters>
 
+`<launchParameters>`
+
+`{"param1": "Lorem ipsum dolor sit amet", "param2": [1,2,3,4,5],"param3": {"a": 1,"b": 2}}`
+
+`</launchParameters>`
 
 **<u>Discussion for next meeting</u>** 
 
