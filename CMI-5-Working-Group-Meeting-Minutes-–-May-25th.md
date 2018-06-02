@@ -5,9 +5,9 @@ cmi5 Working Group Meeting Minutes – May 25th
 * Andy Johnson (ADL)
 * Jeremy Chapman (Pratt & Whitney)
 * Ray Lowery (Pratt & Whitney)
-* Clayton Miller (Nexport)
-* Christopher Thompson ()
-* Charles Touron ()
+* Clayton Miller (NextPort)
+* Charles Touron (USARMY CAC)
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
