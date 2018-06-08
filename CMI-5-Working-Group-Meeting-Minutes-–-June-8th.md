@@ -7,12 +7,16 @@ cmi5 Working Group Meeting Minutes – June 1st
 * Art Werkenthin (RISC, Inc)
 * Dennis Hall (Learning Templates)
 * Jeremy Chapman (Pratt & Whitney)
+* Kirk Chapman (Independent)
 * Ray Lowery (Pratt & Whitney)
 * Clayton Miller (NextPort)
 * Charles Touron (USARMY CAC)
 * Christopher Thompson (Medcom, Inc.)
 * Henry Ryng (inXsol)
 * Mark Grant (Independent)
+* David Pesce (Exputo)
+* Pankaj Agrawal (Independent)
+* Laurent Virgos (Independent)
 
 
 **<u>Notes</u>**
