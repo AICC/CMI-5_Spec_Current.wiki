@@ -23,8 +23,43 @@ cmi5 Working Group Meeting Minutes – June 1st
 
 **xAPI LMS Group**
 
+
+**cmi5 spec errata - LaunchParameters**
+
+The group agreed to change the string value example to 
+
+`Sample value:`
+`<launchParameters>`
+`Start=1,QuizMode=1,FastForward=On`
+`</launchParameters>`
+
+
 **cmi5 JSON examples**
 
+Completed Move On - Completed
+* LaunchParameters = normal string (name/value)
+
+Completed or Passed Move On - Passed
+* LaunchParameters = string looks like JSON (JSON parse)
+
+Completed and Passed Move On
+* LaunchParameters = (delimited) QueryString
+
+JSON=delimited
+QueryString=NameV
+Standard Name/value pairs = normal one
+
+
+Completed and Passed - Multiple Session to Satisfy
+* Entitlement Key - with alternate
+
+Completed and Passed Move On with Mastery Score
+* Entitlement Key - without alternate
+
+Add Agent Profile to all examples
+* German
+* Spanish
+* En-GB
 
 
 http://aicc.github.io/CMI-5_Spec_Current/
