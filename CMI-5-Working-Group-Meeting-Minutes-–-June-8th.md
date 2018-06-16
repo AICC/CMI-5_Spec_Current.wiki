@@ -23,6 +23,9 @@ cmi5 Working Group Meeting Minutes – June 1st
 
 **xAPI LMS Group**
 
+Pankaj Agrawal explained a proposal for an LMS specific xAPI profile.  Unlike cmi5 (with focuses on LMS/Learning content interoperability), this profile would be for LMS specific events (like registration, classroom events, etc).  Multiple LMS systems could share LRS's with this profile.
+
+As with other profiles the group expressed interest in coordination to ensure that this (and other) proposed xAPI profiles are complimentary.
 
 **cmi5 spec errata - LaunchParameters**
 
