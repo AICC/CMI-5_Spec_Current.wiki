@@ -17,7 +17,7 @@ cmi5 Working Group Meeting Minutes – June 15th
 
 **cmi5 spec errata**
 
-* Pull Request - Extra quotes removed #577 - From entitlement data example
+* Pull Request - [Extra quotes removed #577](https://github.com/AICC/CMI-5_Spec_Current/pull/577) - From entitlement data example
 
 
 **<u>Discussion for next meeting</u>**
