@@ -15,7 +15,9 @@ cmi5 Working Group Meeting Minutes – June 15th
 
 **cmi5 JSON Samples**
 
-**cmi5 spec errata - LaunchParameters**
+**cmi5 spec errata**
+
+* Pull Request - Extra quotes removed #577 - From entitlement data example
 
 
 **<u>Discussion for next meeting</u>**
