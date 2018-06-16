@@ -65,4 +65,12 @@ Add Agent Profile to all examples
 * En-GB
 
 
+**<u>Discussion for next meeting</u>** 
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
 http://aicc.github.io/CMI-5_Spec_Current/
