@@ -18,7 +18,7 @@ cmi5 Working Group Meeting Minutes – June 22nd
 
 **cmi5 JSON Samples**
 
-Update JSON samples to include cmi5preferences
+Update JSON samples to include cmi5LearnerPreferences
 
 
 **<u>Discussion for next meeting</u>**
