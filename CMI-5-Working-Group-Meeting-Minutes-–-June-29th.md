@@ -19,6 +19,8 @@ cmi5 Working Group Meeting Minutes – June 29th
 
 Completed updates to JSON samples to include cmi5LearnerPreferences, remove whitespace in statements, rename LMS Launch Data to LMS.LaunchData.  
 
+See examples:
+  http://aicc.github.io/CMI-5_Spec_Current/samples/
 
 **<u>Discussion for next meeting</u>**
  
