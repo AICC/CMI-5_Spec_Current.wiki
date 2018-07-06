@@ -27,12 +27,12 @@ This review also prompted questions regarding the role of the xAPI Profile Speci
 
 Since the cmi5 specification is the authoritative document for cmi5 compliance, the group recommended that xAPI Profile specification section _"2.0 How to Use This Document"_ clearly define that conformance authority rests with the specs (like cmi5) referenced by the profile and NOT with the profile itself.  Andy Johnson (ADL) agreed to follow-up on this issue.
 
-In following meetings the group will review the cmi5 profile and verify accuracy/alignment with cmi5 specification.
+In following meetings the group will review the cmi5 profile and verify accuracy with cmi5 specification.
 
 
 **<u>Discussion for next meeting</u>**
  
-Review cmi5 profile to verify alignment with cmi5 specification.
+Review cmi5 profile to verify accuracy with cmi5 specification.
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
