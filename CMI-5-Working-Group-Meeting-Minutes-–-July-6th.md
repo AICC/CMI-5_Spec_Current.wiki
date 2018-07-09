@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – July 6th (Draft...)
+cmi5 Working Group Meeting Minutes – July 6th
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
@@ -6,9 +6,7 @@ cmi5 Working Group Meeting Minutes – July 6th (Draft...)
 * Dennis Hall (LearningTemplates)
 * Henry Ryng (inXsol)
 * Art Werkenthin (RISC, Inc)
-* .
-* .
-
+* Mark Grant (independent)
 
 **<u>Notes</u>**
 
