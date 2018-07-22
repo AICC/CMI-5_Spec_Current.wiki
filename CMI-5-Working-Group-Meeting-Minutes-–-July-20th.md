@@ -14,9 +14,9 @@ cmi5 Working Group Meeting Minutes – July 20th
 
 **DOD ISD xAPI Profile**
 
-Andy Johnson described the DOD's (US Dept of Defense) current efforts in defining a profile for ISD (Instruction Systems Design).  The group briefly reviewed the profile and discussed how it could be used together with cmi5.  A few areas of potential overlap/confusion were identified for similar verbs, but nothing that would cause explicit conflicts (or interoperability issues).
+Andy Johnson described the DOD's (US Dept of Defense) current efforts in defining a profile for ISD (Instruction Systems Design).  The group briefly reviewed the profile and discussed how it could be used together with cmi5.  A few areas of potential overlap/confusion were identified for similar verbs, but nothing that would cause explicit conflicts (or interoperability issues). See this link:
 
-* See this link (https://github.com/adlnet/xapi-authored-profiles/blob/master/dod-isd/dod-isd.jsonld)
+* https://github.com/adlnet/xapi-authored-profiles/blob/master/dod-isd/dod-isd.jsonld
 
 **cmi5 (Using the xAPI Profile Specification) Review**
 
