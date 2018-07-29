@@ -24,9 +24,7 @@ The group discussed the following topics:
 
 * **"cmi5 allowed" statements cannot currently be described in xAPI profiles** - Cmi5 allowed are not covered because the cmi5 category ID is not specified in cmi5 allowed statements.
 
-* **"cmi5 allowed" statements are very popular – the xAPI profile spec should accommodate** - The generally agreed that the next version of the cmi5 spec have a different Category ID specified for "cmi5 allowed" statements.  This change would make it easier for cmi5 to be described using the xAPI profile specification. 
-
-
+* **"cmi5 allowed" statements are very popular** - Anecdotal evidence from early adopters show that "cmi5 allowed" statements are used very frequently. The group generally agreed that the next version of the cmi5 spec have a different Category ID added specifically for "cmi5 allowed" statements.  This change would make it easier for cmi5 to be described using the xAPI profile specification but, even with this change, the xAPI profile would still require changes to allow Category ID to be specifically indicated in statement templates. 
 
 * **(Without changes) profile conformance testing will require more intervention** - If the xAPI profile specification is not modified to address these issues, it will be difficult to scan LRS data to automatically determine profile compliance. Individual using testing tools would have to specify more parameters (such as which statements should be checked against a profile).
 
