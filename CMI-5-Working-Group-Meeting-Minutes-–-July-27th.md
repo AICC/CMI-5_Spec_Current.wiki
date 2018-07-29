@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – July 27th
 * Clayton Miller (NextPort)
 * Christopher Thompson (Medcom, Inc.)
 * Ray Lowery (Pratt & Whitney)
-* Jeremy Chapman ()
+* Jeremy Chapman (Pratt & Whitney)
 
 
 **<u>Notes</u>**
