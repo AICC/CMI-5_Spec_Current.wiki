@@ -26,6 +26,8 @@ The group discussed the following topics:
 
 * **"cmi5 allowed" statements are very popular** - Anecdotal evidence from early adopters show that "cmi5 allowed" statements are used very frequently. The group generally agreed that the next version of the cmi5 spec have a different Category ID added specifically for "cmi5 allowed" statements.  This change would make it easier for cmi5 to be described using the xAPI profile specification but, even with this change, the xAPI profile would still require changes to allow Category ID to be specifically indicated in statement templates. 
 
+* **Multiple category ID's ?** - category ID's are array so there will likely be multiple entries.  Can a profile be identified as a collection of category ID's?  What would this mean for conformance testing?
+
 * **(Without changes) profile conformance testing will require more intervention** - If the xAPI profile specification is not modified to address these issues, it will be difficult to scan LRS data to automatically determine profile compliance. Individual using testing tools would have to specify more parameters (such as which statements should be checked against a profile).
 
 **<u>Discussion for next meeting</u>**
