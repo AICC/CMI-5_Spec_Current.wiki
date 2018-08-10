@@ -25,7 +25,7 @@ The group discussed the following topics:
 
 * The xAPI profile server currently acts as a reference for xAPI profiles.  (i.e. it is a "curation pool" for xAPI profiles).  It is useful for browsing and discovery of profiles but not validation/checking rules.
 
-* There was an extensive discussion on how the xAPI profile could be used for conformance testing and how the xAPI profile server's functionality might be extended (at some point in the future) to support this
+* There was an extensive discussion on how the xAPI profile could be used with a cmi5 conformance testing suite and how the xAPI profile server's functionality might be extended (at some point in the future) to support this
 
 * cmi5 is a unique profile in that it has rules that cannot be expressed in the xAPI profile specification structure so it would require a conformance testing tool to check rules (i.e. xAPI profile validation would be not sufficient by itself for cmi5 conformance testing)
 
