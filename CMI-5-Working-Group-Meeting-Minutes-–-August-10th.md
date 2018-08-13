@@ -34,6 +34,7 @@ The group agreed to created new scenario for the cmi5 JSON examples to more comp
 
 * Clone "Passed Move On - Passed" to create a Scenario called "Passed Move On - Passed – Multiple attempts in single session"
 * The scenario will have the following JSON Examples:
+
       1. Launched Statement
       2. LMS.LaunchData
       3. cmi5LearnerPreferences
@@ -50,7 +51,7 @@ The group agreed to created new scenario for the cmi5 JSON examples to more comp
 
 **<u>Discussion for next meeting</u>**
  
-Review cmi5 JSON examples for cmi5 allowed statement usage
+Continue developing JSON examples for cmi5 allowed statement usage
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
