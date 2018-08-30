@@ -2,6 +2,7 @@
 
 Meeting minutes are usually compiled every week.  
 Minutes from previous meetings are arranged below from most recent to least recent.
+* [[CMI 5 Working Group Meeting Minutes – August 31st, 2018|CMI 5 Working Group Meeting Minutes – August 31st]] 
 * [[CMI 5 Working Group Meeting Minutes – August 24th, 2018|CMI 5 Working Group Meeting Minutes – August 24th]] 
 * [[CMI 5 Working Group Meeting Minutes – August 17th, 2018|CMI 5 Working Group Meeting Minutes – August 17th]] 
 * [[CMI 5 Working Group Meeting Minutes – August 10th, 2018|CMI 5 Working Group Meeting Minutes – August 10th]] 
