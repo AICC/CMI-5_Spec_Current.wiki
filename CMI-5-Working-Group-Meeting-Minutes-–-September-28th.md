@@ -1,13 +1,15 @@
 cmi5 Working Group Meeting Minutes September 28th
 
+**<u>Attendees</u>**
+
+Pending update...
+
 **<u>Notes</u>**
 
-## cmi5 working group did not meet on September 28th due to work conflicts.
+Discussed IEEE working group decisions regarding Draft IEEE XAPI specification.  
 
+Apparently no effect on cmi5 as currently written.
 
-**<u>Discussion for next meeting</u>**
- 
-Continue developing JSON examples for cmi5 allowed statement usage
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
@@ -16,3 +18,4 @@ https://github.com/AICC/CMI-5_Spec_Current/wiki
 **<u>cmi5 on GitHub:</u>** 
 
 http://aicc.github.io/CMI-5_Spec_Current/
+
