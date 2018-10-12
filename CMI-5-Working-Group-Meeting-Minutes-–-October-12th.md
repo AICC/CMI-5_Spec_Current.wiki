@@ -8,6 +8,7 @@ cmi5 Working Group Meeting Minutes October 12th
 * Christopher Thompson
 * Art Werkenthin (RISC, inc)
 * Mark Grant (Independent)
+* David Pesce (Exputo)
 
 **<u>Notes</u>**
 
