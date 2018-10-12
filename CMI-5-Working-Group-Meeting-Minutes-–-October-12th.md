@@ -21,7 +21,7 @@ Discussed the following:
 **cmi5 use case - "how-to" narrative**
 The group discussed creating a end-to-end guide on how to implement a specific cmi5 use case. The guide would serve to educate potential users on cmi5 benefits and promote adoption.
 
-** Next Steps **
+**Next Steps**
 Complete test question (cmi5 allowed) scenario
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
