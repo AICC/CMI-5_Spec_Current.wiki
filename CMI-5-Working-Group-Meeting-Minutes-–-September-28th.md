@@ -2,7 +2,11 @@ cmi5 Working Group Meeting Minutes September 28th
 
 **<u>Attendees</u>**
 
-Pending update...
+* Andy Johnson (ADL)
+* Mark Grant	
+* Henry Ryng (InXSOL)	
+* Art Werkenthin (RISC, inc)	
+
 
 **<u>Notes</u>**
 
