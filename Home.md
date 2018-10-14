@@ -3,6 +3,14 @@
 
 # cmi5 Working Group Wiki
 
+# The cmi5 Project #
+
+cmi5 is a "profile" for using the [xAPI specification](https://github.com/adlnet/xAPI-Spec) with traditional learning management (LMS) systems.
+
+Current Release: Quartz, 1st Edition (June 2016)
+
+For more information, history, version list, JSON samples and best practices visit [the website](http://aicc.github.io/CMI-5_Spec_Current/).
+
 
 ### cmi5 Weekly Meeting Minutes
 
