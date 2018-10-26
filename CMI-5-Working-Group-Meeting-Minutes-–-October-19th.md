@@ -29,12 +29,6 @@ Assumptions:
 
 
 
-Discussed the following:
-.
-
-**Next Steps**
-Complete test question (cmi5 allowed) scenario
-
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
