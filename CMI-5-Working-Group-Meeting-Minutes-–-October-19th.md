@@ -3,8 +3,8 @@ cmi5 Working Group Meeting Minutes October 19th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Christopher Thompson
-* Charles Touron 
+* Christopher Thompson (Medcom, Inc.)
+* Charles Touron (USARMY CAC)
 * Mark Grant (Independent)
 * Patrick Selby (Lexis Nexis)
 
