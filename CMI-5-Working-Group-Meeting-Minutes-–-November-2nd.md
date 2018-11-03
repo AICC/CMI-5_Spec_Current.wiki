@@ -54,7 +54,7 @@ The group continued to develop the outline for the cmi5 AU design narrative.  We
     * Best Practice #13 – LMS create “satisfied” statements for AU’s.
 
 ----
-**Best Practice #11 – Use “progressed” verb for indicating progress... **
+**Best Practice #11 – Use “progressed” verb for indicating progress...**
 
 The group reviewed this best practice and agreed that more clarification/guidance should given as to when the progressed verb should be used.  The group agreed that progress statements should be issued when a "logical increment" of AU has been completed and that the "increments" based on content design – where the content designer chooses the level of granularity.  And example of a logical increment could be 10% or completing one of several topics covered in the AU.  
 
