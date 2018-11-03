@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes October 26th
+cmi5 Working Group Meeting Minutes November 2nd
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
