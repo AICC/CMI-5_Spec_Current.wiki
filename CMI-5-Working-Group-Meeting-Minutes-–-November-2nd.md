@@ -40,7 +40,7 @@ The group continued to develop the outline for the cmi5 AU design narrative.  We
 
 <u>Discussed Topics</u>
 
-1. 1. cmi5's benefits
+1. cmi5's benefits
     * LMS can connect to other systems (xAPI) - Data Portability 
     * Eliminate Pop ups
     * Distributed Content
