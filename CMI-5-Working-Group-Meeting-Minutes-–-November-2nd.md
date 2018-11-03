@@ -38,8 +38,20 @@ The group continued to develop the outline for the cmi5 AU design narrative.  We
     * Best Practice #12 – Provide registration id in all statements.
 
 
-Discussed Topics
+<u>Discussed Topics</u>
 
+1. 1. cmi5's benefits
+    * LMS can connect to other systems (xAPI) - Data Portability 
+    * Eliminate Pop ups
+    * Distributed Content
+    * Not Browser Dependent (client agnostic)
+1. Know the best practices
+    * Best Practice #1 – Use of Objectives (LMS)
+    * Best Practice #3 – Fetch URLs (LMS)
+    * Best Practice #5 – LMS Mastery Score
+    * Best Practice #9 - LMS error handling of non-conforming cmi5 statements. 
+    * Best Practice #10 - LMS Administrators should use caution when changing the moveOn property.
+    * Best Practice #13 – LMS create “satisfied” statements for AU’s.
 ----
 
 **cmi5 Objectives**
@@ -47,6 +59,7 @@ Discussed Topics
 The group discussed the best practice for tracking learning objectives using cmi5.  While cmi5 does have learning objectives in the course structure, the specification is silent on how to track completion and/or mastery of learning objectives in the LRS.  
 
 The group agreed that the LMS should communicate objectives to AU using State Document (context template) and that this should be considered a best practice and a potential new feature in the next cmi5 spec release.
+
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
