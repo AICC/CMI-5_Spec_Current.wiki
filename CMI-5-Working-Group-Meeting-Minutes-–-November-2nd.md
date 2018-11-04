@@ -67,6 +67,8 @@ The group discussed the best practice for tracking learning objectives using cmi
 
 The group agreed that the LMS should communicate objectives to AU using State Document (context template) and that this should be considered a best practice and a potential new feature in the next cmi5 spec release.
 
+see issue https://github.com/AICC/CMI-5_Spec_Current/issues/589
+
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
