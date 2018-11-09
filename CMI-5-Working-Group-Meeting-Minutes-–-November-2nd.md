@@ -3,7 +3,11 @@ cmi5 Working Group Meeting Minutes November 2nd
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* (Attendee list pending)
+* Art Werkenthin (RISC, Inc)
+* Dennis Hall (Learning Templates)
+* Henry Ryng (InXSOL)
+* Charles Touron (USARMY CAC
+* Clayton Miller (Nextport)
 
 **<u>Notes</u>**
 
