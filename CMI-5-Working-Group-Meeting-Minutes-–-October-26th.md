@@ -5,8 +5,8 @@ cmi5 Working Group Meeting Minutes October 26th
 * Andy Johnson (ADL)
 * Mark Grant (Independent)
 * Dennis Hall (Learning Templates)
-* Clayton Miller ()
-* Charles Touron ()
+* Clayton Miller (NextPort)
+* Charles Touron (USARMY CAC)
 
 
 **<u>Notes</u>**
