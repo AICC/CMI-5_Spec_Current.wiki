@@ -3,7 +3,11 @@ cmi5 Working Group Meeting Minutes October 26th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* (Attendee list pending)
+* Mark Grant (Independent)
+* Dennis Hall (Learning Templates)
+* Clayton Miller ()
+* Charles Touron ()
+
 
 **<u>Notes</u>**
 
