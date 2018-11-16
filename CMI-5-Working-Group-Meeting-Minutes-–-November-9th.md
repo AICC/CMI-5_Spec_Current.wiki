@@ -3,7 +3,12 @@ cmi5 Working Group Meeting Minutes November 2nd
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Attendee list pending...
+* Mark Grant (Independent)
+* Dennis Hall (Learning Templates)
+* Clayton Miller (Nextport)	
+* Christopher Thompson (Medcom, Inc.)
+* Charles Touron (USARMY CAC)	
+
 
 **<u>Notes</u>**
 
