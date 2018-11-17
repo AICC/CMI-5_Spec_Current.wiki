@@ -28,8 +28,7 @@ In the meantime, the cmi5 group recommends the following best practices for usin
 
 The group will provide an example of Best Practice #1 - by updating the JSON example:
 
-cmi5 allowed test question statements
-http://aicc.github.io/CMI-5_Spec_Current/samples/scenarios/19-cmi5-allowed-test-questions/
+* cmi5 allowed test question statements ( http://aicc.github.io/CMI-5_Spec_Current/samples/scenarios/19-cmi5-allowed-test-questions/ )
 
 
 
