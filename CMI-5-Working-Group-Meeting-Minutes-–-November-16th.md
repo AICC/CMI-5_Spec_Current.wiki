@@ -26,6 +26,14 @@ In the meantime, the cmi5 group recommends the following best practices for usin
 > **Best Practice #14 – Use of Objectives (in LMS/Course Structure)**
 > Objectives are defined for the course structure so that the LMS can associate learning objectives to AU and Blocks in the course structure. If an LMS has features for managing or reporting on objectives it should use the objectives defined in the course structure (to make the association of objectives to the AUs & Blocks).
 
+The group will provide an example of Best Practice #1 - by updating the JSON example:
+
+cmi5 allowed test question statements
+http://aicc.github.io/CMI-5_Spec_Current/samples/scenarios/19-cmi5-allowed-test-questions/
+
+
+
+
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
