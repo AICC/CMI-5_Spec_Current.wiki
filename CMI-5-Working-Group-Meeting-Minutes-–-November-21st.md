@@ -2,7 +2,7 @@ cmi5 Working Group Meeting Minutes November 21st
 
 **<u>Notes</u>**
 
-## cmi5 working group did not meet onNovember 21st due to US Thanksgiving Holiday schedules.
+## cmi5 working group did not meet on November 21st due to US Thanksgiving Holiday schedules.
 
 
 
