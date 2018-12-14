@@ -12,7 +12,7 @@ CMI 5 Working Group Meeting Minutes – December 7th
 
 **BAA (Broad Agency Announcement)**
 
-ADL's BAA was recently updated Nov 23th, 2018.  The group discussed opportunities for Test Suite development funding from this process and how to encourage proposals from the xAPI/cmi5 community
+ADL's BAA was recently updated Nov 23rd, 2018.  The group discussed opportunities for Test Suite development funding from this process and how to encourage proposals from the xAPI/cmi5 community
 
 
 See https://www.adlnet.gov/research-baa  (Topic 5)
