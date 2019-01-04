@@ -28,7 +28,7 @@ Dennis Hall volunteered to draft a presentation (as time permits) for next week'
 
 **cmi5 Actor/Account Definition**
 
-The group reviewed the JSON examples and found that the Actor block example data was confusing.
+The group reviewed the JSON examples and found that the Actor block example data was confusing.  (The cmi5 spec does require that an "account" object be used in the Actor.)
 
 The actor "name" property should be changed to show a person's complete name (e.g. "John Q Smith")
 
