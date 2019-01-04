@@ -5,6 +5,8 @@ CMI 5 Working Group Meeting Minutes – January 4th
 * Andy Johnson (ADL)
 * Dennis Hall (Learning Templates)
 * Attendee list pending....
+
+
 **<u>Notes</u>**
 
 ***
