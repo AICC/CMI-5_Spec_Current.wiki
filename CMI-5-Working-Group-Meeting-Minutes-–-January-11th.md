@@ -11,8 +11,11 @@ CMI 5 Working Group Meeting Minutes – January 11th
 ***
 
 
-**cmi5 AU Narrative**
+**cmi5 AU Narrative and JS Library**
 
+The group discussed the presentation format for the AU narrative and the addition of a step-by-step document with cut-and-paste code snippets for implementation.  Along the lines of this discussion, the group determined that it would be a good idea to start on developing a cmi5 client (AU) JavaScript library. This would be used in the AU narrative and would also serve as valuable tool for cmi5 adoption in general.
+
+The group agreed to start with the cmi5 AU simulator created by Art Werkenthin and to create a new (Apache 2) Open Source Git repo to begin the effort.  This will be discussed more in the next meeting.
 
 ***
 
