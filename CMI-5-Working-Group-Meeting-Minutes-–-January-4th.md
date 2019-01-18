@@ -4,7 +4,10 @@ CMI 5 Working Group Meeting Minutes – January 4th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Dennis Hall (Learning Templates)
-* Attendee list pending....
+* Mark Grant (Independent)
+* Paul Miller (LSI)
+* Henry Ryng (InXSOL)
+* Patrick Selby (Lexis Nexis)
 
 
 **<u>Notes</u>**
