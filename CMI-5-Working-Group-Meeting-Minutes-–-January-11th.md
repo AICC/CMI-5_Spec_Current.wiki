@@ -3,8 +3,13 @@ CMI 5 Working Group Meeting Minutes – January 11th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Attendee list pending....
-
+* Mark Grant  (Independent)
+* Trey Hayden (ADL)
+* Paul Miller (LSI)
+* Henry Ryng (InXSOL)
+* Christopher Thompson
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, Inc)
 
 **<u>Notes</u>**
 
