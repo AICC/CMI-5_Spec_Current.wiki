@@ -4,20 +4,18 @@ CMI 5 Working Group Meeting Minutes – January 18th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Art Werkenthin (RISC, Inc)
-
-* Rest of Attendee list currently being compiled ....
+* _Rest of Attendee list currently being compiled ...._
 
 
 **<u>Notes</u>**
 
 ***
 
-
 **cmi5 Client JavaScript Library**
 
 The group began work on a cmi5 Client JavaScript library based on the _*cmi5 AU simulator*_ created by Art Werkenthin.  The project will be Open Source and licensed under the Apache 2.
 
-**Repo Folder Organization**
+**<u>Repo Folder Organization</u>**
  * Root folder 
     * **ReadMe.md** - API documentation and links to narratives & examples
     * **Narrative.md** – Cookbook assembly instructions for making a cmi5 AU
@@ -30,8 +28,8 @@ The group began work on a cmi5 Client JavaScript library based on the _*cmi5 AU 
            * xapistatement.js (adl)
   * Examples Folder (one example per subfolder)
            * Generic "Hello World" cmi5 AU
-           * One per each scenario in cookbook
-           * Art’s pages – to start
+           * One per each scenario in "the cookbook"
+           * Art Werkenthin's AU pages demonstration
 
 The GitHub repository will be owned by the ADL is located here:
 
