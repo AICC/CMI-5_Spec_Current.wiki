@@ -26,10 +26,8 @@ The group began work on a cmi5 Client JavaScript library based on the _*cmi5 AU 
      *  Other ADL supporting libraries (if required)
            * verbs.js (adl)
            * xapistatement.js (adl)
-  * Examples Folder (one example per subfolder)
-           * Generic "Hello World" cmi5 AU
-           * One per each scenario in "the cookbook"
-           * Art Werkenthin's AU pages demonstration
+ * Examples Folder
+     * One sub folder per each scenario in the cookbook
 
 The GitHub repository will be owned by the ADL is located here:
 
