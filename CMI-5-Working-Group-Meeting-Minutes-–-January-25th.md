@@ -26,9 +26,11 @@ The group agreed to do the following:
 * Remove the jq() function – but keep wrapper
 * Bundle/minify when ready to release
 
+There was also some discussion about keeping the verbs file separate so that users can specify verbs specific to their use case (outside of the cmi5 verb set).
 
+**cmi5 AU Narrative**
 
-
+Dennis Hall presented the current state of his PowerPoint Draft for the AU narrative.  The first portion explaining core cmi5 concepts.
 
 ----
 
