@@ -19,18 +19,19 @@ cmi5 Working Group Meeting Minutes – February 1st
 
 Cmi5Controller object
 * Uses Fetch URL – gets token
-* Set Object data from LMS.launchData 
-      * MasteryScore
-      * SessionId 
-* Set All Command line values
-      * Actor
-      * LRS Connect (Endpoint & Fetch URL/Authentication)
-      * Registration
+* Sets Object data from LMS.launchData
+     * MasteryScore
+     * SessionId 
+* Sets All Command line values
+     * Actor
+     * LRS Connect (Endpoint & Fetch URL/Authentication)
+     * Registration
 
 The function setStateDocument(r) will be moved to the Cmi5Controller to set Cmi5Controller properties from LMS.LaunchData document.
 
 * Context Activities
-* Context Extensions - SessionId
+* Context Extensions
+     * SessionId
 * MasteryScore
 * ReturnURL
 * launchMode
