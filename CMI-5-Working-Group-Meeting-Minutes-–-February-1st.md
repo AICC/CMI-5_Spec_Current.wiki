@@ -17,7 +17,10 @@ cmi5 Working Group Meeting Minutes – February 1st
 
 **cmi5 Client JavaScript Library**
 
-Cmi5Controller object
+The group continued its discussion of the cmi5 Client library.  
+
+
+<u>Cmi5Controller object</u>
 * Uses Fetch URL – gets token
 * Sets Object data from LMS.launchData
      * MasteryScore
@@ -27,7 +30,7 @@ Cmi5Controller object
      * LRS Connect (Endpoint & Fetch URL/Authentication)
      * Registration
 
-The function setStateDocument(r) will be moved to the Cmi5Controller to set Cmi5Controller properties from LMS.LaunchData document.
+The function setStateDocument(r) will be moved to the Cmi5Controller to set Cmi5Controller properties from LMS.LaunchData document.  It will set the following properties:
 
 * Context Activities
 * Context Extensions
