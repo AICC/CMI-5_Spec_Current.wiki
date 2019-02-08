@@ -30,8 +30,7 @@ Cmi5Controller object
 The function setStateDocument(r) will be moved to the Cmi5Controller to set Cmi5Controller properties from LMS.LaunchData document.
 
 * Context Activities
-* Context Extensions 
-      * SessionId
+* Context Extensions - SessionId
 * MasteryScore
 * ReturnURL
 * launchMode
