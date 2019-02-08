@@ -3,23 +3,43 @@ cmi5 Working Group Meeting Minutes – February 1st
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
+* Trey Hayden (ADL)
+* Florian Tolk (ADL)
 * Art Werkenthin (RISC, Inc)
 * Dennis Hall (Learning Templates)
-
-* Colton Nelson (InXsol)
 * Henry Ryng (InXsol)
-
-* Mark Grant (Independent)
-* Paul Miller
+* Paul Miller (LSI)
 * Patrick Selby (Lexis Nexis)
-
+* Clayton Miller (Nextport)
 **<u>Notes</u>**
 
 ***
 
 **cmi5 Client JavaScript Library**
 
-**cmi5 AU Narrative**
+Cmi5Controller object
+* Uses Fetch URL – gets token
+* Set Object data from LMS.launchData 
+      * MasteryScore
+      * SessionId 
+* Set All Command line values
+      * Actor
+      * LRS Connect (Endpoint & Fetch URL/Authentication)
+      * Registration
+
+The function setStateDocument(r) will be moved to the Cmi5Controller to set Cmi5Controller properties from LMS.LaunchData document.
+
+* Context Activities
+* Context Extensions 
+      * SessionId
+* MasteryScore
+* ReturnURL
+* launchMode
+* launchMethod
+* moveOn
+* EntitlementKey
+* launchparameters
+
 
 
 ----
