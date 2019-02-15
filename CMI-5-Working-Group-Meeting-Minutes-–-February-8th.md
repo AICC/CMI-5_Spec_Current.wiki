@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – February 18th
+cmi5 Working Group Meeting Minutes – February 8th
 
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
