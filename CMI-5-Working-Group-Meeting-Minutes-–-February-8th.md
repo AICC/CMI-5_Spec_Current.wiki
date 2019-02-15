@@ -14,6 +14,25 @@ cmi5 Working Group Meeting Minutes – February 8th
 
 ***
 
+**cmi5 Spec Errata**
+
+The group discussed the following issue
+
+[Issue 590 - Definition of "Block" missing from cmi5_spec.md](https://github.com/AICC/CMI-5_Spec_Current/issues/590)
+
+Blocks are well defined in the XSD but there was not enough informative language describing them.  So the group agreed on adding the following language to clarify the description of Blocks:
+> 
+> **3.0 Definitions**
+> 
+> Block - A grouping which contains AU's and other Blocks (nesting).
+> 
+> **5.0 Conceptual Model: Informative**
+> 
+> Synopsis of the cmi5 model:
+> An LMS imports a course structure, which may contain one or more AUs.  Optionally, the course structure may include one or more blocks, which consist of 1 or more AUs or nested blocks.
+
+***
+
 **cmi5 Client JavaScript Library**
 
 The Author sets Launch parameters using the jq() function:
