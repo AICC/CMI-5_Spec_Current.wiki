@@ -16,7 +16,32 @@ cmi5 Working Group Meeting Minutes – February 8th
 
 **cmi5 Client JavaScript Library**
 
+The Author sets Launch parameters using the jq() function:
 
+```jq(function () {
+// Fetch command line parameters
+endPoint = parse("endpoint");
+fetchUrl = parse("fetch");
+registration = parse("registration");
+activityId = parse("activityid");
+actor = parse("actor");
+});
+```
+
+Once cmi5Controller has all the launch parameters, it will then automatically:
+   * Get Auth token
+   * Get AgentProfile
+   * Get LMS.launchdata StateDocument & Set its internal properties
+
+Create a new instance of controller object and set props
+
+SendStatements:
+
+* Author should send all Statements (Initialize – is their call)
+* Specific functions for cmi5 allowed is out of scope for client library – Authors can do it themselves (with the getcmi5AllowedStatement() function)
+
+GetStateDocument(LMS.Launch Data)
+ * GetMasteryScore (and etc)
 
 
 ----
