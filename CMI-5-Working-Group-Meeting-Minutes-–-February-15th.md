@@ -30,6 +30,9 @@ A startUp() method was created for the controller object.  This method does the 
 
 **Review of xAPI Community Activities**
 
+The group spent the remaining meeting reviewing the status of other xAPI community groups and their relationship to cmi5.
+
+
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
