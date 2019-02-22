@@ -19,6 +19,15 @@ cmi5 Working Group Meeting Minutes – February 15th
 
 **cmi5 Client JavaScript Library**
 
+The group reviewed Art Werkenthin's progress on the cmi5 Client library.  (Art was absent but provided a written report).
+
+A startUp() method was created for the controller object.  This method does the following:
+
+1) Get the authorization from the fetchUrl and stores the value to cmi5Controller.authToken.
+2) Creates an Agent_ variable (private to the controller).
+3) Gets the State document and stores values in several new public properties of the controller.
+
+
 **Review of xAPI Community Activities**
 
 ----
