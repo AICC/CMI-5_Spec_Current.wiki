@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – February 15th
 * Henry Ryng (InXsol)
 * Paul Miller (LSI)
 * Clayton Miller (Nextport)
-* Thompson Christopher
+* Christopher Thompson (Medcom, Inc.)
 * Mark Grant (Independent)
 
 
