@@ -13,8 +13,6 @@ cmi5 Working Group Meeting Minutes – February 22nd
 
 ***
 
-
-
 **cmi5 Narrative**
 
 The group reviewed the current state of Dennis Hall's cmi5 PPT covering the conceptual portion of the cmi5 AU narrative and provided detailed feedback.
@@ -30,9 +28,11 @@ The group agreed the following outline for the **Conceptual** portion:
 4. Describe Packaging
 5. Provide a more in-depth Process Overview based on the information presented for communication, launch, and packaging.
 
+***
+
 **cmi5 client Library**
 
-
+Art Werkenthin made updates to move state document functions to the cmi5Controller in the Startup() method.
 
 ----
 
