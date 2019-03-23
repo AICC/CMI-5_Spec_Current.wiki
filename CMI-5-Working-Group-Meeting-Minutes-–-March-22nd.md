@@ -23,7 +23,7 @@ Dennis Hall gave an update on the cmi5 narrative presentation showing the cmi5 P
 
 Art Werkenthin has completed updates on the cmi5 library from the proposals last week.  Clean up and testing remain.
 
-The group discussed the possibility of adding an array for multiple languages in Set object name/description.  (Currently it only sets one language.
+The group discussed the possibility of adding an array for multiple languages in Set object name/description.  (Currently it only sets one language).
 
 **Miscellaneous**
 
