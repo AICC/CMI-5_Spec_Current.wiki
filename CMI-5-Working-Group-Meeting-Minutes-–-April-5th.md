@@ -36,6 +36,7 @@ The group discussed adding the following best practices:
 1. LMS should use the Session ID to validate actor (to detect modification of actors in statements)
 1. Content should append "test" + Question identifier to the AU's Activity ID to identify statements for test questions.
 
+The group will draft specific wording for these best practices at the next meeting.
 
 **cmi5 Compliance**
 
