@@ -19,6 +19,19 @@ Art Werkenthin briefed the group on updates to the cmi5 client library, they are
 
 Next Steps for cmi5 client library:
 
+***
+**cmi5 spec errata.**
+
+The group agreed to to clarify the following in section _10.0 xAPI State Data Model_  for **_launchMode - AU Usage:_** for cmi5 defined statements.
+
+> The AU MUST conform to the following based on the value of launchMode
+
+> * **Normal** The AU MUST record "Initialized" and "Terminated" verb statements. The AU MUST record other cmi5 defined statements per the requirements defined in section 9.3 – Verbs.
+
+> * **Browse** The AU MUST record "Initialized" and "Terminated" verb statements. The AU MUST NOT record other cmi5 defined statements.
+
+> * **Review** The AU MUST record "Initialized" and "Terminated" verb statements. The AU MUST NOT record other cmi5 defined statements.
+
 
 
 ***
