@@ -45,7 +45,7 @@ The group approved language for the following best practices:
 > * **_{QuestionID}_** is a vendor defined identifier for the test question.
 
 > Example:
-> https://example.com/au/xyz123/test/decafbad-123/question/bad1234-efff
+> https://example.com/au/xyz123/test/997980ef-2089-4685-97ee-6949541a27e5/question/3f45e67c-f070-4ded-8fd8-82c4069e8526
 
 
 
