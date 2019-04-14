@@ -16,8 +16,8 @@ cmi5 Working Group Meeting Minutes – April 12th
 
 Art Werkenthin briefed the group on updates to the cmi5 client library, they are as follows:
 
-
-Next Steps for cmi5 client library:
+* Move FinishAU() to from wrapper to the cmi5Controller
+* Cmi5AllowedStatement() – make context an extensions parameters optional – default to LMS.Launch data
 
 ***
 **cmi5 spec errata.**
