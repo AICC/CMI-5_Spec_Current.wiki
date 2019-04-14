@@ -33,18 +33,19 @@ The group approved language for the following best practices:
 > When the LMS receives a Statement, it should verify that the Actor in the statement matches the actor provided on the launch URL and that the authentication token provided was the same one issued for that specific launch session.  If the Session ID, authentication token, actor in statement, and actor do not match, then the LMS/LRS should reject the Statement with a HTTP 403 (Forbidden) Error.
 
 
-_**Best Practice #16  – cmi5 AU’s should use a derived activity ID for “cmi.interaction” statements**_
+> _**Best Practice #16  – cmi5 AU’s should use a derived activity ID for “cmi.interaction” statements**_
 
-When the AU issues statements with an activity type of “cmi.interaction” it should use an activity ID derived from the AU’s activity ID by appending the following convention:
+> When the AU issues statements with an activity type of “cmi.interaction” it should use an activity ID derived from the AU’s activity ID by appending the following convention:
 
-/test/{TestID}/question/{QuestionID}
+> /test/**_{TestID}_**/question/**_{QuestionID}_**
 
-Where :
-{TestID} is a vendor defined identifier for the test embedded in AU.
-{QuestionID} is a vendor defined identifier for the test question.
+> Where :
 
-Example:
-https://example.com/au/xyz123/test/decafbad-123/question/bad1234-efff
+> * **_{TestID}_** is a vendor defined identifier for the test embedded in AU.
+> * **_{QuestionID}_** is a vendor defined identifier for the test question.
+
+> Example:
+> https://example.com/au/xyz123/test/decafbad-123/question/bad1234-efff
 
 
 
