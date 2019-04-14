@@ -41,7 +41,7 @@ The group agreed to more clearly indicate cmi5 defined statements in section _10
 The group approved language for the following best practices:
 
 
-> _**Best Practice #15 – LMS use the Session ID and authentication token to validate actor**_
+> _**Best Practice #15 – LMS should use the Session ID and authentication token to validate actor**_
 
 > When the LMS receives a Statement, it should verify that the Actor in the statement matches the actor provided on the launch URL and that the authentication token provided was the same one issued for that specific launch session.  If the Session ID, authentication token, actor in statement, and actor do not match, then the LMS/LRS should reject the Statement with a HTTP 403 (Forbidden) Error.
 
