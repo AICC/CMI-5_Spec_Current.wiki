@@ -22,7 +22,7 @@ Next Steps for cmi5 client library:
 ***
 **cmi5 spec errata.**
 
-The group agreed to to clarify the following in section _10.0 xAPI State Data Model_  for **_launchMode - AU Usage:_** for cmi5 defined statements.
+The group agreed to more clearly indicate cmi5 defined statements in section _10.0 xAPI State Data Model_ for **_launchMode - AU Usage:_** 
 
 > The AU MUST conform to the following based on the value of launchMode
 
