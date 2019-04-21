@@ -16,7 +16,7 @@ The group discussed issue _**#595 - Cmi5 sequencing**_ (See https://github.com/A
 
 This issue proposed that sequencing capabilities be added to the cmi5 specification and was discussed at length.
 
-The group generally agreed that sequencing between assignable units (AU's) is usually specific to LMS implementation and difficult to get industry consensus on.
+The group generally agreed that sequencing between assignable units (AU's) is usually specific to LMS implementation and remains difficult to get industry consensus on.
 
 Complex sequencing was very deliberately not included in the cmi5 specification based on the experience of AICC and SCORM sequencing efforts in the past. LMS vendors were reluctant to adopt them because of the cost and the lack of agreement about their usage.
 
