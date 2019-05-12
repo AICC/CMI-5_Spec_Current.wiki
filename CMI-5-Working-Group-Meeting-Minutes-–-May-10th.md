@@ -16,13 +16,20 @@ cmi5 Working Group Meeting Minutes – May 10th
 
 Art Werkenthin briefed the group on updates to the cmi5 client library, they are as follows:
 
-1. Example AU now has a statement viewer built into it so developers can see statement they made during the AU session.
-1. 
+1. The controller now has an Array for storing all the statements made by the cmi5 client during a session. The Example AU uses this array to provide a statement viewer  so developers can see statement they made during the current session.
+1. The sentStatement() callback function was 
 
 **cmi5 Content Launcher**
 
 The group discussed how a "cmi5 content launcher" would work with existing resources.  The cmi5 content launcher would be used for testing cmi5 content by simulating a cmi5 compliant LMS launch.  This would include simulating a "fetch URL".  The current thinking is the the fetch URL would be created in Node JS and the rest would be developed using HTML/JavaScript
  
+**Tin Can Package vs cmi5 comparison**
+
+The group agreed the it should create a comparison document similar to the [SCORM vs cmi5 Comparison](http://aicc.github.io/CMI-5_Spec_Current/SCORM/) document on the [ cmi5 Project Site](http://aicc.github.io/CMI-5_Spec_Current/)
+
+
+
+
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
