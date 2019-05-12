@@ -16,8 +16,10 @@ cmi5 Working Group Meeting Minutes – May 10th
 
 Art Werkenthin briefed the group on updates to the cmi5 client library, they are as follows:
 
-1. cmi5Controller.js now has an Array for storing all the statements made by the cmi5 client during a session. The Example AU uses this array to provide a statement viewer  so developers can see statement they made during the current session.
-1. The sentStatement() callback function was removed from cmi5Wrapper.js.  Because of error handling and UI concerns, it was determined that it was appropriate for the function to live in the AU.  The sample AU has been updated to include a sendStatement callback.
+1. **cmi5Controller.js now has an Array for storing all the statements made by the cmi5 client during a session.** The Example AU uses this array to provide a statement viewer  so developers can see statement they made during the current session.
+1. **The sentStatement() callback function was removed from cmi5Wrapper.js.**  Because of error handling and UI concerns, it was determined that it was appropriate for the function to live in the AU.  The sample AU has been updated to include a sendStatement callback.
+
+The group agreed that the client library seems to be pretty much completed with the exception of documentation/help pages.
 
 **cmi5 Content Launcher**
 
