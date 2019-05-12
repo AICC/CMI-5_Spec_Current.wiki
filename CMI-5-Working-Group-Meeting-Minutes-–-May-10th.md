@@ -25,7 +25,7 @@ The group discussed how a "cmi5 content launcher" would work with existing resou
  
 **Tin Can Package vs cmi5 comparison**
 
-The group agreed the it should create a comparison document similar to the [SCORM vs cmi5 Comparison](http://aicc.github.io/CMI-5_Spec_Current/SCORM/) document on the [ cmi5 Project Site](http://aicc.github.io/CMI-5_Spec_Current/)
+To better communicate the benefits of cmi5, the group agreed the it should create a comparison document similar to the [SCORM vs cmi5 Comparison](http://aicc.github.io/CMI-5_Spec_Current/SCORM/) document on the [ cmi5 Project Site](http://aicc.github.io/CMI-5_Spec_Current/).  
 
 
 
