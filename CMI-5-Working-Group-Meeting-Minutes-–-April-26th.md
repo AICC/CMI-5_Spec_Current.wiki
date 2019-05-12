@@ -1,6 +1,3 @@
-cmi5 Working Group Meeting Minutes – May 3rd
-
-**<u>Notes</u>**
 
 ## cmi5 working group did not meet on April 26th due to low attendance. 
 
