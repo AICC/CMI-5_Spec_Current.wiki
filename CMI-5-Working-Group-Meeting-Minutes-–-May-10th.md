@@ -21,7 +21,7 @@ Art Werkenthin briefed the group on updates to the cmi5 client library, they are
 
 **cmi5 Content Launcher**
 
-The group discussed how a "cmi5 content launcher" would work with existing resources.  The cmi5 content launcher would be used for testing cmi5 content by simulating a cmi5 compliant LMS launch.  This would include simulating a "fetch URL".  The current thinking is the the fetch URL would be created in Node JS and the rest would be developed using HTML/JavaScript
+The group discussed how a "cmi5 content launcher" would work with existing resources.  The cmi5 content launcher would be used for testing cmi5 content by simulating a cmi5 compliant LMS launch.  This would include simulating a "fetch URL".  The current thinking is the the fetch URL would be created in Node JS and the rest would be developed using HTML/JavaScript.  The existing (hosted) ADL LRS would be used for collecting statements from the AU and maintaining the the content launcher's state. 
  
 **Tin Can Package vs cmi5 comparison**
 
