@@ -31,12 +31,7 @@ The group discussed also discussed an interesting phenomenon called "Partial xAP
 4. Don't provide means for the content (or other xAPI clients) to read statements (Statements GET)
 5. Do not implement any other xAPI "API's" (like the State, ActivityProfile, AgentProfile, API's)
 
-Such products are portrayed as "simpler than SCORM" and claim xAPI support. 
-
-
-
-
-
+Such products claim that they "support xAPI"and are sometimes portrayed as "simpler than SCORM".
 
 
 
