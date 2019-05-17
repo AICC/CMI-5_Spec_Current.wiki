@@ -4,7 +4,7 @@ cmi5 Working Group Meeting Minutes – May 17th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Mark Grant (Independent)
-* Christopher Thompson ()
+* Christopher Thompson (Medcom, Inc.)
 * Dennis Hall (Learning Templates)
 
 **<u>Notes</u>**
