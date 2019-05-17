@@ -31,8 +31,8 @@ The group discussed also discussed an interesting phenomenon called "Partial xAP
 4. Don't provide means for the content (or other xAPI clients) to read statements (Statements GET)
 5. Do not implement any other xAPI "API's" (like the State, ActivityProfile, AgentProfile, API's)
 
-The vendors who make such products seem to portray them as "simpler than SCORM" and use the claim of supporting xAPI as a marketing tool. Since cmi5 requires actual xAPI conformance, products like these are problematic for promoting cmi5 adoption.
-  
+Such products are portrayed as "simpler than SCORM" and claim xAPI support. 
+
 
 
 
