@@ -29,7 +29,7 @@ The group discussed also discussed an interesting phenomenon called "Partial xAP
 2. Receive xAPI statements from learning content
 3. Often only store basic status (like completed) and throw away the rest of the statement data
 4. Don't provide means for the content (or other xAPI clients) to read statements (Statements GET)
-5. Do not implement any of the other API's in xAPI (like the State, ActivityProfile, AgentProfile)
+5. Do not implement any of the other (non-Statement) API resources in xAPI (like the State, ActivityProfile, AgentProfile)
 
 Such products claim that they "support xAPI" and are sometimes portrayed as "simpler than SCORM".
 
