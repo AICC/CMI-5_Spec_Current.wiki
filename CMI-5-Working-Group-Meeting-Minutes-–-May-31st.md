@@ -6,6 +6,7 @@ cmi5 Working Group Meeting Minutes – May 31st
 * Mark Grant (Independent)
 * Christopher Thompson (Medcom, Inc.)
 * Scott Martin (ADL)
+* (Complete Attendee list pending....)
 
 **<u>Notes</u>**
 
