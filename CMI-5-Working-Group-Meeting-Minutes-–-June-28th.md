@@ -17,9 +17,11 @@ cmi5 Working Group Meeting Minutes – June 28th
 
 The group reviewed the the draft xAPI/TinCan/launch/package vs cmi5 comparison document prepared by Art Werkenthin following the June 7th Meeting.
 
-The
+The group discussed adding a "problem statement" to the comparison document and discussed how to best reach target audience(s).
 
-**Use case where cmi5** 
+**cmi5 Solutions** 
+
+The group recapped last week's meeting describing use cases where cmi5 provides optimal solutions. Specifically in the launch and tracking of the same learning activity (for the same learner/registration) in different environments (mobile app, browser, text messaging, etc.)
 
 **Updated GoToWebinar (Web conferencing) Information**
 
