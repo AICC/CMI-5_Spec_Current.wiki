@@ -35,6 +35,7 @@ https://attendee.gotowebinar.com/register/7685442641624643843
 
 
 **No Meeting July 5th**
+
 The cmi5 working group will not meet on July 5th due to vacation schedules associated with the US July 4th holiday.
 
 The group will resume meeting the following week at the normal time (Friday 10:30am US Eastern Time)
