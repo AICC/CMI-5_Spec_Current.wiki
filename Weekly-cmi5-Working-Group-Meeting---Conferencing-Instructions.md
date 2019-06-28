@@ -14,7 +14,7 @@ Every Friday, 10:30am US Eastern Time
 
 Click link below to register 
 
-* https://attendee.gotowebinar.com/register/8392581449472211201
+* https://attendee.gotowebinar.com/register/7685442641624643843
 
 
 ***
