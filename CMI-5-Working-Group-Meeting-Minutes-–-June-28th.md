@@ -30,7 +30,7 @@ It is time to (Re)register for the cmi5 GoToWebinar (at the previous link has ex
 https://attendee.gotowebinar.com/register/7685442641624643843
 
 * Note that this registration is good until May 2020
-* [cmi5 conferencing instructions (wiki)](https://github.com/AICC/CMI-5_Spec_Current/wiki/Weekly-cmi5-Working-Group-Meeting---Conferencing-Instructions)
+* Also note that current cmi5 conferencing registration can always found at [this wiki link](https://github.com/AICC/CMI-5_Spec_Current/wiki/Weekly-cmi5-Working-Group-Meeting---Conferencing-Instructions)
 
 
 
