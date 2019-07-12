@@ -7,7 +7,9 @@ cmi5 Working Group Meeting Minutes – June 28th
 * Art Werkenthin (RISC, Inc.)
 * Mark Grant (Independent)
 * Christopher Thompson (Medcom, Inc.)
-* (Complete Attendee list pending....)
+* Dennis Hall (Learning Templates)
+* David Pesce (Exputo)
+* Henry Ryng (InXsol)
 
 **<u>Notes</u>**
 
