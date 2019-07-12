@@ -15,6 +15,8 @@ cmi5 Working Group Meeting Minutes – July 12th
 
 **<u>Notes</u>**
 
+Minutes currently being compiled..
+
 ***
 
 ----
