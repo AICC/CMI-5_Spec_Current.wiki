@@ -4,12 +4,14 @@ cmi5 Working Group Meeting Minutes – July 12th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
+* Scott Martin (ADL)
 * Art Werkenthin (RISC, Inc.)
 * Mark Grant (Independent)
 * Christopher Thompson (Medcom, Inc.)
 * Dennis Hall (Learning Templates)
 * David Pesce (Exputo)
 * Henry Ryng (InXsol)
+
 
 **<u>Notes</u>**
 
