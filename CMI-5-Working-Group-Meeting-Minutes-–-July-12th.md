@@ -15,9 +15,13 @@ cmi5 Working Group Meeting Minutes – July 12th
 
 **<u>Notes</u>**
 
-Minutes currently being compiled..
 
 ***
+
+The group discussed amplifying the definition of "Registration" in cmi5 spec as follows:
+
+> **Registration:** An enrollment instance of a learner in a course. (a Registration ID uniquely identifies this). The registration ID persists throughout the course progress to completion and during review of a completed course.  A new registration created is for new enrollment instances (such as recurrent courses or re-taking courses).
+
 
 ----
 
