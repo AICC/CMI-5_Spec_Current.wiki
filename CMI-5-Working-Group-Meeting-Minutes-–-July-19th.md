@@ -37,6 +37,11 @@ The group continued to revise the executive summary portion of the document.  Cu
 
 > Please Note: There has been some confusion on the use of the terms “xAPI” vs. “TinCan” with relation to the packaging of xAPI content for an LMS.  This package is not defined in the xAPI Specification and the only known documentation of this package is in the “TinCan” document discussed above.  Therefore, for the remainder of this document we will refer to that package as “TinCan”.
 
+**cmi5 Registration Clarified Definition**
+
+The group agreed on the following revised language to clarify the definition of "Registration" in the cmi5 spec.
+
+> **Registration:**  An enrollment instance of a learner in a course. (a registration ID uniquely identifies this). The registration ID persists throughout the course progress to completion and during review of a completed course. A new registration is created for new enrollment instances (such as recurrent courses or re-taking courses).
 
 
 ***
