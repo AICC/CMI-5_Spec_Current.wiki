@@ -19,7 +19,7 @@ The group reviewed the last changes to executive summary portion of the document
 
 The comparison document discussion lead to another discussion on succinctly crystallizing what cmi5 is.
 
-The group review the "What is cmi5?" introduction statement on the website (http://aicc.github.io/CMI-5_Spec_Current/) and discussed ideas for better "one-liners" to introduce cmi5.  These are intended to create interest and get the audience to what to learn more about cmi5 details.
+The group reviewed the "What is cmi5?" introduction statement on the website (http://aicc.github.io/CMI-5_Spec_Current/) and discussed ideas for better "one-liners" to introduce cmi5.  These are intended to create interest and get the audience to what to learn more about cmi5 details.
 
 * cmi5 is a new technology SCORM replacement that uses xAPI
 * cmi5 is a new “plug-n-play” standard for replacing SCORM with xAPI
