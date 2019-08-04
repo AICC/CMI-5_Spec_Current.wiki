@@ -15,8 +15,9 @@ cmi5 Working Group Meeting Minutes – August 2nd
 
 The group discussed the differences between the "tincan.xml" and "cmi5.xml" manifest files. (which is not currently in the comparison table)
 
-* tincan.xml apparently defines only one Launchable learning activity (i.e. an AU) - cmi5.xml allows for multiple AU's
+* tincan.xml apparently defines only one Launch able learning learning activity (i.e. an AU) - cmi5.xml allows for multiple AU's
 * tincan.xml can contain references to content resources (i.e. files that are part of the learning content) - cmi5.xml only contains the entry point for each AU
+* tincan.xml can contain a "flat list" of learning activity definitions (only one being launch able) - cmi5.xml has a hierarchical ("block" or folder) structure with multiple, launch able, learning activities (i.e. AU's).
 
 See Rustici Document _[Incorporating a TinCan LRS into an LMS](http://scorm.com/wp-content/assets/tincandocs/Incorporating-a-Tin-Can-LRS-into-an-LMS.pdf?_ga=2.243301701.1371999490.1564960126-327530084.1563913446)_
 
