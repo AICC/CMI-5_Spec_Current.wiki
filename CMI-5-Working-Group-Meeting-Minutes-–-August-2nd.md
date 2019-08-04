@@ -22,7 +22,7 @@ Based on the discussion, it appears that the major differences between the two a
 * tincan.xml can contain references to content resources (i.e. files that are part of the learning content) - cmi5.xml only contains the entry point for each AU
 * tincan.xml can contain a "flat list" of learning activity definitions (only one being launchable) - cmi5.xml has a hierarchical ("block" or folder) structure with multiple, launch able, learning activities (i.e. AU's).
 
-The group agreed that more research on the tincan.xml file documentation and current practices for its usage was needed to accurately define differences.
+The group agreed that more research on the tincan.xml file documentation and current practices for its usage was needed to more precisely define the differences.
 
 
 **cmi5 Specification Errata**
