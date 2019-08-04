@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – August 2nd
 
 **cmi5 vs TinCan "Package" comparison document**
 
-The group discussed the differences between the "tincan.xml" and "cmi5.xml" manifest files. (which is not currently in the comparison table).   With exception of the XSD, documentation regarding specific usage of tincan.xml elements is not very detailed.  See Rustici Document _[Incorporating a TinCan LRS into an LMS](http://scorm.com/wp-content/assets/tincandocs/Incorporating-a-Tin-Can-LRS-into-an-LMS.pdf?_ga=2.243301701.1371999490.1564960126-327530084.1563913446)_
+The group discussed the differences between the "tincan.xml" and "cmi5.xml" manifest files. (which is not currently in the comparison table).   With exception of the XSD, documentation regarding specific usage of tincan.xml elements is not very detailed.  See Rustici Document _[Incorporating a TinCan LRS into an LMS](https://github.com/RusticiSoftware/launch/blob/master/lms_lrs.md)_
 
 
 Based on the discussion, it appears that the major differences between the two are as follows:
