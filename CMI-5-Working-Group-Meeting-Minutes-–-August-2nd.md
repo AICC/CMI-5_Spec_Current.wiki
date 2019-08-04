@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – August 2nd
 
 **cmi5 vs TinCan "Package" comparison document**
 
-The group discussed the differences between the "tincan.xml" and "cmi5.xml" manifest files. (which is not currently in the comparison table)
+The group discussed the differences between the "tincan.xml" and "cmi5.xml" manifest files. (which is not currently in the comparison table). 
 
 * tincan.xml apparently defines only one Launch able learning learning activity (i.e. an AU) - cmi5.xml allows for multiple AU's
 * tincan.xml can contain references to content resources (i.e. files that are part of the learning content) - cmi5.xml only contains the entry point for each AU
