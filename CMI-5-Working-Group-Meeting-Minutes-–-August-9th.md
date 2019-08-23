@@ -2,7 +2,7 @@ cmi5 Working Group Meeting Minutes – August 9th
 
 **<u>Notes</u>**
 
-## cmi5 working group did not meet on – August 9th due to low attendance - meetings will resume next week
+## cmi5 working group did not meet on August 9th due to low attendance - meetings will resume next week
 
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
