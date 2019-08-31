@@ -10,6 +10,9 @@ cmi5 Working Group Meeting Minutes – August 30th
 * Dennis Hall (Learning Templates)
 * Art Werkenthin (RISC, inc)
 
+
+---
+
 **<u>Notes</u>**
 
 **Issue #597 How to implement the concept of "attempt" #597**
@@ -28,8 +31,6 @@ cmi5 figured prominently at iFest 2019 this week.  The group reviewed Andy Johns
 
 * https://adlnet.gov/public/uploads/2020-adl-baa-cmi5.pdf
 
-
-***
 
 ----
 
