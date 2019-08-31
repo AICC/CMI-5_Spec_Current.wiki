@@ -31,7 +31,6 @@ cmi5 figured prominently at iFest 2019 this week.  The group reviewed Andy Johns
 
 * https://adlnet.gov/public/uploads/2020-adl-baa-cmi5.pdf
 
-
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
