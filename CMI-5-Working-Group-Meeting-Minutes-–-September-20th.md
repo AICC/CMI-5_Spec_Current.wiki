@@ -14,10 +14,7 @@ cmi5 Working Group Meeting Minutes – September 20th
 
 * cmi5 is on ADAPT Framework's development road map
 * Other organizations plan to adopt cmi5 based on DoD recommendations
-* The group reviewed the IEEE/LTSC structure of xAPI related activities. The P9274.1.1 (xAPI) Work Group is a spinoff of the work of the xAPI Technical Working Group. There are three components
-1. P92741.1 (Base Spec)
-1. P92741.2 9 (Profile Spec)  
-1. P9274.2 (Individual Profiles) (cmi5 is a one of profile specs)
+* The group reviewed the IEEE/LTSC structure of xAPI related activities. The P9274.1.1 (xAPI) Work Group is a spinoff of the work of the xAPI Technical Working Group. There are three components: 1) P92741.1 (Base Spec), 2) P92741.2 9 (Profile Spec), 3) P9274.2 (Individual Profiles) (cmi5 is a one of profile specs)
 * See  http://sites.ieee.org/sagroups-9274-1-1/ for details
 * The group added descriptions for the following items in the Tin Can Package vs. cmi5 comparison document (table)
 
