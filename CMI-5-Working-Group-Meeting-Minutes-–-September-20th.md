@@ -8,7 +8,6 @@ cmi5 Working Group Meeting Minutes – September 20th
 * David Pesce (Exputo)
 * Henry Ryng (inXsol)
 * Dennis Hall (Learning Templates)
-... Complete attend list pending....
 
 **<u>Notes</u>**
 
