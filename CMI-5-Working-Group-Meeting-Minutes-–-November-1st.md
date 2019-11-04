@@ -28,6 +28,8 @@ The group added the following sections.
 
 The document will be uploaded to the aicc.github.io site for final review and formatting. 
 
+http://aicc.github.io/CMI-5_Spec_Current/tincan/
+
 The next meeting will the group will return to working on the cmi5 narrative presentation.
 
 
