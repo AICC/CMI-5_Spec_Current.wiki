@@ -6,7 +6,7 @@ cmi5 Working Group Meeting Minutes – November 8th
 * Florian Tolk (ADL)
 * Mark Grant (Independent)
 * Henry Ryng (InXSol)
-* Christopher Thompson
+* Christopher Thompson (Medcom, Inc.)
 
 
 
