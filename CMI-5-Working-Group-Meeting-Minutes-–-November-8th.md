@@ -5,7 +5,9 @@ cmi5 Working Group Meeting Minutes – November 8th
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
 * Mark Grant (Independent)
-* Complete Attendee List Pending....
+* Henry Ryng (InXSol)
+* Christopher Thompson
+
 
 
 **<u>Notes</u>**
