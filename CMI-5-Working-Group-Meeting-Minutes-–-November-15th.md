@@ -17,6 +17,6 @@ The group finished the cmi5 vs "TinCan Package" document and agreed to publish i
 
 The group agreed to work on following sections for the site next:
 
-* Example implementation scenarios using the cmi5 library - 
+* Example implementation scenarios using the cmi5 library
 * Examples course structure scenarios for cmi5.xml
 
