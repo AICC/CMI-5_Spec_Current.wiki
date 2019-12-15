@@ -1,9 +1,6 @@
 One HTML Example for each scenario.
-
 -   Hello World
-
 -   Simple Completed
-
 -   Passed/Failed
 
 **[How to use]{.underline}. (Hello world -- Scenario \#1)**
