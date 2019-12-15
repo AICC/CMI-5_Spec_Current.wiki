@@ -8,6 +8,6 @@ _**Note: The following are "informal" working documents used for collaboration b
 * [[(Indexed) cmi5 Conformance Testing Requirements Draft | (Indexed) cmi5 Conformance Testing Requirements Draft]]
 * [[cmi5 Conformance Testing Procedures Draft | cmi5 Conformance Testing Procedures Draft]]
 * [[MeetingNotes-Feb-02-2018 | MeetingNotes-Feb-02-2018]]
-
+* [[cmi5 Client Library Usage Draft | Client Library Usage Draft]]
 ***
 
