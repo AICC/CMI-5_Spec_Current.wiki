@@ -10,9 +10,7 @@ cmi5 Working Group Meeting Minutes – December 13th
 
 **<u>Notes</u>**
 
-The group updated the draft language for cmi5 Client Library Usage/best practices (for github.io site) as follows:
-
-
+The group added the following to the cmi5 Client Library Usage/best practices (for github.io site) for the 2 remaining scenarios (#2 and #3) as follows:
 
 
 **[How to use] (Simple Completed -- Scenario \#2)**
