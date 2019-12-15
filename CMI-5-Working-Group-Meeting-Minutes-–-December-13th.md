@@ -10,8 +10,6 @@ cmi5 Working Group Meeting Minutes – December 13th
 
 **<u>Notes</u>**
 
-See https://github.com/AICC/CMI-5_Spec_Current/wiki/Client-Library-Usage-Draft for the current draft
-
 The group added the following to the cmi5 Client Library Usage/best practices (for github.io site) for the 2 remaining scenarios (#2 and #3) as follows (See https://github.com/AICC/CMI-5_Spec_Current/wiki/Client-Library-Usage-Draft for the current draft)
 
 
