@@ -1,9 +1,24 @@
+cmi5 Working Group Meeting Minutes – December 6th
+
+**<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Florian Tolk (ADL)
+* Mark Grant (Independent)
+* Art Werkenthin (RISC, inc)
+* Dennis Hall (Learning Templates)
+* David Pesce (Exputo)
+* Henry Ryng (inXSOL)
+
+**<u>Notes</u>**
+
+The group updated the draft language for cmi5 Client Library Usage/best practices (for github.io site) as follows:
+
 One HTML Example for each scenario.
 -   Hello World
 -   Simple Completed
 -   Passed/Failed
 
-**[How to use]{.underline}. (Hello world -- Scenario \#1)**
+**How to use (Hello world -- Scenario \#1)**
 
 1.  **Include a reference to the ADL wrapper library.** This is
     available from the ADL Github site - See
@@ -23,12 +38,16 @@ One HTML Example for each scenario.
 > \<script src=\"Scripts/cmi5Wrapper.js\"\>\</script\>
 
 4.  **Parse launch parameters passed on the URL Launch line and set
-    properties of the cmi5 controller**.
-> 
+    properties of the cmi5 controlle**r.
+
     cmi5Controller.setEndPoint(parse(\"endpoint\"));
+
     cmi5Controller.setFetchUrl(parse(\"fetch\"));
+
     cmi5Controller.setRegistration(parse(\"registration\"));
+
     cmi5Controller.setActivityId(parse(\"activityid\"));
+
     cmi5Controller.setActor(parse(\"actor\"));
 
 5.  **Call the *cmi5Controller.startUp()* method.** Two call back
@@ -67,3 +86,7 @@ One HTML Example for each scenario.
         alert, etc)
 
 8.  **Add reference to FinishAU() in your UI for learner exit event.**
+
+
+
+
