@@ -17,7 +17,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
     available from the ADL Github site
     * See <https://github.com/adlnet/xAPIWrapper/tree/master/dist> ).
 
-`*\<script src=\"Scripts/xapiwrapper.min.js\"\>\</script\>*`
+           `<script src="Scripts/xapiwrapper.min.js"></script>`
 
 2.  **Include a reference to cmi5Controller.js.** This is available from
     the ADL Github site
