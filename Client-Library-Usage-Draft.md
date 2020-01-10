@@ -1,9 +1,9 @@
-One HTML Example for each scenario.
+Here are 3 common examples for using the cmi5 client library.
 -   Hello World
 -   Simple Completed
 -   Passed/Failed
 
-**How to use (Hello world -- Scenario \#1)**
+**Example #1 Hello world**
 
 In this scenario, we will implement the bare minimum for a cmi5 enabled AU (content).  Launch and exit.
 
@@ -56,7 +56,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
     -   The langstring used by the AU ( Example: \"en-US\" )
 
     -   The actitityType (Example:
-        \"http://adlnet.gov/expapi/activities/assessment\")
+        \"http://adlnet.gov/expapi/activities/assessment")
 
     -   The name of the AU (Example: "ADL AU Example 1\")
 
@@ -65,7 +65,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
 
     d.  Issue the initialized Statement
 
-    e.  SendStatement(\"Initialized\");
+> SendStatement(\"Initialized\");
 
 7.  **Create the "startUpError" function**.
 
@@ -74,8 +74,10 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
 
 8.  **Add reference to FinishAU() in your UI for learner exit event.**
 
-**[How to use]{.underline}. (Simple Completed -- Scenario \#2)**
+**Example #2 Simple Completed**
 
+In this scenario, the learner views or does all of the relevant activities in an AU presentation and exits.
+ 
 Steps 1 -- 7 (Same as Scenario \#1)
 
 8.  When learner finishes all activities - Send Completed Statement --
@@ -84,7 +86,7 @@ Steps 1 -- 7 (Same as Scenario \#1)
 
 9.  Add reference to FinishAU() in your UI for learner exit event.
 
-**[How to use]{.underline}. (Pass/Failed -- Scenario \#3)**
+**Example #3  Pass/Failed**
 
 In this scenario, the learner will be assessed in a scored activity. The
 activity has a MasteryScore associated with it from the course
