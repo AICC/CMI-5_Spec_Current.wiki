@@ -40,12 +40,11 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
            cmi5Controller.setActor(parse("actor"));<BR> 
 
 
-5.  **Call the *cmi5Controller.startUp()* method.** Two call back
-    functions are passed:
+5.  **Call the *cmi5Controller.startUp()* method.** Two call back functions are passed:
 
-    1. **cmi5Ready**\...\...This function is called once the controllerhas fetched the authorization token, read the State document, and the agent Profile.
+    1. **cmi5Ready**... This function is called once the controller has fetched the authorization token, read the State document, and the agent Profile.
 
-    2. **startUpError**\...This function is called if the *startUp()* method detects an error.
+    2. **startUpError**...This function is called if the *startUp()* method detects an error.
 
 6.  **Create the "cmi5Ready" function.**
 
@@ -70,13 +69,13 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
 
 In this scenario, the learner views or does all of the relevant activities in an AU presentation and exits.
  
-Steps 1 -- 7 (Same as Scenario \#1)
+***Steps 1 thru  7 (Same as Scenario #1)***
 
-8.  When learner finishes all activities - Send Completed Statement --
+8. When learner finishes all activities - Send Completed Statement --
 
            SendStatement("Completed");
 
-9.  Add reference to FinishAU() in your UI for learner exit event.
+9. Add reference to FinishAU() in your UI for learner exit event.
 
 ### **Example #3  Pass/Failed**
 
@@ -84,7 +83,7 @@ In this scenario, the learner will be assessed in a scored activity. The
 activity has a MasteryScore associated with it from the course
 structure.
 
-***Steps 1 -- 7 (Same as Scenario \#1)***
+***Steps 1 thru 7 (Same as Scenario #1)***
 
 8.  Get the MasteryScore
 
