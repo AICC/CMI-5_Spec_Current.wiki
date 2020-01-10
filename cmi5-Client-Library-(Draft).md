@@ -69,7 +69,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
 
 In this scenario, the learner views or does all of the relevant activities in an AU presentation and exits.
  
-***Steps 1 thru  7 (Same as Scenario #1)***
+***Steps 1 thru  7 (Same as Example #1)***
 
 8. When learner finishes all activities - Send Completed Statement --
 
@@ -83,7 +83,7 @@ In this scenario, the learner will be assessed in a scored activity. The
 activity has a MasteryScore associated with it from the course
 structure.
 
-***Steps 1 thru 7 (Same as Scenario #1)***
+***Steps 1 thru 7 (Same as Example #1)***
 
 8.  Get the MasteryScore
 
