@@ -1,3 +1,9 @@
+## cmi5 client library 
+
+A cmi5 client library is available for enabling cmi5 support in content to work with a cmi5 conformant LMS (Learning Management System).  The library is available at the following gitHub site:
+
+* https://github.com/adlnet/cmi5-Client-Library
+
 Here are 3 common examples for using the cmi5 client library.
 -   Hello World
 -   Simple Completed
@@ -11,7 +17,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
     available from the ADL Github site
     * See <https://github.com/adlnet/xAPIWrapper/tree/master/dist> ).
 
-> *\<script src=\"Scripts/xapiwrapper.min.js\"\>\</script\>*
+`*\<script src=\"Scripts/xapiwrapper.min.js\"\>\</script\>*`
 
 2.  **Include a reference to cmi5Controller.js.** This is available from
     the ADL Github site
