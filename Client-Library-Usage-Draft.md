@@ -5,6 +5,8 @@ One HTML Example for each scenario.
 
 **[How to use]{.underline}. (Hello world -- Scenario \#1)**
 
+In this scenario, we will implement the bare minimum for a cmi5 enabled AU (content).  Launch and exit.
+
 1.  **Include a reference to the ADL wrapper library.** This is
     available from the ADL Github site - See
     <https://github.com/adlnet/xAPIWrapper/tree/master/dist> ).
