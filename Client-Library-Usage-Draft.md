@@ -3,29 +3,29 @@ One HTML Example for each scenario.
 -   Simple Completed
 -   Passed/Failed
 
-**[How to use]{.underline}. (Hello world -- Scenario \#1)**
+**How to use (Hello world -- Scenario \#1)**
 
 In this scenario, we will implement the bare minimum for a cmi5 enabled AU (content).  Launch and exit.
 
 1.  **Include a reference to the ADL wrapper library.** This is
-    available from the ADL Github site - See
-    <https://github.com/adlnet/xAPIWrapper/tree/master/dist> ).
+    available from the ADL Github site
+    * See <https://github.com/adlnet/xAPIWrapper/tree/master/dist> ).
 
 > *\<script src=\"Scripts/xapiwrapper.min.js\"\>\</script\>*
 
 2.  **Include a reference to cmi5Controller.js.** This is available from
-    the ADL Github site - See
-    <https://github.com/adlnet/cmi5-Client-Library/tree/master/Examples/Scripts>
+    the ADL Github site
+    * See  <https://github.com/adlnet/cmi5-Client-Library/tree/master/Examples/Scripts>
 
 > \<script src=\"Scripts/cmi5Controller.js\"\>\</script\>
 
-3.  **Include a reference to cmi5Wrapper.js.** See
-    <https://github.com/adlnet/cmi5-Client-Library/tree/master/Examples/Scripts>
+3.  **Include a reference to cmi5Wrapper.js.**
+    * See  <https://github.com/adlnet/cmi5-Client-Library/tree/master/Examples/Scripts>
 
 > \<script src=\"Scripts/cmi5Wrapper.js\"\>\</script\>
 
 4.  **Parse launch parameters passed on the URL Launch line and set
-    properties of the cmi5 controlle**r.
+    properties of the cmi5 controller**.
 
     cmi5Controller.setEndPoint(parse(\"endpoint\"));
 
@@ -41,7 +41,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
     functions are passed:
 
     a.  **cmi5Ready**\...\...This function is called once the controller
-        has fetched the authorization token, read the State document and
+        has fetched the authorization token, read the State document, and
         the agent Profile.
 
     b.  **startUpError**\...This function is called if the *startUp()*
