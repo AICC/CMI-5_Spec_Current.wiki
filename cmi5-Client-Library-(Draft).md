@@ -9,7 +9,7 @@ Here are 3 common examples for using the cmi5 client library.
 -   Simple Completed
 -   Passed/Failed
 
-**Example #1 Hello world**
+### **Example #1 Hello world**
 
 In this scenario, we will implement the bare minimum for a cmi5 enabled AU (content).  Launch and exit.
 
@@ -66,7 +66,7 @@ In this scenario, we will implement the bare minimum for a cmi5 enabled AU (cont
 
 8.  **Add reference to FinishAU() in your UI for learner exit event.**
 
-**Example #2 Simple Completed**
+### **Example #2 Simple Completed**
 
 In this scenario, the learner views or does all of the relevant activities in an AU presentation and exits.
  
@@ -74,11 +74,11 @@ Steps 1 -- 7 (Same as Scenario \#1)
 
 8.  When learner finishes all activities - Send Completed Statement --
 
-> *SendStatement(\"Completed\");*
+           SendStatement("Completed");
 
 9.  Add reference to FinishAU() in your UI for learner exit event.
 
-**Example #3  Pass/Failed**
+### **Example #3  Pass/Failed**
 
 In this scenario, the learner will be assessed in a scored activity. The
 activity has a MasteryScore associated with it from the course
@@ -88,20 +88,16 @@ structure.
 
 8.  Get the MasteryScore
 
-> var score = cmi5Controller.getMasteryScore();
+           var score = cmi5Controller.getMasteryScore();
 
 9.  Assess Learner (Learner performs assessment activity)
 
 10. Judge Score -- Based on Score , Send Statement:
 
-> *if (score \>= cmi5Controller.getMasteryScore()) {*
->
-> *SendStatement(\"Passed\", score);*
->
-> *} else {*
->
-> *SendStatement(\"Failed\", score);*
->
-> *}*
+           if (score >= cmi5Controller.getMasteryScore()) {
+               SendStatement("Passed", score);
+           } else {
+               SendStatement("Failed", score);
+           }
 
 11. Add reference to FinishAU() in your UI for learner exit event.
