@@ -7,7 +7,7 @@ A cmi5 client library is available for enabling cmi5 support in content to work 
 Here are 3 common examples for using the cmi5 client library.
 -   [Hello World](#Example-1-Hello-world)
 -   [Simple Completed](#Example-2-Simple-Completed)
--   [Passed/Failed](#Example=3-Pass/Failed)
+-   [Passed/Failed](#Example-3-Pass/Failed)
 
 ### **Example #1 Hello world**
 
