@@ -5,7 +5,7 @@ A cmi5 client library is available for enabling cmi5 support in content to work 
 * https://github.com/adlnet/cmi5-Client-Library
 
 Here are 3 common examples for using the cmi5 client library.
--   [Hello World](#Example-#1-Hello-world)
+-   [Hello World](#Example-1-Hello-world)
 -   Simple Completed
 -   Passed/Failed
 
