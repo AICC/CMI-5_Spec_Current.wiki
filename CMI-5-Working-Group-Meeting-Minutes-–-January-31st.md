@@ -25,7 +25,7 @@ The "passed/failed" HTML/JavaScript example is already complete.  Art Werkenthin
 
 **(cmi5) jsonld - xAPI Profile**
 
-The group reviewed the cmi5 jsonld (see below) after some questions were raised about how it s profile "id" (identified by xAPI context category) was inconsistent with the cmi5 specification
+The group reviewed the cmi5 jsonld (see below) after some questions were raised about how it s profile "id" (identified by xAPI context category) was inconsistent with the cmi5 specification.  The group is concerned that cmi5 adopters may become confused by the jsonld and incorrectly implement cmi5.  
 
 *  https://github.com/adlnet/xapi-authored-profiles/blob/master/cmi5/cmi5.jsonld
 
@@ -38,8 +38,6 @@ In the cmi5 specification (which is the authoritative document) the it defined a
 > 9.6.2.1 cmi5 Category Activity
 
 > An Activity object with an "id" of "https://w3id.org/xapi/cmi5/context/categories/cmi5" in the "category" context activities list to be used in cmi5 defined statements as described in section 7.1.3.
-
-The group is concerned that cmi5 adopters may become confused by the jsonld and incorrectly implement cmi5.  
 
 Next week the group will begin review the cmi5 jsonld and propose changes to correct this and other errors and ensure it is completely consistent with the cmi5 specification.  This will likely include:
 
