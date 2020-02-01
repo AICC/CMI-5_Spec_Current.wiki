@@ -25,7 +25,7 @@ The "passed/failed" HTML/JavaScript example is already complete.  Art Werkenthin
 
 **(cmi5) jsonld - xAPI Profile**
 
-The group reviewed the cmi5 jsonld (see below) after some questions were raised about how it s profile "id" (identified by xAPI context/categories) was inconsistent with tthe cmi5 specification
+The group reviewed the cmi5 jsonld (see below) after some questions were raised about how it s profile "id" (identified by xAPI context category) was inconsistent with the cmi5 specification
 
 *  https://github.com/adlnet/xapi-authored-profiles/blob/master/cmi5/cmi5.jsonld
 
