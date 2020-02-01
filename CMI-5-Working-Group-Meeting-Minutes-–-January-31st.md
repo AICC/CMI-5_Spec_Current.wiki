@@ -39,8 +39,11 @@ In the cmi5 specification (which is the authoritative document) the it defined a
 
 > An Activity object with an "id" of "https://w3id.org/xapi/cmi5/context/categories/cmi5" in the "category" context activities list to be used in cmi5 defined statements as described in section 7.1.3.
 
-Next week the group will begin review the cmi5 jsonld and propose changes to correct this and other errors and ensure it is completely consistent with the cmi5 specification.  This will likely include:
+Next week the group will begin review the cmi5 jsonld and propose changes to correct this issue and ensure it is completely consistent with the cmi5 specification.  
 
+These changes will include:
+
+* Fixing all incorrect xAPI identifiers/values for cmi5 
 * Adding references to the specific locations in the spec
 * Adding comments to clarify usage
 * Updating profile descriptive language
