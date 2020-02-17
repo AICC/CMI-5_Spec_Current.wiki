@@ -25,7 +25,11 @@ The cmi5 jsonld was originally considered a "draft" and did not get much review.
 
 **3. Remove Templates & Patterns** - The xapi-profiles templates/patterns are likely not correct and updating them manually (without tools) would likely be error prone.  Given how it is very early in the adoption of the xapi-profile specification, it is better to remove them now and add them back in later when tools are available (see note #5).
 
-**4. Add scope notes to explain Authoritative sources and version id alignment** -  
+**4. Add scope notes to explain Authoritative sources and version id alignment** - Add scope notes to explain in key places that:
+
+* The cmi5 specification is the authoritative source of truth should there be any conflict (with xapi-profile for cmi5)
+* The cmi5 specification has conditional behavior that cannot be defined in the jsonld schema and explain what those behaviors are (or reference parts of the cmi5 specification that explain those behaviors)
+* In future revisions of the cmi5 specification, the Profile ID will likely be changed to follow the Profile ID convention in the xapi-profiles specification. 
 
 **5. After xAPI Profile Server design is finalized - add new templates & patterns** - Once the design of the xAPI profile is finalized, there will be a better understanding xapi-profiles specification implementation and possibly tools to make the process less error prone.  The xAPI Profile Server design is expected to be finalized in Q4 2020.
 
