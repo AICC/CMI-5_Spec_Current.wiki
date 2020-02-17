@@ -1,11 +1,17 @@
 cmi5 Working Group Meeting Minutes – February 14th
 
 **<u>Attendees</u>**
-* Bill McDonald (Working Group Leader)
-* Andy Johnson (ADL)
-* Florian Tolk (ADL)
-
-(Complete attendee list pending...)
+Bill McDonald (Working Group Leader)
+Andy Johnson (ADL)
+Florian Tolk (ADL)
+Marcus Birtwhislte (ADL)
+Jason Haag (Veracity)
+Mark Grant (Independent)
+Henry Ryng (InXSol)
+Dennis Hall (Learning Templates)
+Art Werkenthin (RISC, inc)
+David Pesce (Exputo)
+Christopher Thompson (Medcom, Inc.)
 
 ---
 
