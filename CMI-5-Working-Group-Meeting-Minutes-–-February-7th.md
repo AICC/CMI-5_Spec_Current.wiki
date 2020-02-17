@@ -4,8 +4,11 @@ cmi5 Working Group Meeting Minutes – February 7th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
-
-(Complete attendee list pending...)
+* Marcus Birtwhislte (ADL)
+* Mark Grant (Independent)
+* Henry Ryng (InXSol)
+* Dennis Hall (Learning Templates)
+* Art Werkenthin (RISC, inc)
 
 ---
 
