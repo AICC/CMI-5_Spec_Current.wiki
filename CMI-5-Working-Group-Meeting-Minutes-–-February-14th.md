@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – February 14th
 
 **(cmi5) jsonld - xAPI Profile**
 
-The group reviewed the cmi5 (jsonld) profile (see below) with Jason Haag (xapi-profiles specification expert) to understand what changes would be necessary to make the profile accurately reflect the cmi5 :
+The group reviewed the cmi5 (jsonld) profile (see below) with Jason Haag (xapi-profiles specification expert) to understand what changes would be necessary to make the profile accurately reflect the cmi5 specification:
 
 * https://github.com/adlnet/xapi-authored-profiles/blob/master/cmi5/cmi5.jsonld
 
@@ -23,9 +23,11 @@ The cmi5 jsonld was originally considered a "draft" and did not get much review.
 
 **2. Profile ID versioning**- In the xapi-profiles specification, The profile ID version number is appended to the profile ID and will be updated throughout the cmi5 jsonld with the correct cmi5  context category id (e.g. "https://w3id.org/xapi/cmi5/context/categories/cmi5/v1.0")
 
-**3. Remove Templates & Patterns - 
+**3. Remove Templates & Patterns** - The xapi-profiles templates/patterns are likely not correct and updating them manually (without tools) would likely be error prone.  Given how it is very early in the adoption of the xapi-profile specification, it is better to remove them now and add them back in later when tools are available (see note #5).
 
-**4. After xAPI Profile Server design is finalized - add new templates & patterns** - Once the design of the xAPI profile is finalized, there will be a better understanding xapi-profiles specification implementation and possibly tools to make the process less error prone.
+**4. Add scope notes to explain Authoritative sources and version id alignment** -  
+
+**5. After xAPI Profile Server design is finalized - add new templates & patterns** - Once the design of the xAPI profile is finalized, there will be a better understanding xapi-profiles specification implementation and possibly tools to make the process less error prone.  The xAPI Profile Server design is expected to be finalized in Q4 2020.
 
 
 
