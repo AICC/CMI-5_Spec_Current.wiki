@@ -23,6 +23,10 @@ The group discussed how to better align the xAPI-profiles ID for future revision
 
 The group began making corrections and adding scope note per last meeting's discussions.  
 
+Current draft:
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-%28JSON-LD%29--for-xAPI-Profile-%28DRAFT%29
+
 ----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
