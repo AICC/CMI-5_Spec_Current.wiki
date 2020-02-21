@@ -5,12 +5,7 @@ cmi5 Working Group Meeting Minutes – February 21st
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
-* Mark Grant (Independent)
-* Henry Ryng (InXSol)
-* Dennis Hall (Learning Templates)
-* David Pesce (Exputo)
-
-(Complete attendee list pending)
+* (Complete attendee list pending)
 ---
 
 **<u>Notes</u>**
