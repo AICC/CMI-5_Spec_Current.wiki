@@ -5,10 +5,12 @@ cmi5 Working Group Meeting Minutes – February 28th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
+* Marcus Birtwhislte (ADL)
 * Mark Grant (Independent)
 * Henry Ryng (InXSol)
-* Art Werkenthin (RISC, inc)
 * David Pesce (Exputo)
+* Dennis Hall (Learning Templates)
+* Christopher Thompson
 
 **<u>Notes</u>**
 
@@ -17,8 +19,6 @@ cmi5 Working Group Meeting Minutes – February 28th
 The group continued making corrections and adding scope notes per last meeting's discussions.  
 
 Current draft:
-
-https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-%28JSON-LD%29--for-xAPI-Profile-%28DRAFT%29
 
 ----
 
