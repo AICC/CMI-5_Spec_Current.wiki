@@ -48,7 +48,7 @@ As result of the cmi5 jsonld the discovered that the definition of "Block" needs
 > Block: A grouping of AU's and/or other Blocks (nesting).
 
 
-[**See current cmi5 jsonld draft*](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-(JSON-LD)--for-xAPI-Profile-(DRAFT))
+[**See current cmi5 jsonld draft**](https://github.com/AICC/CMI-5_Spec_Current/wiki/cmi5-(JSON-LD)--for-xAPI-Profile-(DRAFT))
 
 ----
 
