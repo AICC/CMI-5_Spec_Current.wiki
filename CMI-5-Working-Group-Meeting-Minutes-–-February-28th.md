@@ -18,6 +18,18 @@ cmi5 Working Group Meeting Minutes – February 28th
 
 The group continued making corrections and adding scope notes per last meeting's discussions.  
 
+**cmi5 Spec Clarification**
+
+As result of the cmi5 jsonld the discovered that the definition of "Block" needs further clarification in the cmi5 spec. The following clarification was proposed:
+
+> Block: A grouping of AU's and/or other Blocks (nesting).
+
+COURSE
+   "exactMatch": [ "http://adlnet.gov/expapi/activities/course" ],
+
+Used to map the concept of course to other profiles….
+
+
 Current draft:
 
 ----
