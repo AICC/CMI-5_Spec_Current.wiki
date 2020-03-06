@@ -26,7 +26,7 @@ In the course of this review the group encountered an issue with the cmi5 spec's
 
 After much discussion, the group agreed on the following actions:
 
-1. Create an issue for changes in the next cmi5 spec release. See **cmi5 Spec Issue - #600 Relocate moveOn to contextActivities.other[]**
+1. Create an issue for changes in the next cmi5 spec release. See [cmi5 Spec Issue - #600 Relocate moveOn to contextActivities.other[]](https://github.com/AICC/CMI-5_Spec_Current/issues/600)
 
 2. Reference this issue in xAPI-Authored profiles 
 
