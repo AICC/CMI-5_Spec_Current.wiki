@@ -14,7 +14,7 @@ cmi5 Working Group Meeting Minutes – March 6th
 
 **<u>Notes</u>**
 
-**(cmi5) jsonld - Profile updates**
+**(cmi5) jsonld - Profile updates / future cmi5 spec release**
 
 The group continued making corrections and adding scope notes per last meeting's discussions working on the "concepts" array.  
 
@@ -28,9 +28,11 @@ After much discussion, the group agreed on the following actions:
 
 1. Create an issue for changes in the next cmi5 spec release. See [cmi5 Spec Issue - #600 Relocate moveOn to contextActivities.other[]](https://github.com/AICC/CMI-5_Spec_Current/issues/600)
 
-2. Reference this issue in xAPI-Authored profiles 
+2. Reference this issue in [xAPI-Authored profiles](https://github.com/adlnet/xapi-authored-profiles/issues/84)
 
-2. Continue to update the cmi5 jsonld to reflect the current cmi5 spec (quartz).  moveOn objects 
+3. Continue to update the cmi5 jsonld to reflect the current cmi5 spec (quartz).  The current cmi5 specification (while not optimal) is still compliant with xAPI profile server.  moveOn objects in contextActivities.categories[] will be defined in "patterns" or "templates".  When the next cmi5 spec version is released (TBD) a new cmi5 jsonld version will be added xAPI authored profiles.
+
+
 
 
 
