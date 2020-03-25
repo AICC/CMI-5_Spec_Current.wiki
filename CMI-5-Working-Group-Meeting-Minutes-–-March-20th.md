@@ -1,0 +1,23 @@
+cmi5 Working Group Meeting Minutes – March 20th
+
+**<u>Attendees</u>**
+
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Dennis Hall (Learning Templates)
+* (Complete Attendee list pending...)
+
+**<u>Notes</u>**
+
+(Notes pending...)
+
+----
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
