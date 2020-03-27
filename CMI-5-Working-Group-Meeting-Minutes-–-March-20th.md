@@ -6,11 +6,15 @@ cmi5 Working Group Meeting Minutes – March 20th
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
 * Dennis Hall (Learning Templates)
-* (Complete Attendee list pending...)
+* Mark Grant (Independent)
+* Dennis Hall (Learning Templates)
+* Henry Ryng (INXSOL)
+* Chris Xanthos (Epignosis)
+
 
 **<u>Notes</u>**
 
-(Notes pending...)
+The grouped reviewed cmi5 adoption and discussed the DAVE (Data Analytics and Visualization Environment) project.
 
 ----
 
