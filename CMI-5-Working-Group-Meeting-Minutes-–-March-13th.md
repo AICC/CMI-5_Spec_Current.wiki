@@ -7,7 +7,6 @@ cmi5 Working Group Meeting Minutes – March 13th
 * Florian Tolk (ADL)
 * Dennis Hall (Learning Templates)
 * Art Werkenthin (RISC, inc)
-* (Complete Attendee list pending...)
 
 **<u>Notes</u>**
 
