@@ -22,11 +22,11 @@ The discussion of the "cmi5 narrative" presentation from last year was resumed. 
 
 **#1 - There should be four separate presentations** - segmented as follows:
 
-* **cmi5 benefits** - A presentation that goes deep on the benefits of cmi5.  We have materials for this but they are on the context of "cmi5 vs SCORM" or "cmi5 vs TinCan".
+* **cmi5 benefits** - A presentation that goes deep on the benefits of cmi5.  We have materials for this but they are on the context of "cmi5 vs SCORM" or "cmi5 vs TinCan".  This presentation should also emphasize how cmi5 is a the best way to "map xAPI to the LMS".
 
 * **An xAPI Primer** - A presentation that describes how xAPI works in general terms.  (Since xAPI knowledge is a "prerequisite" for cmi5).  Surprisingly, there does not seem not seem to be much out there on this. 
 
-* **cmi5 for LMS developers** - A presentation giving the high level process and scope of for adding cmi5 capability to an LMS
+* **cmi5 for LMS developers** - A presentation giving the high level process and scope of for adding cmi5 capability to an LMS.
 
 * **cmi5 for Authoring Tool Developers** -   A presentation giving the high level process and scope of for adding cmi5 capability to authoring tools. (The audience for this would also include "Content Coders")  This presentation could reference the cmi5 content library for examples but would not necessarily be a "cookbook" (the cmi5 content library samples already do that).
 
