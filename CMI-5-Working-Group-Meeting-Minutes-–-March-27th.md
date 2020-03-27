@@ -20,11 +20,11 @@ cmi5 Working Group Meeting Minutes – March 27th
 
 The discussion of the "cmi5 narrative" presentation from last year was resumed.  The group reviewed the PowerPoint Deck created by Dennis Hall and made the following suggestions:
 
-**#1 - There should be four separate presentations**
+**#1 - There should be four separate presentations** - segmented as follows:
 
-* **cmi5 benefits** - A presentation that goes into detail on the benefits of cmi5.  We have materials for this but they are on the context of "cmi5 vs SCORM" or "cmi5 vs TinCan"
+* **cmi5 benefits** - A presentation that goes deep on the benefits of cmi5.  We have materials for this but they are on the context of "cmi5 vs SCORM" or "cmi5 vs TinCan".
 
-* **An xAPI Primer** - A presentation that describes how to implement xAPI in general terms.  (Since xAPI knowledge is a "prerequisite" for cmi5)
+* **An xAPI Primer** - A presentation that describes how xAPI works in general terms for the LMS use case.  (Since xAPI knowledge is a "prerequisite" for cmi5).  Surprisingly, there does not seem not seem to be much out there on this. 
 
 * **cmi5 for LMS developers** - A presentation giving the high level process and scope of for adding cmi5 capability to an LMS
 
@@ -32,6 +32,10 @@ The discussion of the "cmi5 narrative" presentation from last year was resumed. 
 
 
 **#2 - The process chart needs to show a "Waived" decision tree** - The cmi5 process chart does a very good job of giving an overview of what is required but needs to show how issuing a "Waived" statement is a decision and it's Yes/No path.
+
+**_Next Steps_**
+
+The group will focus on the LMS developer oriented presentation first.  At the next meeting group will update
 
 ----
 
