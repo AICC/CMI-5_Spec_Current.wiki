@@ -24,7 +24,7 @@ The discussion of the "cmi5 narrative" presentation from last year was resumed. 
 
 * **cmi5 benefits** - A presentation that goes deep on the benefits of cmi5.  We have materials for this but they are on the context of "cmi5 vs SCORM" or "cmi5 vs TinCan".
 
-* **An xAPI Primer** - A presentation that describes how xAPI works in general terms for the LMS use case.  (Since xAPI knowledge is a "prerequisite" for cmi5).  Surprisingly, there does not seem not seem to be much out there on this. 
+* **An xAPI Primer** - A presentation that describes how xAPI works in general terms.  (Since xAPI knowledge is a "prerequisite" for cmi5).  Surprisingly, there does not seem not seem to be much out there on this. 
 
 * **cmi5 for LMS developers** - A presentation giving the high level process and scope of for adding cmi5 capability to an LMS
 
@@ -35,7 +35,7 @@ The discussion of the "cmi5 narrative" presentation from last year was resumed. 
 
 **_Next Steps_**
 
-The group will focus on the LMS developer oriented presentation first.  At the next meeting group will update
+The group will focus on the LMS developer oriented presentation first.  At the next meeting group will update process chart for a "Waived" decision path.
 
 ----
 
