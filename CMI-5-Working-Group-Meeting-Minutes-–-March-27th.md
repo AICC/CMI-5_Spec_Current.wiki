@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – March 27th
 * Dennis Hall (Learning Templates)
 * Henry Ryng (INXSOL)
 * Chris Xanthos (Epignosis)
-* Christopher Thompson ()
+* Christopher Thompson (Medcom, Inc.)
 
 
 **<u>Notes</u>**
