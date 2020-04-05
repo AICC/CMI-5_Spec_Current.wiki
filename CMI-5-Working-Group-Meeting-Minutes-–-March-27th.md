@@ -5,13 +5,13 @@ cmi5 Working Group Meeting Minutes – March 27th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
+* Marcus Birtwhislte (ADL)
 * Dennis Hall (Learning Templates)
 * Mark Grant (Independent)
 * Dennis Hall (Learning Templates)
 * Henry Ryng (INXSOL)
 * Chris Xanthos (Epignosis)
 * Christopher Thompson ()
-(Complete attendee list pending...)
 
 
 **<u>Notes</u>**
