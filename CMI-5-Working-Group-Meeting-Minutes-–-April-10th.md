@@ -5,13 +5,13 @@ cmi5 Working Group Meeting Minutes – April 10th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
+* Marcus Birtwhislte (ADL)
 * David Pesce (Exputo)
 * Mark Grant (Independent)
 * Henry Ryng (INXSOL)
+* Patrick Selby (Lexis Nexis)
 * Christopher Thompson (Medcom, Inc.)
 * Matty Kahler (Articulate)
-
-(Complete attendee List pending..)
 
 **<u>Notes</u>**
 
