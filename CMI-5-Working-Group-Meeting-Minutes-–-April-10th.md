@@ -23,7 +23,7 @@ The group discussed topics related AU re-entry after completion or mastery (Incl
 
 * The notion of “attempts” does not map to cmi5 AU sessions. If an AU has a judged activity (quiz) it would have to management attempts using its state.  Once it sends a passed statement, it cannot revise mastery.
 
-* When a learner completes or passes an AU and then returns to review, the AU could use it's state (or query the LRS for previous statements).  The LMS a
+* When a learner completes or passes an AU and then returns to review, the AU could use it's state (or query the LRS for previous statements).  The LMS also provides a "Review mode" parameter which the AU could also use for this purpose.
 
 ----
 
