@@ -14,8 +14,7 @@ cmi5 Working Group Meeting Minutes – April 17th
 
 **<u>Notes</u>**
 
-(Meeting notes are currently begin compiled)
-
+The group continued its discussion on LMS course processing flow and related flow chart.
 
 ----
 
