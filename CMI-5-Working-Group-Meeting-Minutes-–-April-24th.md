@@ -1,0 +1,40 @@
+cmi5 Working Group Meeting Minutes – April 24th
+
+**<u>Attendees</u>**
+
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Dennis Hall (Learning Templates)
+* Mark Grant (Independent)
+* Henry Ryng (INXSOL)
+* Geir Fuhre Pettersen (Conexus)
+* Christopher Thompson (Medcom, Inc.)
+
+( Complete Attendee list being compiled...)
+
+**<u>Notes</u>**
+
+**LMS Course Process Flow**
+
+The group continued its discussion on LMS course processing flow and related flow chart.  Adding initial course evaluation flow (on enrollment).
+
+**cmi5 spec clarifications**
+
+The group discussed possible clarifications for the following items:
+
+1.  **Confusing terminology** - The spec indicates that the AU "records statements" in multiple places.  The word "records" is confusing because the LRS records statements.  An more appropriate term for the AU transmitting xAPI statement data would be the word "sends" (i.e. the AU "sends statements")
+
+1.  **Confusing terminology - "AU records statements" ** - The spec indicates that the AU "records statements" in multiple places.  The word "records" is confusing because the LRS records statements.  An more appropriate term for the AU transmitting xAPI statement data would be the word "sends" (i.e. the AU "sends statements")
+
+
+
+----
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
