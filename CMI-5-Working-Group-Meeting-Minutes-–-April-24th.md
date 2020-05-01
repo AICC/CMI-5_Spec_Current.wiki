@@ -25,10 +25,13 @@ The group discussed possible clarifications for the following items:
 
 1.  **Confusing terminology - "AU records statements"** - The spec indicates that the AU "records statements" in multiple places.  The word "records" is confusing because the LRS records statements.  An more appropriate term for the AU transmitting xAPI statement data would be the word "sends" (i.e. the AU "sends statements")
 
-1.  **Inconsistent conformance language for Passed Statement** - In _Section 9.3.4 Passed_, the "AU Obligations" row does on not contain a statement limiting the number of Passed statements to one per registration.  Although this is also covered in _Section 9.3. Verbs_ , it should be consistent with _Section 9.3.3 Completed_ which states the following for "AU Obligations":
+1.  **Inconsistent conformance language for Passed Statement** - In _Section 9.3.4 Passed_, the "AU Obligations" row does on not contain a statement limiting the number of Passed statements to one per registration. It should be consistent with _Section 9.3.3 Completed_.  So Section 9.3.4 should changed as follows:
 
-> ... The AU MUST NOT issue multiple statements with "Completed" for the same AU within a given AU session or course registration for a given learner.
+> ... The AU MUST NOT issue multiple statements with "Passed" for the same AU within a given AU session or course registration for a given learner.
 
+It important to note that adding such language does not change spec requirements as _Section 9.3. Verbs_ clearly states the following: 
+
+> **_Only one "Passed" cmi5 defined statement is allowed per registration._**
 
 ----
 
