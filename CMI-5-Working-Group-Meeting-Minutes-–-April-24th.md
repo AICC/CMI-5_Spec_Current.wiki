@@ -19,7 +19,7 @@ cmi5 Working Group Meeting Minutes – April 24th
 
 The group continued its discussion on LMS course processing flow and related flow chart.  Adding initial course evaluation flow (on enrollment).
 
-**cmi5 spec clarifications**
+**cmi5 Spec Clarifications**
 
 The group discussed possible clarifications for the following items:
 
