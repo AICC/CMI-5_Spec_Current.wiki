@@ -10,8 +10,8 @@ cmi5 Working Group Meeting Minutes – April 24th
 * Henry Ryng (INXSOL)
 * Geir Fuhre Pettersen (Conexus)
 * Christopher Thompson (Medcom, Inc.)
+* David Pesce (Exputo)
 
-( Complete Attendee list being compiled...)
 
 **<u>Notes</u>**
 
