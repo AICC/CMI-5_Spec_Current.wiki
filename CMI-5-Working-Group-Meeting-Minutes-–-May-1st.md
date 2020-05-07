@@ -24,7 +24,7 @@ The group agreed to spec clarifications discussed in the last meeting.  The foll
 
 **cmi5 narrative**
 
-The group discussed adding "in scope" and "out of scope" talking points for the LMS developer presentation to provide more content for the audience.
+The group continued to update the LMS course process flow chart and discussed adding "in scope" and "out of scope" talking points for the LMS developer presentation to provide more content for the audience.
 
 > What cmi5 is...
 
