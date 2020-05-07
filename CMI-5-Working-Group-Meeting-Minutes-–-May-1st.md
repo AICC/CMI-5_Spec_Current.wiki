@@ -16,7 +16,22 @@ cmi5 Working Group Meeting Minutes – May 1st
 
 **<u>Notes</u>**
 
-Meeting notes are currently being compiled...
+**cmi5 spec clarifications**
+
+The group agreed to spec clarifications discussed in the last meeting.  The following pull request was created as result for final approval at the next meeting.
+
+* [Pull Request #601 - AU "sends" statements / 1 Passed per Registration](https://github.com/AICC/CMI-5_Spec_Current/pull/601)
+
+**cmi5 narrative**
+
+The group discussed adding "in scope" and "out of scope" talking points for the LMS developer presentation to provide more content for the audience.
+
+> What cmi5 is...
+
+> What cmi5 is NOT
+> 1. Defining UI, etc.
+> 2. Course enrollment rules
+> 3. Course review process
 
 
 ----
