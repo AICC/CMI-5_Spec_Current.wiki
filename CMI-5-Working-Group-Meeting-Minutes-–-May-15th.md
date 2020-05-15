@@ -18,10 +18,25 @@ cmi5 Working Group Meeting Minutes – May 15th
 
 **<u>Notes</u>**
 
+**cmi5 Test Suite - Request for Proposals - New process**
 
-**cmi5 narrative LMS flow**
+The ADL is using a new process thru TREX (Training and Readiness Accelerator) to get proposals for cmi5 Test Suite development from the vendor community.  The project request includes the following:
+* An open Source cmi5 Player
+* cmi5 Content Examples and Authoring guide
+* A cmi5 Conformance Test Suite
+* Documentation (Usage and Analysis)
 
-The group began adding talking points for the the LMS Process flow chart, as follows:
+(see the following link):
+
+* https://nstxl.org/opportunity/advanced-distributed-learning-adl-initiative-cmi5-player-and-test-suite-pts-prototype-project/
+
+Submissions are due June 12, 2020.
+
+
+
+**cmi5 Narrative LMS flow**
+
+The group began adding talking points for the the LMS Process flow chart (one section per box) as follows:
 
 > <u>**Import Course Structure**</u>
 
