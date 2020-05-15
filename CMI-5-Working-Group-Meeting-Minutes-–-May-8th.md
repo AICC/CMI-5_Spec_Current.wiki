@@ -12,5 +12,7 @@ Attendee list pending...
 
 Minutes are still being compiled...
 
+**cmi5 Narrative Presentation**
 
+The group discussed building detailed description of each box on the LMS process flow.
 
