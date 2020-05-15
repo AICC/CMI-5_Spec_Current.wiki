@@ -10,8 +10,8 @@ cmi5 Working Group Meeting Minutes – May 1st
 * Dennis Hall (Learning Templates)
 * Mark Grant (Independent)
 * Henry Ryng (INXSOL)
-* Geir Fuhre Pettersen (Conexus)
 * David Pesce (Exputo)
+* Art Werkenthin (Risc, inc)
 
 
 **<u>Notes</u>**
