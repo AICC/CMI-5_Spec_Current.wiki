@@ -6,10 +6,11 @@ cmi5 Working Group Meeting Minutes – May 8th
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
 
+Attendee list pending...
 
 **<u>Notes</u>**
 
-Minutes are Still being compiled...
+Minutes are still being compiled...
 
 
 
