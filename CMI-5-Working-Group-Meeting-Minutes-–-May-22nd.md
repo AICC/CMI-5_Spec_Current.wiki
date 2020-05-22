@@ -32,51 +32,35 @@ The in preparation for this effort the group reviewed past working documents and
 * _cmi5 Testing Requirements Document - Working Draft_ 
     * https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_test_requirments.md
 
+**cmi5 Spec Errata**
+
+The group corrected reference errors and provided clarifying language for masteryScore per the following issue:
+* [Issue #603 - Clarification of masteryScore in the context of section 10.0.](https://github.com/AICC/CMI-5_Spec_Current/issues/603)
+
 
 **cmi5 Narrative LMS flow**
 
-The group began adding talking points for the the LMS Process flow chart (one section per box) as follows:
+The group added talking points for the the LMS Process flow chart (one section per box) as follows:
 
-> <u>**Import Course Structure**</u>
+> <u>Prepare for Launch</u>
 
-> * There are 3 import scenarios:
->     * ZIP file with media & manifest
->     * ZIP file with manifest only (referencing media)
->     * manifest only (referencing media)
-> * Copy media (if present in Zip file) and read manifest (cmi5.xml) file
-> * Get content metadata (URLs, Titles, launch parameters)
-> * Get content hierarchy (content grouped in blocks)
-> * Get course/block completion rules (called “moveOn” criteria)
+> LMS must create a state document with launch parameters -  See Sections (_____)
+
+> LMS must create an agent profile document with learner language preference specified (and may provide an audio on/off preference also). -  See Sections (_____)
+
+> LMS sends Launched Statement - See Sections (_____)
+
+> <u>Content Launch</u>
+> LMS must have a service (Fetch URL) to provide an authentication token for access to the LRS. See Sections (_____)
+> LMS creates a URL launch line with LRS connect string parameters (including a reference to the Fetch URL)
+> The LMS launches the content using one of the following methods:
+
+> 1. Redirects the Browser window to the launch URL 
+> 2. Redirect to an iFrame to the launch URL
+> 3. Spawns a new window 
+
 
 > See Sections (_____)
-
-> <u>**Assign Enrollment**</u>
-
-> * Create a unique registration id for each learner enrollment in the course.
-> See Sections (_____)
-
-> <u>**Check (initial) moveOn Rules**</u>
-
-> Upon enrollment the LMS needs to determine if any content (AU’s) has a default value for moveOn or is set to “NotApplicable”.  This will result in:
->    
-> * Individual AU’s being set to “Satisfied” (moveOn rule met)
-> * Entire course being set to “Satisfied” (moveOn rule met) if all AU’s Satisfied
-
-> It should also be noted that course developers may unintentionally create courses with all default settings that are automatically (completely) satisfied on enrollment. 
-> See Sections (_____)
-
-> <u>**Determine Launch Mode**</u>
-
-> Your LMS may have business rules for the following learner scenarios:
-
-> * Launch content initially
-> * Re-entering unfinished content
-> * Reviewing Content that has previously been completed 
-> * Previewing Content (without being evaluation)
-
-> Prior to launching content, you will need to create a “state document” specific to the launch.  Based on each scenario you will need to set the launchMode (in the state document) to the correct value (Normal, Review, or Browse).  
-> See Sections (_____)
-
 
 
 
