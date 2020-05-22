@@ -1,5 +1,7 @@
 ## cmi5 Testing Procedures Document (Working Draft - June 29, 2018)
 
+****Disclaimer: This is a working draft, do NOT implement systems based on this information.****
+
 _Disclaimers/Limits_
 
 
