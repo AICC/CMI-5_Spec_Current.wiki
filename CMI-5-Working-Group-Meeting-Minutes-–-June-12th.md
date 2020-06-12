@@ -10,9 +10,6 @@ cmi5 Working Group Meeting Minutes – June 12th
 * Henry Ryng (INXSOL)
 * Art Werkenthin (Risc, inc)
 
-Complete attend list being currently being compiled...
-
-
 **<u>Notes</u>**
 
 
