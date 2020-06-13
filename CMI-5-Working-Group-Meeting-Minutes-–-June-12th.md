@@ -22,13 +22,16 @@ The group continued to map out the flowchart for AU portion of the cmi5 narrativ
 
 While examining the AU process flow.  It was determined that the AU conformance language for moveOn caused a conflict that would require a spec change.  To address this issue the group agreed to the following:
 
-1.  Create a Spec Issue to address the problem in the next release of cmi5.
+1.  Create a Spec Issue to address the problem in the next release of cmi5. 
+
 2.  Add a new best practice to mitigate the problem in the meantime.
 
 Proposed Update for cmi5 Section 10 - moveOn  - AU Usage:
 
 > The AU MUST always respect this value and send appropriate statements (e.g. AU must send a completed statement and a passed statement if moveOn is set to “CompletedAndPassed”)
 > If the AU is unable to act on the moveOn value provided, it MUST gracefully exit and notify the learner that it cannot proceed.
+
+(See Issue #605 - Make AU support of moveOn criteria at runtime mandatory)
 
 New best practice for moveOn:
 
