@@ -5,10 +5,12 @@ cmi5 Working Group Meeting Minutes – June 19th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
+* Mike Hernandez (ADL)
 * Dennis Hall (Learning Templates)
-* David Pesce (Exputo)
 * Henry Ryng (INXSOL)
 * Art Werkenthin (Risc, inc)
+* Scott Powers (Meridian Knowledge Solutions)
+* Alan Mustafa	(The American University of Kurdistan)
 
 **<u>Notes</u>**
 
