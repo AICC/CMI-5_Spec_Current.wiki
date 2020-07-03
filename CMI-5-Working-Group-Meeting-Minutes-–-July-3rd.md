@@ -19,7 +19,7 @@ The group drafted the following XSD for the **_moveOnAllowed_** AU metadata elem
 
 >     <xs:attributeGroup ref="anyAttribute"/>
 >     <xs:attribute name="id" type="xs:anyURI" use="required"/>
->     <xs:attribute name="moveOnAllowed" default="NotApplicable">
+>     <xs:attribute name="moveOnAllowed" default="BothCompletedAndPassed">
 >       <xs:simpleType>
 >         <xs:restriction base="xs:string">
 >           <xs:enumeration value="Passed"/>
