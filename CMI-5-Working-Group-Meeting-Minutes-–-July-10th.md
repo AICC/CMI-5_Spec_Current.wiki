@@ -21,9 +21,7 @@ The group reviewed the proposal from last week to add an AU attribute the **_mov
 An alternative proposal was drafted to add a new **_moveOnAllowed_** element that would provide a list of supported moveOn values by the AU.
 
 > <xs:element name="moveOnAllowed">
-
 > <xs:complexType>
-
 > <xs:sequence>
 
 >   <xs:element name="Completed"          maxOccurs="1" minOccurs="0"/> 
