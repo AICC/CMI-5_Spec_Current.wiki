@@ -33,6 +33,15 @@ An alternative proposal was drafted to add a new **_moveOnAllowed_** element tha
 > < /xs:complexType ><br> 
 > < /xs:element ><br> 
 
+The group will continue to discuss the different 2 approaches at the next meeting:
+
+* **moveOnAllowed Expressed as Collection**
+     * Pro:  Much easier to understand (a simple list of moveOn values supported) 
+     * Con: Inconsistent with other AU Attributes (moveOn is an AU attribute)
+
+* **moveOnAllowed Expressed as Attribute**
+    * Pro:  Using a an AU attribute to express moveOnAllowed is consistent (with the moveOn attribute) 
+    * Con: Very Hard to understand/map (and does not necessarily express moveOn Rules)
 
 
 
