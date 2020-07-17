@@ -6,6 +6,7 @@ cmi5 Working Group Meeting Minutes –July 3rd
 * Andy Johnson (ADL)
 * Dennis Hall (LearningTemplates)
 * Peter Hawkins (Global Vision Media)
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
