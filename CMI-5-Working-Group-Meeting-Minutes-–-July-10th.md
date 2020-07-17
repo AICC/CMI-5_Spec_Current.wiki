@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes –July 3rd
+cmi5 Working Group Meeting Minutes –July 10th
 
 **<u>Attendees</u>**
 
@@ -6,9 +6,10 @@ cmi5 Working Group Meeting Minutes –July 3rd
 * Florian Tolk (ADL)
 * Matty Kahler (Articulate)
 * Art Werkenthin (RISC, Inc)
-* ... 
-* (Complete Meeting Attendee list currently being compiled)
-
+* Henry Ryng (inXSOL)
+* Jason Haag (Veracity)
+* Mike Hernandez (Design Interactive)
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
