@@ -1,16 +1,15 @@
-cmi5 Working Group Meeting Minutes –July 10th
+cmi5 Working Group Meeting Minutes – July 17th
 
 **<u>Attendees</u>**
 
 * Bill McDonald (Working Group Leader)
-* Florian Tolk (ADL)
+* Andy Johnson (ADL)
+* Marcus Birtwhistle (ADL)
 * Dennis Hall (LearningTemplates)
 * Art Werkenthin (RISC, Inc)
 * Henry Ryng (inXSOL)
 * Jason Haag (Veracity)
-* Mike Hernandez (Design Interactive)
 * Christopher Thompson (Medcom, Inc.)
-....  Complete attendee list being compiled
 
 **<u>Notes</u>**
 
