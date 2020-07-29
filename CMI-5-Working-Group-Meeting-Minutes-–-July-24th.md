@@ -4,12 +4,11 @@ cmi5 Working Group Meeting Minutes – July 24th
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Marcus Birtwhistle (ADL)
-* Dennis Hall (LearningTemplates)
+* Florian Tolk (ADL)
+* David Pesce (Exputo)
 * Art Werkenthin (RISC, Inc)
 * Henry Ryng (inXSOL)
 * Jason Haag (Veracity)
-* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
