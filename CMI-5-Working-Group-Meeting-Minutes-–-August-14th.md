@@ -30,7 +30,21 @@ The following issues were identified:
      * Drop down menus don't appear
      * A more "Bootstrappy" style sheet is needed
 2. The organization of the site is not readily obvious.
-     * One suggestion
+     * One suggestion to make the site map more like an open source library site
+
+           1. Getting Started
+                  a. What is it?
+                  b. What does it do?
+                  c. Comparisons
+           2. Documentation
+                  a. Detailed Comparisons
+                  b. CMI5 Spec
+                  c. Common Mistakes/FAQ/Best Practices
+           3. Code
+                  a. JSON examples
+                  b. cmi5 library
+           4. Got questions? (Github Issues)
+
 3. Other improvements were suggested:
      * Reduce the content on the home page (move content to other pages and add links)
      * Update the articles list for cmi5 
