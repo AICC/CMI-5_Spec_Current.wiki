@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – July 24th
+cmi5 Working Group Meeting Minutes – July 31st
 
 **<u>Attendees</u>**
 
