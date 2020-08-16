@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – July 24th
 
 **<u>Notes</u>**
 
-The group continued work on the AU Flow Chart Narrative.
+The restarted its work on the AU Flow Chart Narrative. 
 
 
 
