@@ -7,11 +7,11 @@ _Complete Attendee list currently being compiled..._
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * David Pesce (Exputo)
+* Mike Hernandez (Design Interactive)
 * Art Werkenthin (RISC, Inc)
 * Henry Ryng (inXSOL)
 * Jason Haag (Veracity)
-*
-*
+* Peter Hawkins (Global Vision Media)
 
 **<u>Notes</u>**
 
