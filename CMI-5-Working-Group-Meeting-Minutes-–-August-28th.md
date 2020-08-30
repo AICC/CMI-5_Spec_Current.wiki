@@ -24,7 +24,7 @@ See http://aicc.github.io/CMI-5_Spec_Current/flows/au-flow.html
 
 **cmi5 Authentication**
 
-An issue was raised with regard to authentication (see Issue ).  cmi5 currently specifies "basic auth" which is considered to be not secure enough by many developers.  The group determined that it will conduct a series of follow-on discussions to investigate authentication alternatives.
+An issue was raised with regard to authentication (see Issue #609 - https://github.com/AICC/CMI-5_Spec_Current/issues/609 ).  cmi5 currently specifies "basic auth" which is considered to be not secure enough by many developers.  The group determined that it will conduct a series of follow-on discussions to investigate authentication alternatives.
 
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
