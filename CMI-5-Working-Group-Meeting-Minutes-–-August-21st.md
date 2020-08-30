@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – August 21st
 * Art Werkenthin (RISC, Inc)
 * Henry Ryng (inXSOL)
 * Dennis Hall (Learning Templates)
-* Christopher Thompson
+* Christopher Thompson (Medcom, Inc.)
 
 
 **<u>Notes</u>**
