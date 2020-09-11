@@ -4,7 +4,14 @@ cmi5 Working Group Meeting Minutes – September 4th
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-
+* Florian Tolk (ADL)
+* Brian Miller (Rustici Sofware)
+* Ben Clark (Rustici Sofware)
+* Henry Ryng (InXSOL)
+* David Pesce (Exputo)
+* Henry Ryng (inXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Mike Hernandez (Design Interactive)	
 
 
 **<u>Notes</u>**
