@@ -1,33 +1,42 @@
-cmi5 Working Group Meeting Minutes – September 11th
+cmi5 Working Group Meeting Minutes – September 4th
 
-**<u>Attendees</u>**
+**Attendee**s
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-Attendee list still being compiled....
+* Florian Tolk (ADL)
+* Brian Miller (Rustici Sofware)
+* Ben Clark (Rustici Sofware)
+* Henry Ryng (InXSOL)
+* David Pesce (Exputo)
+* Henry Ryng (inXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Mike Hernandez (Design Interactive)
 
-**<u>Notes</u>**
-
+**Notes**
 
 **cmi5 Authentication**
 
-The group discussed possible future spec changes to allow different types of authentication headers by the AU in xAPI messages. 
+The group continued its discussion regard to authentication (see Issue #609 - https://github.com/AICC/CMI-5_Spec_Current/issues/609 ). cmi5 currently specifies "basic auth" which is considered problematic by some developers.
 
-Possible solutions include:
-1. cmi5 Version for course structure 
-2. Fetch URL data returned would specify Authorization Header scheme 
+The following topics were discussed:
 
-These solutions would still be problematic for legacy cmi5 AUs (content).
+* Although xAPI does not explicitly require a specific authentication header, cmi5 must in order to ensure interoperability.
 
-The issue that raised this discussion initially was that a developer did not have a tool set that could create listeners that accept would Basic authorization headers.   This issue is not widespread and providing for alternative authorization header schemes does not enhance security or appear to provide any other substantive advantages.  Should the situation change, the group will re-assess alternative authorization header schemes for future spec versions.
+* Regardless of which authorization headers are supported, the overall of flow of retrieving authentication token (using the Fetch URL, etc), should be kept the same.
 
+* Defining new authorization headers may affect support for cmi5 legacy content.
 
+* Support for "Basic Auth" may be problematic for some developers software library/framework limitations. (Basic Auth may have obsolescence issues)
 
+* If different authentication header types are required, the requirement for supporting them should be levied on the AU authoring tools/AU designers (not the LMS).
 
-**<u>All Previous cmi5 Meeting Minutes</u>** 
+* The authentication token's duration is specifically indicated for the length of a cmi5 sessions. It would be good to define a best practice for determining/specifying token duration.
+
+All Previous cmi5 Meeting Minutes
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
-**<u>cmi5 on GitHub:</u>** 
+cmi5 on GitHub:
 
 http://aicc.github.io/CMI-5_Spec_Current/
