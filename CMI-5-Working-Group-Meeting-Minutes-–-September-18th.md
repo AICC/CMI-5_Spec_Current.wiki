@@ -39,3 +39,7 @@ Update _Fetch URLs_ best practice
 > * The Fetch URL should not reuse auth tokens.
 > * The Fetch URL should return a 4xx HTTP error if an HTTP method other than POST is used.
 > * Since the Fetch URL can only be called once, the auth token should be stored in non-volatile storage (see best practice “Persist AU Session State”)
+
+
+See http://aicc.github.io/CMI-5_Spec_Current/best_practices/  for all cmi5 best practices.
+
