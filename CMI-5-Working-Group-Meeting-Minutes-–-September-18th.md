@@ -4,8 +4,14 @@ cmi5 Working Group Meeting Minutes – September 18th
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-*
-* **_Attendee list still being compiled...._**
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, inc)
+* Dennis Hall (Learning Templates)
+* Brian Miller (Rustici Software)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Mike Hernandez (Design Interactive)
+
 
 **<u>Notes</u>**
 
