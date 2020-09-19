@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – September 11th
 * David Pesce (Exputo)
 * Christopher Thompson (Medcom, Inc.)
 * Mike Hernandez (Design Interactive)
-* Scott Powers (Meridian KS)
+* Scott Powers (Meridian Knowledge Solutions)
 
 
 **<u>Notes</u>**
