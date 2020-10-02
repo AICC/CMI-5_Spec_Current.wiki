@@ -12,6 +12,8 @@ The group briefed the project team for cmi5 Player/Test Suite (See [cmi5 Player 
 * [cmi5 Testing Requirements Document - Working Draft](https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_test_requirments.md)
 
 
+
+
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
