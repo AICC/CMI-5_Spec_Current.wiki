@@ -12,6 +12,8 @@ Attendee list currently being compiled...
 
 The grouped discussed the recent ADL contract award for cmi5 Test Suite/Player development and briefly reviewed the cmi5 Testing Scenarios document.
 
+* See [Advanced Distributed Learning (ADL) Initiative cmi5 Player and Test Suite (PTS) Prototype Project](https://nstxl.org/opportunity/advanced-distributed-learning-adl-initiative-cmi5-player-and-test-suite-pts-prototype-project/)
+
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
