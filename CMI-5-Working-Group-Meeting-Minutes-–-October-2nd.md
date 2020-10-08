@@ -2,7 +2,19 @@ cmi5 Working Group Meeting Minutes – October 2nd
 
 **<u>Attendees</u>**
 
-* Attendee list currently being compiled...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Megan Bowe (Making Better)
+* Mike Hernandez (Design Interactive)
+* Simon Hsu (KeyBridge Technologies)
+* Brian Miller (Rustici Software)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Narender Kumar (Venture 7)
+* Tracy Cowan (Southwest Airlines)
+* Chris Mangione (Accenture Federal)
+* Laurie Johnson (Accenture Federal)
 
 **<u>Notes</u>**
 
