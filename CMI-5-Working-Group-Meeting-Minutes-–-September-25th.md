@@ -5,8 +5,17 @@ cmi5 Working Group Meeting Minutes – September 25th
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
-
-Attendee list currently being compiled...
+* Megan Bowe (Making Better)
+* Michelle Goodson 
+* Mike Hernandez (Design Interactive)
+* Simon Hsu (KeyBridge Technologies)
+* Brian Miller (Rustici Software)
+* David Pesce (Exputo)
+* Henry Ryng (InXSOL)
+* Richard Shipmon 
+* Stuart Simon (LSU Health New Orleans)
+* Christopher Thompson 
+* David Wang (KeyBridge Technologies)
 
 **<u>Notes</u>**
 
