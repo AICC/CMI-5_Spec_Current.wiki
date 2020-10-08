@@ -14,7 +14,7 @@ cmi5 Working Group Meeting Minutes – September 25th
 * Henry Ryng (InXSOL)
 * Richard Shipmon 
 * Stuart Simon (LSU Health New Orleans)
-* Christopher Thompson 
+* Christopher Thompson (Medcom, Inc.)
 * David Wang (KeyBridge Technologies)
 
 **<u>Notes</u>**
