@@ -11,8 +11,8 @@ Attendee list currently being compiled...
 The group resumed work on the cmi5 narrative (presentation) and re-defined the high level course outline as follows:
 
 * Module 1 - Conceptual Overview of cmi5
-* Module 2 - AU Implementation
-* Module 3 - LMS Implementation
+* Module 2 - AU Implementation - [Based on _cmi5 Implementation Flow for an LMS_](http://aicc.github.io/CMI-5_Spec_Current/flows/lms-flow.html)
+* Module 3 - LMS Implementation - [Based on _cmi5 Implementation Flow for an AU_](http://aicc.github.io/CMI-5_Spec_Current/flows/au-flow.html)
 
 The audience for the presentation is as follows:
 * Tool Developers (AU or LMS) - Primary Audience
