@@ -23,6 +23,9 @@ The group briefed the project team for cmi5 Player/Test Suite (See [cmi5 Player 
 * [cmi5 Conformance Testing Procedures Document (Working Draft - June 29, 2018)](https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_test_procedures.md)
 * [cmi5 Testing Requirements Document - Working Draft](https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_test_requirments.md)
 
+The project team discussed the following topics:
+* Automation for Human/UI interaction with the test suite
+* Semantic Versioning of cmi5 spec (a numeric mapping to the "rock names" used to name versions
 
 
 
