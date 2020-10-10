@@ -58,7 +58,14 @@ The group defined the following draft outline for module 1:
 >    * Session/State
 >    * cmi5 allowed statements
 
+**Objectives**
 
+The group reviewed the best practice for AU's to report on objectives.
+
+> Best Practice #1 – Use of Objectives
+> (Since Objectives usage outside of course structure is not defined.)
+
+> Objectives are defined for the course structure, but there is no language in the specification concerning their usage in statements. If an AU is using Objectives in statements, the best practice is to add the objective (with the same objective id provided in the course structure) to the context activities “parent” property as an activity type of (http://adlnet.gov/expapi/activities/objective) from the ADL vocabulary.
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
 
