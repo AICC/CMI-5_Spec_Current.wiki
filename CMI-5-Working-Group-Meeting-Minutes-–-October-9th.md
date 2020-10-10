@@ -1,14 +1,12 @@
 cmi5 Working Group Meeting Minutes – October 9th
 
 **<u>Attendees</u>**
-
-
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
 * Art Werkenthin (RISC, inc)
 * Megan Bowe (Making Better)
-* Mike Hernandez (Design Interactive)
+* Yifei Dong (KeyBridge Technologies)
 * Simon Hsu (KeyBridge Technologies)
 * Brian Miller (Rustici Software)
 * Henry Ryng (InXSOL)
