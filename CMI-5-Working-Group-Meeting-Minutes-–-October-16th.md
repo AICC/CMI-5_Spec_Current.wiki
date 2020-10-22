@@ -17,7 +17,7 @@ cmi5 Working Group Meeting Minutes – October 16th
 * Geir Fuhre Pettersen (Conexus)
 * David Mallette (Independent)
 * Brandon Billings (SAE)
-* Christopher Thompson
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
