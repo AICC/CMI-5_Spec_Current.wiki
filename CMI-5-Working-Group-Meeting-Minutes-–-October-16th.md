@@ -2,7 +2,22 @@ cmi5 Working Group Meeting Minutes – October 16th
 
 **<u>Attendees</u>**
 
-Attendee Currently being compiled...
+**<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Megan Bowe (Making Better)
+* Yifei Dong (KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
+* Brian Miller (Rustici Software)
+* Henry Ryng (InXSOL)
+* Tracy Cowan (Southwest Airlines)
+* Kevin Owens (University of Texas at Austin)
+* David Pesce (Exputo)
+* Geir Fuhre Pettersen (Conexus)
+* David Mallette (Independent)
+* Brandon Billings (SAE)
+* Christopher Thompson
 
 **<u>Notes</u>**
 
