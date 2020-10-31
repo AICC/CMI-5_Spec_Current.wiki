@@ -3,19 +3,15 @@ cmi5 Working Group Meeting Minutes – October 30th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Dennis Hall (LearningTemplates)
+* Florian Tolk (ADL) 
 * Megan Bowe (Making Better)
 * Yifei Dong (KeyBridge Technologies)
 * Simon Hsu (KeyBridge Technologies)
 * Brian Miller (Rustici Software)
-* Tammy Rutherford (Rustici Software)
-* Tim Edwards (Rustici Software)
 * Henry Ryng (InXSOL)
+* Tracy Cowan (Southwest Airlines)
 * Kevin Owens (University of Texas at Austin)
-* David Pesce (Exputo)
 * Geir Fuhre Pettersen (Conexus)
-* Brandon Billings (SAE)
-* Christopher Thompson (Medcom, Inc.)
 
 
 **<u>Notes</u>**
