@@ -24,6 +24,9 @@ cmi5 Working Group Meeting Minutes – October 30th
 
 The group resumed work on the cmi5 narrative (presentation):  _Module 1 - Conceptual Overview of cmi5_  focusing on the definitions for each item on the flow chart (Components and Roles)
 
+
+![cmi5 Conceptual Overview Chart](https://raw.githubusercontent.com/AICC/CMI-5_Spec_Current/gh-pages/images/cmi5-concept-overview-10-30-2020.png)
+
 **<u>Components<u/>**
 
 * **Course Package** – A ZIP with a course structure (see below) and, optionally, learning content media files.   
