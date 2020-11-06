@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – November 6th
 * Kevin Owens (University of Texas at Austin)
 * Geir Fuhre Pettersen (Conexus)
 * Mike Hernandez (Design Interactive)
-* Christopher Thompson ()
+* Christopher Thompson (Medcom, Inc.)
 * Eileen Quenin (Boeing)
 
 
