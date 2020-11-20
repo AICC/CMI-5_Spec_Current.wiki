@@ -25,11 +25,4 @@ The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern T
 * [cmi5-Working-Group-Meeting - Conferencing Instructions](https://github.com/AICC/CMI-5_Spec_Current/wiki/Weekly-cmi5-Working-Group-Meeting---Conferencing-Instructions)
 
 
-### Subscribe to cmi5 Mailing list
-* Email List (Managed by Mail Chimp) : http://eepurl.com/bjlA01
-
-### Working Documents
-The following are "informal" working documents used for collaboration between meetings.  
-* [[See cmi5 Group Working Documents|cmi5 Group Working Documents]]
-
 ***
