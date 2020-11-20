@@ -1,6 +1,8 @@
 cmi5 Working Group Meeting Minutes – November 13th
 
 **<u>Attendees</u>**
+
+_Complete Attendee List Currently being compiled ...._
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL) 
@@ -110,9 +112,6 @@ Example:
 **Session Management** - A session is a period of time marked by the launch of an AU (Learning Activity) until its termination. All statements made by the AU and the LMS during a session are identified with a Session ID. The LMS manages the creation of sessions. cmi5 has rules for specific statements that must be sent to the LRS in a session.
 
 **Extensibility** - cmi5 has statements specifically defined for completion, mastery, and session start/termination. However, AU's are not solely restricted to these statements. AU's may send additional statements for any other purpose as long those statements contain cmi5 session identification and are issued within an session.
-
-  [1]: media/image1.png {width="5.4294488188976375in" height="3.8383180227471567in"}
-
 
 -----
 
