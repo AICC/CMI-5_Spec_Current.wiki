@@ -64,23 +64,14 @@ The use case that the cmi5 profile is specifically designed for is one where the
 **<u>Process</u>**
 
 1.  Author creates one or more units of separately launchable learning content presentations (AU's) that can communicate using cmi5.
-
 2.  Author creates a course structure XML file that references the AU's URI location and provides Metadata for launch, description, and identification. The author also provides completion requirements rules.
-
 3.  The AU's resources may be referenced from an external host or be placed in a ZIP file along with the course structure XML.
-
 4.  Once the course package is completed, it is ready to be ingested into the LMS.
-
 5.  The administrator imports the course package either as a XML file or a ZIP file containing the XML and media files if any. (LMS copies stuff)
-
 6.  The administrator enrolls Learner(s) in the course associated with the imported course package. The enrollment is recorded in the LMS as a registration.
-
 7.  The learner initiates the launch of an AU by interacting with the LMS.
-
 8.  The LMS prepares launch data and records the launch in the LRS.
-
 9.  The LMS redirects the learner to the AU presentation.
-
 10. The learner interacts with the AU and the AU records activities, scores, mastery, and completion to the LRS
 
 **<u>Key cmi5 features</u>**
@@ -88,13 +79,9 @@ The use case that the cmi5 profile is specifically designed for is one where the
 **Launch Mechanism** - The Content (AU) is launched by LMS using a cmi defined Launch URL. The Launch URL is a URL to content with Query String Parameters which provides connectivity and authorization to the LRS. The Query String parameters provide the following:
 
 -   LRS location (end point)
-
 -   Learner Identifier (provided by the LMS)
-
 -   Activity ID (provided by the LMS to identify the AU)
-
 -   Registration (Provide by the LMS to indicate enrollment in a course)
-
 -   A "Fetch URL" for the AU to retrieve an authorization token for accessing the LRS
 
 Example:
