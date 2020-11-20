@@ -39,7 +39,8 @@ Since the xAPI specification is highly generalized to support many different use
 
 The use case that the cmi5 profile is specifically designed for is one where the learner launches the learning content/activity from the LMS user interface.
 
-![][1]
+![cmi5 Conceptual Overiew](https://raw.githubusercontent.com/AICC/CMI-5_Spec_Current/gh-pages/images/cmi5-concept-overview-11-20-2020.png)
+
 
 **<u>Components</u>**
 
