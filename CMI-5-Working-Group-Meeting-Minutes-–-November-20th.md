@@ -2,7 +2,6 @@ cmi5 Working Group Meeting Minutes – November 20th
 
 **<u>Attendees</u>**
 
-_Complete Attendee List Currently being compiled ...._
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL) 
@@ -12,8 +11,11 @@ _Complete Attendee List Currently being compiled ...._
 * Simon Hsu (KeyBridge Technologies)
 * Brian Miller (Rustici Software)
 * Henry Ryng (InXSOL)
-* Kevin Owens (University of Texas at Austin)
+* Ketan Patel
+* Christopher Thompson (Medcom, Inc.)
 * Geir Fuhre Pettersen (Conexus)
+
+
 
 
 **<u>Notes</u>**
