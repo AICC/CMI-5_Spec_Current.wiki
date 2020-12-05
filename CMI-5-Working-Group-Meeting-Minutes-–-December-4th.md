@@ -1,10 +1,6 @@
 cmi5 Working Group Meeting Minutes – December 4th
 
 **<u>Attendees</u>**
-
-_Complete Attendee List Currently being compiled ...._
-**<u>Attendees</u>**
-
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Dennis Hall (Learning Templates) 
