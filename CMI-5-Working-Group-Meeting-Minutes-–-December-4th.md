@@ -3,7 +3,19 @@ cmi5 Working Group Meeting Minutes – December 4th
 **<u>Attendees</u>**
 
 _Complete Attendee List Currently being compiled ...._
+**<u>Attendees</u>**
+
 * Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Dennis Hall (Learning Templates) 
+* Art Werkenthin (RISC, Inc)
+* Megan Bowe (Making Better)
+* Allyssa Thompson (KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
+* Brian Miller (Rustici Software)
+* Henry Ryng (InXSOL)
+* Geir Fuhre Pettersen (Conexus)
+* Kevin Owens ()
 
 **<u>Notes</u>**
 
