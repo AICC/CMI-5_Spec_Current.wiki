@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – December 4th
 * Brian Miller (Rustici Software)
 * Henry Ryng (InXSOL)
 * Geir Fuhre Pettersen (Conexus)
-* Kevin Owens ()
+* Kevin Owens (University of Texas at Austin)
 
 **<u>Notes</u>**
 
