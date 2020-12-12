@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – December 11th
 * Yifei Dong (KeyBridge Technologies)
 * Henry Ryng (InXSOL)
 * Geir Fuhre Pettersen (Conexus)
-* Christopher Thompson
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
