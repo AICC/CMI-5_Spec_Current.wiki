@@ -4,16 +4,15 @@ cmi5 Working Group Meeting Minutes – January 22nd
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
-* Dennis Hall (Learning Templates) 
+* Brian Miller (Rustici Software)
+* Ben Clark (Rustici Software)
 * Megan Bowe (Making Better)
 * Simon Hsu (KeyBridge Technologies)
 * Yifei Dong (KeyBridge Technologies)
 * Henry Ryng (InXSOL)
 * Geir Fuhre Pettersen (Conexus)
 * Christopher Thompson (Medcom, Inc.)
-* Shakhriyor Khudoyberdiev ()	
-* Christopher Krepich (KeyBridge Technologies)
-* Brian Duck (Duck Works, LLC.)
+* Kevin Owens (ARL University of Texas)
 
 
 **<u>Notes</u>**
