@@ -1,7 +1,23 @@
+cmi5 Working Group Meeting Minutes– February 5th
+
+**<u>Attendees</u>**
+
+* Attendee list currently unavailable....
+
+**<u>Notes</u>**
+
+**cmi5 Course Sequencing**
+
+The group agreed to table the discussion until more could be learned about the request from the US Army customers (which prompted the discussion last week)
+
+**cmi5 FAQ**
+
+The group continued its discussion from December 2020 on Frequently asked Questions for the cmi5 gitHub.io site.  The current draft is as follows:
+
+
+
 -----
-
-***
-
+-----
 
 1.  **Why was cmi5 created?** The cmi5 project was started as a result of efforts by the ADL and the AICC to harmonize the AICC and SCORM specifications which diverged and were no longer compatible. It soon became obvious that the effort would be better served by a complete replacement with more features and better technology (restful web services). The AICC started the effort in 2010 with SOAP and then redesigned the effort to leverage xAPI in 2012.
 
@@ -11,11 +27,11 @@
 
 4.  **Who is using cmi5? The following organizations are using cmi5:**
 
-      -   **US DoD (Dept. of Defense)** - Through DoD policy, the ADL (Advanced Distributed Learning Initiative) is recommending the use of cmi5 in its distributed learning solutions. Additionally, the ADL is developing tools/templates to provide support for cmi5 adopters inside and outside of the DoD.
+     -   **US DoD (Dept. of Defense)** - Through DoD policy, the ADL (Advanced Distributed Learning Initiative) is recommending the use of cmi5 in its distributed learning solutions. Additionally, the ADL is developing tools/templates to provide support for cmi5 adopters inside and outside of the DoD.
 
-      -   **LMS Vendors** -- See [this link] for LMS vendors currently supporting cmi5
+     -   **LMS Vendors** -- See [this link] for LMS vendors currently supporting cmi5
 
-      -   **Authoring Tool Vendors** -- See [this link] for Authoring Tool vendors currently supporting cmi5
+     -   **Authoring Tool Vendors** -- See [this link] for Authoring Tool vendors currently supporting cmi5
 
 5.  **Why are you using Basic Auth?** cmi5 is NOT using *Basic Auth* as a username/password encoding scheme. *Basic Auth* is used to provide a temporary "authorization" to the LRS (not authentication to the LRS). Authentication to the LRS is expected to be managed by the LMS or some other mechanism. With cmi5, a *Basic Auth* token is used in the HTTP header of xAPI requests made by the Learning Activity. *Basic Auth* (RFC 7235) was selected because it was the most widely used authentication for xAPI at the time the xAPI specification was created. Actual learner authentication is outside the scope of cmi5. 
 
@@ -29,5 +45,20 @@
   [this link]: https://aicc.github.io/CMI-5_Spec_Current/adoption/
   [see this link]: https://aicc.github.io/CMI-5_Spec_Current/client/
 
+
+
 -----
 -----
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
+
+
+-----
+
+***
