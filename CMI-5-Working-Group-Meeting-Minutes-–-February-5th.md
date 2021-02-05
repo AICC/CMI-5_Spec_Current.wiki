@@ -23,11 +23,11 @@
 
 7.  **Do I need an LMS to use cmi5 in my Learning content?** Yes. You cannot use cmi5 learning content without a cmi5 enabled LMS (or similar system). The system used to manage the learning content (LMS or otherwise) must have either a built-in LRS or provide integration with an LRS. In cmi5, the LMS provides special launch parameters that the learning content must use to connect to the correct LRS.
 
-8.  **How do I make my Learning Content cmi5 compliant?** The easiest way to make your learning content cmi5 compliant is to use an authoring tool that can generate a cmi5 package. If you have existing SCORM content (the source material), implementing cmi5 could be as easy as republishing the content as cmi5 from your authoring tool. If your Authoring tool does not support cmi5, contact your vendor and ask if cmi5 support is on their product roadmap! You can also can develop cmi5 capabilities yourself if you have the technical expertise to do so. There is an example runtime library available that makes implementation relatively easy for tool developers ([see this] link).
+8.  **How do I make my Learning Content cmi5 compliant?** The easiest way to make your learning content cmi5 compliant is to use an authoring tool that can generate a cmi5 package. If you have existing SCORM content (the source material), implementing cmi5 could be as easy as republishing the content as cmi5 from your authoring tool. If your Authoring tool does not support cmi5, contact your vendor and ask if cmi5 support is on their product roadmap! You can also can develop cmi5 capabilities yourself if you have the technical expertise to do so. There is an example runtime library available that makes implementation relatively easy for tool developers ([see this link]).
 
   [see spec for versioning]: https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_spec.md#revhistory
   [this link]: https://aicc.github.io/CMI-5_Spec_Current/adoption/
-  [see this]: https://aicc.github.io/CMI-5_Spec_Current/client/
+  [see this link]: https://aicc.github.io/CMI-5_Spec_Current/client/
 
 -----
 -----
