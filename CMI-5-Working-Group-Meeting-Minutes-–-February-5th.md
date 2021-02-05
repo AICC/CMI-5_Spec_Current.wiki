@@ -2,7 +2,7 @@ cmi5 Working Group Meeting Minutes– February 5th
 
 **<u>Attendees</u>**
 
-* Attendee list currently unavailable....
+Attendee list currently being compiled...
 
 **<u>Notes</u>**
 
