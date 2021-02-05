@@ -1,6 +1,7 @@
 cmi5 Working Group Meeting Minutes – January 29th
 
 **<u>Attendees</u>**
+
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
@@ -15,8 +16,6 @@ cmi5 Working Group Meeting Minutes – January 29th
 * George Vilches (JCA Solutions)
 * Richard Shipmon ()
 * Art Werkenthin (RISC, inc.)
-
-* Attendee list currently unavailable....
 
 **<u>Notes</u>**
 
