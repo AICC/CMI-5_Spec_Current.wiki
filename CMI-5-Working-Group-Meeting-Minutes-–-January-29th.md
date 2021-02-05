@@ -1,6 +1,20 @@
 cmi5 Working Group Meeting Minutes – January 29th
 
 **<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Ben Clark (Rustici Software)
+* Brian Miller (Rustici Software)
+* Kevin Owens (University Texas, Austin)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei Dong (KeyBridge Technologies)
+* Henry Ryng (InXSOL)
+* Geir Fuhre Pettersen (Conexus)
+* Christopher Thompson (Medcom, Inc.)
+* George Vilches (JCA Solutions)
+* Richard Shipmon ()
+* Art Werkenthin (RISC, inc.)
 
 * Attendee list currently unavailable....
 
