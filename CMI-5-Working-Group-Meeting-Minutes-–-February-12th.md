@@ -6,7 +6,7 @@
 * Ben Clark (Rustici Software)
 * Brian Miller (Rustici Software)
 * Megan Bowe (Making Better)
-* Brian Duck ()
+* Brian Duck (Duck Works, LLC.)
 * Kevin Owens (University Texas, Austin)
 * Simon Hsu (KeyBridge Technologies)
 * Yifei Dong (KeyBridge Technologies)
