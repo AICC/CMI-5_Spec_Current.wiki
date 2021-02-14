@@ -1,7 +1,20 @@
 **<u>Attendees</u>**
 
-Attendee list currently being compiled...
-
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Dennis Hall (Learning Templates)
+* Ben Clark (Rustici Software)
+* Brian Miller (Rustici Software)
+* Megan Bowe (Making Better)
+* Brian Duck ()
+* Kevin Owens (University Texas, Austin)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei Dong (KeyBridge Technologies)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* George Vilches (JCA Solutions)
+* Richard Shipmon (US Army -TRADOC)
+* Jack Bowden ()
 **<u>Notes</u>**
 
 
