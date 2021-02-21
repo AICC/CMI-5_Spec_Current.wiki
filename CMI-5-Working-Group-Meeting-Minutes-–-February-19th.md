@@ -42,7 +42,7 @@ Two approaches to defining collateralCredit were discussed:
 * Option #1 - If the learner satisfies a given AU then the AUs/Blocks listed for its collateralCredit are Waived
 * Option #2 - If the learner satisfies the AUs/Blocks listed for the collateralCredit of a Given AU, then the that AU is Waived
 
-The group determined that Option #1 was the most intuitive.
+The group determined that Option #1 was the most intuitive and drafted the following:
 
 _**collateralCredit**_
 * **Required:** No
@@ -62,6 +62,7 @@ _**collateralCredit**_
 > </ collateralCredits>
 
 
+Ne
 
 
 
