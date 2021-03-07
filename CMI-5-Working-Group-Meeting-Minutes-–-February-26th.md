@@ -1,7 +1,21 @@
 cmi5 Working Group Meeting Minutes – February 26th
 
 **<u>Attendees</u>**
-* Attendee list being compiled...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Art Werkenthin (RISC, inc)
+* Brian Miller (Rustici Software)
+* Megan Bowe (Making Better)
+* Brian Duck (Duck Works, LLC.)
+* Kevin Owens (University Texas, Austin)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei Dong (KeyBridge Technologies)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* George Vilches (JCA Solutions)
+* Jack Bowden ()
+* Carsten König ()
+
 
 **<u>Notes</u>**
 
