@@ -33,6 +33,9 @@ The group agreed to the following (clarifying) correction to be added to _Sectio
 >    * **langstring** – XSD definition : <xs:element name="langstring" maxOccurs="unbounded" minOccurs="1">
 >    * **objectiveReference** – XSD definition : <xs:element name="objectives" type="referencesObjectivesType" minOccurs="0"/>
 
+
+See Pull Request - https://github.com/AICC/CMI-5_Spec_Current/pull/611 
+
 -----
 -----
 
