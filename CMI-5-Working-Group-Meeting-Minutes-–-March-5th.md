@@ -30,7 +30,7 @@ The group agreed to the following (clarifying) correction to be added to _Sectio
 >    * **decimal** – XSD definition:  "xs:decimal"
 >    * **IRI** – XSD definition:  "xs:anyURI"
 >    * **string** –  XSD definition: "xs:string"
->    * **langstring** – XSD definition : <xs:element name="langstring" maxOccurs="unbounded" minOccurs="1">
+>    * **langstring** – XSD definition : <xs:element name="langstring" maxOccurs="unbounded" minOccurs="1"/>
 >    * **objectiveReference** – XSD definition : <xs:element name="objectives" type="referencesObjectivesType" minOccurs="0"/>
 
 
