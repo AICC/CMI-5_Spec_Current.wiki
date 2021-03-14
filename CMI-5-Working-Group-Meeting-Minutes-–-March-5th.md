@@ -13,8 +13,6 @@ cmi5 Working Group Meeting Minutes – March 5th
 
 **<u>Notes</u>**
 
-**cmi5 Course Sequencing**
-
 **cmi5 Course Structure Data Types**
 
 The group continued its discussion about "data types" in Section 13.1 not being explicitly defined in terms of the XSD  (referenced in the cmi5 spec at - https://w3id.org/xapi/profiles/cmi5/v1/CourseStructure.xsd).  
