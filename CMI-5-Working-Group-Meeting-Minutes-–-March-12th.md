@@ -8,39 +8,40 @@ Attendee list being compiled...
 
 **cmi5 Course Sequencing**
 
+The group continued its discussion of the course sequencing features for the course structure.  The group discussed the benefits of the following uses of the proposed collateralCredit property:
 
-AU only property?  (Block or AU)
-AU only List? (AU only)
-
-Option 1
-Property: Block or AU
-List: AU only
-
-Pro:  All AU’s in a block must be Satisfied before waiving (describe a group that will the waive the list)
-
-Con: 
+Option 1: 
+  * Property: Block or AU
+  * List: AU only
 
 Option 2
-Property: AU only
-List: AU only
+  * Property: AU only
+  * List: AU only
 
-collateralCredit
 
-Required: No
+The group determined that "Option 1" was preferable as it provided more flexibility.   Based on this discussion, the group updated the description for collateralCredit as follows:
 
-Data type: collateralCreditReference
+> **collateralCredit**
 
-Description: The purpose of this optional property is to communicate the intention of the course author to the LMS how to approach scenarios such as "testing out" or instances for use of waived regarding this AU (or Block). The LMS MAY choose to implement the author’s recommendations. If implemented, this property defines a List of AUs (that MUST be in the course structure) that the LMS MUST issue Waived statements for when this AU (or Block) is Satisfied.  LMS should use reason of "Tested Out" or "Equivalent AU".   LMS's MAY provide additional information (such as the AU/Block id) within the "waived" Statement as an LMS defined extension.
+> **Required:** No
 
-Value space: List of ids from other AU’s in the course
+> **Data type:** collateralCreditReference
 
-Sample value:
+> **Description:** The purpose of this optional property is to communicate the intention of the course author to the LMS how to approach scenarios such as "testing out" or instances for use of waived regarding this AU (or Block). The LMS MAY choose to implement the author’s recommendations. If implemented, this property defines a List of AUs (that MUST be in the course structure) that the LMS MUST issue Waived statements for when this AU (or Block) is Satisfied.  LMS should use reason of "Tested Out" or "Equivalent AU".   LMS's MAY provide additional information (such as the AU/Block id) within the "waived" Statement as an LMS defined extension.
 
-> <collateralCredits>
-> <collateralCredit idref ="example.com/xyz123"></collateralCredit>  
-> <collateralCredit idref ="example.com/xyz456"></collateralCredit>  
-> <collateralCredit idref ="example.com/abc123"></collateralCredit>  
-> </collateralCredits>
+> **Value space:** List of ids from other AU’s in the course
+
+> Sample value:
+
+> `<collateralCredits> `
+
+> `<collateralCredit idref ="example.com/xyz123"></collateralCredit>  `
+
+> `<collateralCredit idref ="example.com/xyz456"></collateralCredit>  `
+
+> `<collateralCredit idref ="example.com/abc123"></collateralCredit>  `
+
+> `</collateralCredits> `
 
  
 
