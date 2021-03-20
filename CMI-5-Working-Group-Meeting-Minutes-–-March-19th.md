@@ -70,7 +70,6 @@ http://aicc.github.io/CMI-5_Spec_Current/
 
 -----
 
-***
 
 
 
