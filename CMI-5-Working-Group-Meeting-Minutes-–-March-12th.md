@@ -2,7 +2,18 @@ cmi5 Working Group Meeting Minutes – March 12th
 
 **<u>Attendees</u>**
 
-Attendee list being compiled...
+**<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Art Werkenthin (RISC, inc)
+* Henry Ryng (InXSOL)
+* David Pesce (Exputo)
+* Megan Bowe (Making Better)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei	Dong (KeyBridge Technologies)
+* Jack Bowden ()
+* Carsten König ()
+* Russ Engoran (Mosaic)
 
 **<u>Notes</u>**
 
