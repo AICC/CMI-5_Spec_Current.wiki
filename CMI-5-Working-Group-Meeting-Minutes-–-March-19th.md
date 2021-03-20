@@ -11,8 +11,7 @@ cmi5 Working Group Meeting Minutes – March 19th
 * Simon Hsu (KeyBridge Technologies)
 * Yifei	Dong (KeyBridge Technologies)
 * Jack Bowden ()
-* Carsten König ()
-* Thompson Christopher ()
+* Christopher Thompson (Medcom, Inc.)
 
 
 **<u>Notes</u>**
