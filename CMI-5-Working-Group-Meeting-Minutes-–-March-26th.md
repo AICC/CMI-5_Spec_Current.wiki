@@ -1,8 +1,18 @@
 cmi5 Working Group Meeting Minutes – March 26th
 
 **<u>Attendees</u>**
-
-Attending list being compiled...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Brian Miller (Rustici)
+* Henry Ryng (InXSOL)
+* Megan Bowe (Making Better)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei	Dong (KeyBridge Technologies)
+* Jack Bowden ()
+* Christopher Thompson (Medcom, Inc.)
+* Russ Engoran ()
+* Derek Redmond (PointClickCare)
 
 **<u>Notes</u>**
 
