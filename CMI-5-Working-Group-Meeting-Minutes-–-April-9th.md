@@ -2,6 +2,20 @@ cmi5 Working Group Meeting Minutes – April 9th
 
 **<u>Attendees</u>**
 
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Michael Pack (MITRE)
+* Derek Redmond (PointClick Care)
+* Henry Ryng (INXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Jack Bowden ()
+* Megan Bowe (Making Better)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei Dong (KeyBridge Technologies)
+* Russ Engoran ()
+
 **<u>Notes</u>**
 
 **cmi5 articles page**
