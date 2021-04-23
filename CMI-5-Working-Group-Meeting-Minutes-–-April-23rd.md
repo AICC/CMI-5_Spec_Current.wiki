@@ -2,7 +2,19 @@ cmi5 Working Group Meeting Minutes – April 23rd
 
 **<u>Attendees</u>**
 
-... Attendee list currently be compiled...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Jack Bowden (US Army University)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Henry Ryng (INXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Megan Bowe (Making Better)
+* Yifei Dong (KeyBridge Technologies)
+* Russ Engoran ()
+* Carsten König ()
+* Derek Redmond (PointClickCare)
 
 
 **<u>Notes</u>**
