@@ -2,7 +2,20 @@ cmi5 Working Group Meeting Minutes – May 7th
 
 **<u>Attendees</u>**
 
-* Attend list pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, Inc)
+* Jack Bowden (US Army University)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Henry Ryng (INXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Megan Bowe (Making Better)
+* Simon Hsu (KeyBridge Technologies)
+* Russ Engoran ()
+* Carsten König ()
+* Thomas Turrell-Croft (berrycloud)
 
 
 **<u>Notes</u>**
