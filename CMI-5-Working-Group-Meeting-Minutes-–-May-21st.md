@@ -19,7 +19,16 @@ cmi5 Working Group Meeting Minutes – May 21st
 The project CATAPULT team has found issues in the cmi5 specification for the group to resolve.
 
 The group reviewed and approved the following pull requests:
+* https://github.com/AICC/CMI-5_Spec_Current/pull/700
+* https://github.com/AICC/CMI-5_Spec_Current/pull/699
+* https://github.com/AICC/CMI-5_Spec_Current/pull/698
+* https://github.com/AICC/CMI-5_Spec_Current/pull/697
+* https://github.com/AICC/CMI-5_Spec_Current/pull/695
+* https://github.com/AICC/CMI-5_Spec_Current/pull/694
 
+The group tabled the following pull requests for more discussion:
+* https://github.com/AICC/CMI-5_Spec_Current/issues/631
+* https://github.com/AICC/CMI-5_Spec_Current/issues/628
 
 
 
