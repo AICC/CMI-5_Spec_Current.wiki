@@ -2,8 +2,6 @@ cmi5 Working Group Meeting Minutes – May 14th
 
 **<u>Attendees</u>**
 
-**<u>Attendees</u>**
-
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Art Werkenthin (RISC, Inc)
