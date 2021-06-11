@@ -7,8 +7,12 @@ List pending....
 
 **<u>Notes</u>**
 
-**cmi5 spec issues**
+**Project Catapult Demo**
 
+Brian Miller presented a demo of Project Catapult's test suite in it's current state. The demo included launching an AU.
+
+
+**cmi5 spec issues**
 
 The group approved the following pull requests:
 
