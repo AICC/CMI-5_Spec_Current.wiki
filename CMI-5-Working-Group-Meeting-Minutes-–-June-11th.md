@@ -20,6 +20,9 @@ The group determined that the value space for reason extension does NOT imply mu
 >
 >**Value space:** string value 
  
+* See Pull Request - https://github.com/AICC/CMI-5_Spec_Current/pull/718
+
+
 **[Issue #629](https://github.com/AICC/CMI-5_Spec_Current/issues/629) - 9.3.9 Satisfied - Block/Course id generation wording should be improved**
 
 After reviewing previous discussions, the group agreed to modify both sections 9.3.9 and 9.4 as follows:
@@ -40,6 +43,8 @@ After reviewing previous discussions, the group agreed to modify both sections 9
 > The LMS MUST use the "Satisfied" statement when the learner has met the moveOn criteria of all AU's in a block.  In this statement the LMS MUST use the LMS block id per Section 9.4 and use "https://w3id.org/xapi/cmi5/activitytype/block" as the value of the "type" property in the Object's Definition.
 
 > The LMS MUST also use the "Satisfied" statement when the learner has met the moveOn criteria for all AU's in a course. In this statement the LMS MUST use the LMS course id per Section 9.4 and use "https://w3id.org/xapi/cmi5/activitytype/course" as the value of the "type" property in the Object's Definition.
+
+* _See pull request - https://github.com/AICC/CMI-5_Spec_Current/pull/719_
 
 Next week the group will review pull requests for each of the above changes for final approval.
 
