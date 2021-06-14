@@ -15,7 +15,7 @@ cmi5 Working Group Meeting Minutes – June 4th
 * Yifei Dong(KeyBridge Technologies)
 * Thomas Turrell-Croft (berrycloud)
 * Seli Agbolosu-Amison (MKS2 Technologies)
-* Russ Engoran ()
+* Russ Engoran (Mosaic)
 
 
 **<u>Notes</u>**
