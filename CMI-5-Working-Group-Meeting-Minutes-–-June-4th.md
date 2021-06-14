@@ -2,7 +2,20 @@ cmi5 Working Group Meeting Minutes – June 4th
 
 **<u>Attendees</u>**
 
-List pending....
+**<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Henry Ryng (INXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Megan Bowe (Making Better)
+* Simon Hsu (KeyBridge Technologies)
+* Yifei Dong(KeyBridge Technologies)
+* Thomas Turrell-Croft (berrycloud)
+* Seli Agbolosu-Amison (MKS2 Technologies)
+* Russ Engoran ()
 
 
 **<u>Notes</u>**
