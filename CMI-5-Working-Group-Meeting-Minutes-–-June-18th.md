@@ -3,8 +3,8 @@ cmi5 Working Group Meeting Minutes  – June 18th
 **<u>Attendees</u>**
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Florian Tolk (ADL)
 * Art Werkenthin (RISC, Inc)
+* Brian Miller (Rustici Software)
 * George Vilches (Rustici Software)
 * Henry Ryng (INXSOL)
 * Christopher Thompson (Medcom, Inc.)
@@ -13,6 +13,9 @@ cmi5 Working Group Meeting Minutes  – June 18th
 * Thomas Turrell-Croft (berrycloud)
 * Russ Engoran (Mosaic)
 * Seli Agbolosu-Amison (MKS2 Technologies)
+* David Pesce (Exputo)
+* Vijay Mandava (Colibri Group)
+* Vpad Dots ()
 
 
 **<u>Notes</u>**
