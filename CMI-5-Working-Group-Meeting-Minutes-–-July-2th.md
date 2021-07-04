@@ -27,8 +27,8 @@ The group resolved the following issues:
 * [audioPreference value space not defined in requirement #728](https://github.com/AICC/CMI-5_Spec_Current/issues/728)
 
 The following pull requests were approved:
-* [Adjust requirement around actor/agent](https://github.com/AICC/CMI-5_Spec_Current/pull/732)
-* [Strike requirement from 9.6.3](https://github.com/AICC/CMI-5_Spec_Current/pull/730)
+* [Adjust requirement around actor/agent](https://github.com/AICC/CMI-5_Spec_Current/pull/732) (Fixes Issue #726)
+* [Strike requirement from 9.6.3](https://github.com/AICC/CMI-5_Spec_Current/pull/730) (Fixes Issue #729)
 * [Clarify the Waived verb](https://github.com/AICC/CMI-5_Spec_Current/pull/727)
 * [Remove AU termination implementation suggestions](https://github.com/AICC/CMI-5_Spec_Current/pull/725)
 
