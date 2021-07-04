@@ -12,6 +12,7 @@ cmi5 Working Group Meeting Minutes  – June 25th
 * Megan Bowe (Making Better)
 * Yifei Dong(KeyBridge Technologies)
 * Thomas Turrell-Croft (berrycloud)
+* Carsten König ()
 
 
 **<u>Notes</u>**
