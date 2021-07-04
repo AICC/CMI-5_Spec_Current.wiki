@@ -11,6 +11,7 @@ cmi5 Working Group Meeting Minutes  – June 25th
 * Christopher Thompson (Medcom, Inc.)
 * Megan Bowe (Making Better)
 * Yifei Dong(KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
 * Thomas Turrell-Croft (berrycloud)
 * Carsten König ()
 
