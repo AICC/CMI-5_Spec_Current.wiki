@@ -18,6 +18,20 @@ cmi5 Working Group Meeting Minutes  – July 2th
 
 **<u>Notes</u>**
 
+The group resolved the following issues:
+* [9.6.3 - Clarify extension conflict requirement #729](https://github.com/AICC/CMI-5_Spec_Current/issues/729)
+* [8.1.3 - actor requirement is likely problematic #726](https://github.com/AICC/CMI-5_Spec_Current/issues/726)
+
+**languagePreference** will not be "testable" for current iteration of the cmi5 testsuite (Project Catapult). The group deferred resolution of the following issues (related to languagePreference) for the next release:
+* [languagePreference would be much easier to handle as an array #731](https://github.com/AICC/CMI-5_Spec_Current/issues/731)
+* [audioPreference value space not defined in requirement #728](https://github.com/AICC/CMI-5_Spec_Current/issues/728)
+
+The following pull requests were approved:
+* [Adjust requirement around actor/agent](https://github.com/AICC/CMI-5_Spec_Current/pull/732)
+* [Strike requirement from 9.6.3](https://github.com/AICC/CMI-5_Spec_Current/pull/730)
+* [Clarify the Waived verb](https://github.com/AICC/CMI-5_Spec_Current/pull/727)
+* [Remove AU termination implementation suggestions](https://github.com/AICC/CMI-5_Spec_Current/pull/725)
+
 
 -----
 
