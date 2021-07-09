@@ -27,6 +27,7 @@ cmi5 Working Group Meeting Minutes  – July 9th
 > **9.3.6 Abandoned**
 
 > **LMS Obligations**
+>
 > If an LMS launches an AU with the same registration as an active session, the previous session with that registration MUST be abandoned.
 
 > The LMS MUST record an "Abandoned" statement on behalf of the AU indicating an abnormal session termination. The LMS MUST NOT allow any statements to be recorded for a session after recording an "Abandoned" statement.   
