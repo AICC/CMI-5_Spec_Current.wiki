@@ -22,7 +22,7 @@ cmi5 Working Group Meeting Minutes  – July 9th
 
 **cmi5 spec issues**
 
-**Issue ___** - The group agreed to the following clarifications to section 9.3.6 to address confusion over simultaneous AU sessions for given registration.  (pull request pending)
+**Simultaneous Sessions** - The group agreed to the following clarifications to section 9.3.6 to address confusion over simultaneous AU sessions for given registration.  (pull request pending)
 
 > **9.3.6 Abandoned**
 
@@ -32,7 +32,7 @@ cmi5 Working Group Meeting Minutes  – July 9th
 > The LMS MUST record an "Abandoned" statement on behalf of the AU indicating an abnormal session termination. The LMS MUST NOT allow any statements to be recorded for a session after recording an "Abandoned" statement.   
 
 
-**Issue  ____ ** - The group agreed to the following clarifications to section 14.1 to address issue ___  (pull request pending)
+**Issue #733 14.1 - media included in the zip** - The group agreed to the following clarifications to section 14.1 to address issue #733 (pull request pending)
 
 > **14.1 Course Packages in ZIP Format**
 
