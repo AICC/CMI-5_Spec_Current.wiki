@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes  – July 16th
 * Simon Hsu (KeyBridge Technologies)
 * Thomas Turrell-Croft (berrycloud)
 * Russ Engoran ()
-* Geir Fuhre Pettersen()
+* Geir Fuhre Pettersen (Conexus)
 
 
 
