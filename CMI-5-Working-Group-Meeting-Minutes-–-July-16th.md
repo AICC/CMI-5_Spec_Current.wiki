@@ -1,7 +1,21 @@
 cmi5 Working Group Meeting Minutes  – July 16th
 
 **<u>Attendees</u>**
-Attendee list pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Art Werkenthin (RISC, Inc)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Henry Ryng (INXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Megan Bowe (Making Better)
+* Yifei Dong(KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
+* Thomas Turrell-Croft (berrycloud)
+* Russ Engoran ()
+* Geir Fuhre Pettersen()
+
+
 
 
 **<u>Notes</u>**
