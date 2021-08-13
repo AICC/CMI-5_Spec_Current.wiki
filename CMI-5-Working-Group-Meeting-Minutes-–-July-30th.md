@@ -20,7 +20,19 @@ cmi5 Working Group Meeting Minutes – July 30th
 
 **<u>Notes</u>**
 
-Meeting notes pending.......
+The group discussed how to handle scenarios where an AU cannot be satisfied (or completed/passed).
+
+Possible approach - new verbs (Uncompletable,Unpassable, Unsatisfiable)
+
+The group also discussed:
+
+* Registration Life-Cyle
+* Use cases for Content as Service courses to LMS users.
+* 3rd Party Courses from regulatory/restricted courses that are deliverable thru LMS
+* Managing attempts thru the state API
+* The “no LMS administrator” use case
+* “cmi5 launching systems” vs an “LMS”  - who is setting the rules? Who creates the business rules?
+
 
 
 -----
