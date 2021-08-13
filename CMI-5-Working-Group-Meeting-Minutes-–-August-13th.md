@@ -35,6 +35,8 @@ The group approved the following pull requests (best practices and spec clarific
 The group discussed Pull Request  [#749](https://github.com/AICC/CMI-5_Spec_Current/pull/749) at length, it proposed a change to the "reason" extension making it a "language map" and the addition "error" extentsion.  And alternative aproach was proposed where "reason" would be as follows:
 * "Reason" (a machine readable code) + "Reason Explanation" (Human readable with a Language Map)
 
+Since this is new functionality it will be considerded for a future release of the spec after more discussion.
+
 -----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
