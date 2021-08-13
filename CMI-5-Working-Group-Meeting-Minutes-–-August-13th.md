@@ -7,7 +7,7 @@ cmi5 Working Group Meeting Minutes – August 13th
 * Florian Tolk (ADL)
 * Art Werkenthin (RISC,inc)
 * David Pesce (Exputo)
-* Henry Ryng (INXSOL)
+* Henry Ryng (InXSol)
 * George Vilches (Rustici Software)
 * Christopher Thompson (Medcom, Inc.)
 * Megan Bowe (Making Better)
