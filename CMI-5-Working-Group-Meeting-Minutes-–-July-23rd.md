@@ -16,8 +16,7 @@ cmi5 Working Group Meeting Minutes – July 23rd
 * Thomas Turrell-Croft (berrycloud)
 * Geir Fuhre Pettersen (Conexus)
 * Udith Dilshan()
-* Jack Bowden()
-
+* Jack Bowden (US Army University)
 
 **<u>Notes</u>**
 
