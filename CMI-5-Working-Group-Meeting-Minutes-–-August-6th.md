@@ -29,7 +29,10 @@ The group discussed various topics relating to AU error conditions and managing 
 * LMS administrator use cases:
      * The "Admin" is whoever is providing access to the content?
       * Who should limit number of launches (LMS or AU, both)?
-
+* Possible LMS (Registration Life Cyle) Statements 
+      * Registration Started
+      * Registration Ended
+      * Registration Cancelled
 
 -----
 
