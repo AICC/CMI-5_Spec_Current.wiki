@@ -19,14 +19,21 @@ cmi5 Working Group Meeting Minutes – August 13th
 
 **<u>Notes</u>**
 
-The group approved the following pull requests:
+**Pull Requests**
+
+The group approved the following pull requests (best practices and spec clarifications):
 * [#748 - Adjust best practice 15](https://github.com/AICC/CMI-5_Spec_Current/pull/748)
 * [#747 - Update to best practice #1](https://github.com/AICC/CMI-5_Spec_Current/pull/747)
+    * This was discussed at length with a change made to retain the use of the "parent" property.
+    * The Objectives use case doesn't explictly fit the properties (parent,  grouping, category, other)
+    * An xAPI search of objectives data could be done with “related activities” 
 * [#746 - Add AU initialize behavior to the Conceptual Model](https://github.com/AICC/CMI-5_Spec_Current/pull/746)
 * [#744 - Remove xAPI section reference for Activity Profile API.](https://github.com/AICC/CMI-5_Spec_Current/pull/744)
 * [#742 - Polish sample heading](https://github.com/AICC/CMI-5_Spec_Current/pull/742)
 * [#741 - Fix language preferences in samples](https://github.com/AICC/CMI-5_Spec_Current/pull/741)
 
+The group discussed Pull Request  [#749](https://github.com/AICC/CMI-5_Spec_Current/pull/749) at length, it proposed a change to the "reason" extension making it a "language map" and the addition "error" extentsion.  And alternative aproach was proposed where "reason" would be as follows:
+* "Reason" (a machine readable code) + "Reason Explanation" (Human readable with a Language Map)
 
 -----
 
