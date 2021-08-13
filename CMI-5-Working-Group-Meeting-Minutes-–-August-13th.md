@@ -19,18 +19,13 @@ cmi5 Working Group Meeting Minutes – August 13th
 
 **<u>Notes</u>**
 
-Meeting notes pending.......
-
 The group approved the following pull requests:
 * [#748 - Adjust best practice 15](https://github.com/AICC/CMI-5_Spec_Current/pull/748)
 * [#747 - Update to best practice #1](https://github.com/AICC/CMI-5_Spec_Current/pull/747)
 * [#746 - Add AU initialize behavior to the Conceptual Model](https://github.com/AICC/CMI-5_Spec_Current/pull/746)
-* [ #744 - Remove xAPI section reference for Activity Profile API.](https://github.com/AICC/CMI-5_Spec_Current/pull/744)
-
-
-Polish sample heading #742 
-
-Fix language preferences in samples #741
+* [#744 - Remove xAPI section reference for Activity Profile API.](https://github.com/AICC/CMI-5_Spec_Current/pull/744)
+* [#742 - Polish sample heading](https://github.com/AICC/CMI-5_Spec_Current/pull/742)
+* [#741 - Fix language preferences in samples](https://github.com/AICC/CMI-5_Spec_Current/pull/741)
 
 
 -----
