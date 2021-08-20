@@ -25,7 +25,7 @@ The group continued its discussion of updating the "reason" extension for use ca
 
 It was determined that a different extension ("new reason") should be created with a different IRI since repurposeing existing IRI woulbe problematic in xAPI. 
 
-It was generally agreed that the purpose of this “new reason” is for the AU to tell the LMS why it issed a Terminated statement.
+It was generally agreed that the purpose of this “new reason” is for the AU to tell the LMS why it issued a Terminated statement.
 
 The new extension discussed would have an object with "code" + a "message" (human readable in a language map) explaining why the AU terminated. It was suggested that the codes specify general catgegories of potential issues with out being too specific.
  
