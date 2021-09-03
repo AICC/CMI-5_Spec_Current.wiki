@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – August 27th
 
 The  group continued its discussion for "new" reason extension (from the AU) for Terminated Statements.
 
-The following ideas were discussed based on the Proposed Pull request.
+The following ideas were discussed based on the Proposed Pull request. (https://github.com/AICC/CMI-5_Spec_Current/pull/751)
 
 A terminatedReason is a code and a reason.
 
