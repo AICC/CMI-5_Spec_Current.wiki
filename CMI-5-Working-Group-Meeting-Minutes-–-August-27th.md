@@ -12,7 +12,7 @@ The following ideas were discussed based on the Proposed Pull request.
 
 A terminatedReason is a code and a reason.
 
-The code is an integer with a value between 0 and 299. A terminatedReason MUST contain a code. There are two ranges of codes.
+The code is an integer with a value between 0 and 299. A terminatedReason MUST contain a code. There are three ranges of codes.
 * Any value between 0 indicates a normal termination.
 * Values between 100 indicates Abnormal AU termination due to the AU's operation. Intervention by an administrative user might be required to allow the user to meet the moveOn criteria.
 * Values between 200 indicates Abnormal AU termination due to the LMS's operation. Intervention by an administrative user is required to allow the user to meet the moveOn criteria.
