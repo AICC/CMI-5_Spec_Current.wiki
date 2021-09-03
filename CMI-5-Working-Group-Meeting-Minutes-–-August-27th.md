@@ -31,7 +31,7 @@ AU Unsatisfiable Reasons:
      * MasteryScore – Can’t be obtainable value or lower than 
      * LaunchMethod (Window/ Frame Set not Compatible
      * LaunchParameters 
-     * EntitlementKey ?
+     * EntitlementKey
 * **AU Design/Other Category**
      * Too Many Attempts
      * Time/Place Restrictions
