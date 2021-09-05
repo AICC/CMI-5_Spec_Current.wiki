@@ -20,10 +20,10 @@ cmi5 Working Group Meeting Minutes – September 3rd
 
 The  group continued its discussion for "new" reason extension (from the AU) for Terminated Statements.
 
- AU (Premature Termination – “I need admin intervention” ) Reasons:
+ AU (Premature Termination) Reasons discussed....
 
-General Error Code Ranges:
-   * 0 – everything is fine!
+**General Error Code Ranges:**
+   * 0 – No Error
    * 100 - Does not require LMS admin intervention - Recoverable (learner resolvable)
    * 200 - Does Requires LMS admin intervention - Unrecoverable (LMS Admin Intervention - resolvable)
       * Must (LMS admin must deal with) LMS - 200
