@@ -2,7 +2,16 @@ cmi5 Working Group Meeting Minutes – August 27th
 
 **<u>Attendees</u>**
 
-* Pending..
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Henry Ryng (InXSol)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Christopher Thompson (Medcom, Inc.)
+* Yifei Dong(KeyBridge Technologies)
+* Thomas Turrell-Croft (berrycloud)
+
+
 
 **<u>Notes</u>**
 
