@@ -22,7 +22,7 @@ cmi5 Working Group Meeting Minutes – September 10th
 
 The  group continued its discussion for "new" reason extension (from the AU) for Terminated Statements.
 
-The following possible error codes where discussed:
+The following possible (Premature Termination by AU) reason codes where discussed:
 
  * **0 –   No Error / Normal Termination**
  * **100 - Does not require LMS admin intervention - "Catch All" (if sub codes don’t fit)**
