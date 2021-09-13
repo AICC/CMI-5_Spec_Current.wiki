@@ -25,7 +25,7 @@ The  group continued its discussion for "new" reason extension (from the AU) for
 The following possible (Premature Termination by AU) reason codes where discussed:
 
  * **0 –   No Error / Normal Termination**
- * **100 - Does not require LMS admin intervention - "Catch All" (if sub codes don’t fit)**
+ * **100 - Does not require LMS admin intervention** - "Catch All" (if sub codes don’t fit)
  * 101 - Prerequisites not met (another course)
  * 102 - Time Bounds – Operating Hours of Business
  * 103 - Location Restriction
@@ -35,7 +35,7 @@ The following possible (Premature Termination by AU) reason codes where discusse
  * 107 - User not Qualified (Regulatory and/or user profile related)
  * 108 - Dependencies not Available (Browser, OS, hardware, Systems etc.)
  * 109 - Assets Not Available (Can’t reach a Video, etc.) 
- * **200 - Does Requires LMS admin intervention - "Catch All" (if sub codes don’t fit)**
+ * **200 - Does Requires LMS admin intervention** - "Catch All" (if sub codes don’t fit)
  * 201 - MoveOn Incorrectly (Incompatible with AU) – Passed, Completed, etc. 
  * 202 - MasteryScore – Can’t be obtainable value or lower than 
  * 203 -  LaunchMethod (Window/ Frame Set not Compatible 
