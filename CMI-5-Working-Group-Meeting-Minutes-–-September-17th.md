@@ -22,7 +22,7 @@ cmi5 Working Group Meeting Minutes – September 17th
 
 **<u>Notes</u>**
 
-The group received a "sneak preview" of the new cmi5 conformance testing software called "CATAPULT" (cmi5 Advanced Testing Application and Player Underpinning Learning Technologies).  The CATAPULT project is funded by ADL to develop tools and resources to support the adoption of cmi5 and xAPI across the Department of Defense (DoD) enterprise.
+The group received a "sneak preview" of the new cmi5 conformance testing software called "[**CATAPULT**](https://adlnet.github.io/CATAPULT/)" (cmi5 Advanced Testing Application and Player Underpinning Learning Technologies).  The CATAPULT project is funded by ADL to develop tools and resources to support the adoption of cmi5 and xAPI across the Department of Defense (DoD) enterprise.
 
 CATAPULT's release will be formally announced [**Thursday, Sept 21 (2pm Eastern US Time) at this Webinar**](https://adlnet.gov/webinars/202110921-Accelerating-cmi5-Adoption/).  Any one with an interest in cmi5 tool development is encouraged to attend.
 
