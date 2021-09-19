@@ -33,7 +33,7 @@ The CATAPULT development team demonstrated the following for the group:
 * cmi5 sample content
 * cmi5 test suite documentation
 
-The following items were discussed in the course of the CATAPULT demonstration:
+The following items were discussed:
 
 * The cmi5 content test suite is the only testing software with a UI (user interface) as content tests are conducted by humans loading and launching courses.
 * The cmi5 LMS test suite does not have a UI as it is designed for completely automated testing. 
@@ -41,9 +41,7 @@ The following items were discussed in the course of the CATAPULT demonstration:
    * (However, the CATAPULT documentation does contain an extensive manual checklist for humans to verify cmi5 compliance)
 * CATAPULT is written in JavaScript (Node.Js) and is Open Source (Apache 2.0)
 * cmi5 testing requirements are defined in a JSON structure** that easily map from requirement identifiers to cmi5 specification language.
-
-
-
+* The cmi5 working group will review specification issues identified by the CATAPULT team or CATAPULT users.  
 
 **<u>CATAPULT Links</u>**
 
