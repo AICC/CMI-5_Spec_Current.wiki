@@ -2,21 +2,22 @@ cmi5 Working Group Meeting Minutes – September 17th
 
 **<u>Attendees</u>**
 
-**_Complete Attendee list currently being compiled.._.**
-
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Florian Tolk (ADL)
 * Henry Ryng (InXSol)
 * Brian Miller (Rustici Software)
 * George Vilches (Rustici Software)
 * Christopher Thompson (Medcom, Inc.)
 * Thomas Turrell-Croft (berrycloud)
+* Katie Noake (berrycloud)
+* Istvan Ratkai (berrycloud)
 * Megan Bowe (MakingBetter)
 * Russ Engoran ()
-* Geir Fuhre Pettersen
+* Geir Fuhre Pettersen (Conexus)
 * Chetan Sachdev ()
 * Yifei Dong (KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
+
 
 
 
