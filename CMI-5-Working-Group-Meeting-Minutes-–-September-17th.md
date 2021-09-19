@@ -39,8 +39,8 @@ The following items were discussed:
 * The cmi5 LMS test suite does not have a UI as it is designed for completely automated testing. 
    * To conduct tests, LMS developers will need to configure the cmi5 test suite to match the specifics of the LMS's design in terms items such as course import, content launch URL, LRS authorization/access, and related features. 
    * (However, the CATAPULT documentation does contain an extensive manual checklist for humans to verify cmi5 compliance)
-* CATAPULT is written in JavaScript (Node.Js) and is Open Source (Apache 2.0)
-* cmi5 testing requirements are defined in a JSON structure** that easily map from requirement identifiers to cmi5 specification language.
+* CATAPULT is written in JavaScript (node.js) and is Open Source (Apache 2.0)
+* cmi5 testing requirements are defined in a JSON structure that easily map from requirement identifiers to cmi5 specification language.
 * The cmi5 working group will review specification issues identified by the CATAPULT team or CATAPULT users.  
 
 **<u>CATAPULT Links</u>**
