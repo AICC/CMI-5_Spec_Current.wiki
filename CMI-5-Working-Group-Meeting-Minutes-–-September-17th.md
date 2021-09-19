@@ -2,7 +2,7 @@ cmi5 Working Group Meeting Minutes – September 17th
 
 **<u>Attendees</u>**
 
-**_Complete Attendee list being compiled.._.**
+**_Complete Attendee list currently being compiled.._.**
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
