@@ -11,8 +11,8 @@ cmi5 Working Group Meeting Minutes – September 24th
 * George Vilches (Rustici Software)
 * David Pesce (Exputo)
 * Christopher Thompson (Medcom, Inc.)
-* Yifei Dong
-* Simon Hsu
+* Yifei Dong (KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
 * Chetan Sachdev ()
 
 
