@@ -25,9 +25,9 @@ It was generally agreed that the next step was to draft a "best practice" for te
 
 The document for this best practice will be broken up into 3 sections:
 
-X.1 terminatedReason (extension)
-X.1.1 terminatedReason – code
-X.1.2 terminatedReason – message
+* X.1 terminatedReason (extension)
+* X.1.1 terminatedReason – code
+* X.1.2 terminatedReason – message
 
 -----
 
