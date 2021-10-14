@@ -2,15 +2,20 @@ cmi5 Working Group Meeting Minutes – October 8th
 
 **<u>Attendees</u>**
 
-Full Attendee list is pending...
 * Bill McDonald (Working Group Leader)
-* Florian Tolk (ADL)
+* Andy Johnson (ADL)
 * Henry Ryng (InXSol)
 * George Vilches (Rustici Software)
 * Christopher Thompson (Medcom, Inc.)
 * Yifei Dong (KeyBridge Technologies)
-* Simon Hsu (KeyBridge Technologies)
 * Chetan Sachdev ()
+* Russ Engoran ()
+* Chris Horan (UK MOD)
+* Paul Tyson (Oberon Technologies)
+* Brian Duck ()
+* Erica Cross (ECZ & Company LLC)
+* Elizabeth Baron ()
+
 
 
 
