@@ -20,7 +20,7 @@ The group continued it discussion on user issues with the new cmi5 Test Suite So
 
 **xAPI Profile Server/Specification**
 
-The group extensively discussed the status of the cmi5 spec's profile listed on the ADL's gitHub for the xAPI Profile Project.  The [cmi5 JSON Profile]() listed was not complete/accurate.  It was reviewed in 2020 by the cmi5 working group but was shelfed as the xAPI Profile Server was under development (and the xAPI profile spec is evolving).
+The group extensively discussed the status of the cmi5 spec's profile listed on the ADL's [xapi authored profile](https://github.com/adlnet/xapi-authored-profiles) Github. The [cmi5 JSON Profile]() listed was not complete/accurate.  It was reviewed in 2020 by the cmi5 working group but was shelfed as the xAPI Profile Server was under development (and the xAPI profile spec is evolving).
 
    
 
