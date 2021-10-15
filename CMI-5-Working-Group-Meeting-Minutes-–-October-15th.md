@@ -20,7 +20,12 @@ The group continued it discussion on user issues with the new cmi5 Test Suite So
 
 **xAPI Profile Server/Specification**
 
-The group extensively discussed the status of the cmi5 spec's profile listed on the ADL's [xapi authored profile](https://github.com/adlnet/xapi-authored-profiles) Github. The [cmi5 JSON Profile]() listed was not complete/accurate.  It was reviewed in 2020 by the cmi5 working group but was shelfed as the xAPI Profile Server was under development (and the xAPI profile spec is evolving).
+The group extensively discussed the status of the cmi5 spec's profile listed on the ADL's [xapi authored profile](https://github.com/adlnet/xapi-authored-profiles) Github. 
+
+* The [cmi5 JSON Profile](https://github.com/adlnet/xapi-authored-profiles/blob/master/cmi5/cmi5.jsonld) listed was not complete/accurate.  
+* It was reviewed in 2020 by the cmi5 working group but was shelfed as the xAPI Profile Server was under development (and the xAPI profile spec is evolving).  
+* The ADL's [xAPI Profile Server](https://profiles.usalearning.net/) is now online and designed to manage the authoring and publishing of xAPI profiles.  Entries in the xAPI Profile Server are intended to replace the previous gitHub (xapi authored profiles)
+* The current [cmi5 Profile](https://profiles.usalearning.net/organization/945b636f-3bc8-4cc5-8ac4-027635542c91/profile/245c965b-d0d5-48dc-bdc6-444659e170b6/version/a929b474-9518-45a2-bd47-24696c602754) entry is
 
    
 
