@@ -23,29 +23,17 @@ The group continued it discussion on user issues with the new cmi5 Test Suite So
 The group extensively discussed the status of the cmi5 spec's profile listed on the ADL's [xapi authored profile](https://github.com/adlnet/xapi-authored-profiles) Github. 
 
 * The [cmi5 JSON Profile](https://github.com/adlnet/xapi-authored-profiles/blob/master/cmi5/cmi5.jsonld) listed was not complete/accurate.  
-* It was reviewed in 2020 by the cmi5 working group but was shelfed as the xAPI Profile Server was under development (and the xAPI profile spec is evolving).  
+* It was reviewed in 2020 by the cmi5 working group but was shelfed as the xAPI Profile Server was under development (and the xAPI profile spec is evolving).  Note that [cmi5 specification](https://github.com/AICC/CMI-5_Spec_Current/blob/quartz/cmi5_spec.md) is the authoritative source for compliance NOT the xAPI profile.
 * The ADL's [xAPI Profile Server](https://profiles.usalearning.net/) is now online and designed to manage the authoring and publishing of xAPI profiles.  Entries in the xAPI Profile Server are intended to replace the previous gitHub (xapi authored profiles)
-* The current [cmi5 Profile](https://profiles.usalearning.net/organization/945b636f-3bc8-4cc5-8ac4-027635542c91/profile/245c965b-d0d5-48dc-bdc6-444659e170b6/version/a929b474-9518-45a2-bd47-24696c602754) entry is
+* The current [cmi5 Profile](https://profiles.usalearning.net/organization/945b636f-3bc8-4cc5-8ac4-027635542c91/profile/245c965b-d0d5-48dc-bdc6-444659e170b6/version/a929b474-9518-45a2-bd47-24696c602754) entry is also incomplete and needs further review.  Only concepts are defined.
 
-   
-
-xAPI Profile – gives a data normalization check.  
-RDF Graph -  for cmi5 ?
-What is the definition of an “xAPI Profile” ?
-cmi5 predates xAPI profiles.  xAPI profiles were not defined well enough during cmi5 development.  Quartz was released in 2016.
-xAPI Profile spec not mature enough to handle all use cases.
-
+cmi5 predates xAPI profiles. (Note that the current cmi5 spec version, "Quartz" was released in 2016). The xAPI profile specification was not defined well enough during cmi5 development for the working group to effectively align with its efforts.  Further, the xAPI Profile spec does not have the enough features to define all cmi5 requirements.
 
 Links Referenced during the discussion:
 * [xAPI Profile Server (ADL)](https://profiles.usalearning.net/)
 * [Navy Common Reference Profile](https://profiles.usalearning.net/profile/06afe8e6-39a9-4cae-b62d-45c0b2139d50/templates/eb7f388a-8059-4066-9526-2eab6345358c) (An example xAPI profile that may inform the development of a cmi5 xAPI Profile entry) - 
 * [Yet Analytics version of cmi5.json](https://github.com/yetanalytics/project-persephone/blob/main/test-resources/sample_profiles/cmi5.json) 
 
-***
-
-**cmi5 topics for follow-up**
-
-Registration Lifecycle – Close Registration condition by LMS.
 
 -----
 
