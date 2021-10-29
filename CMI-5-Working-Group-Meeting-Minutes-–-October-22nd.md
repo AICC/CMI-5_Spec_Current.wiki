@@ -1,0 +1,42 @@
+cmi5 Working Group Meeting Minutes – October 15th
+
+**<u>Attendees</u>**
+
+Attendee list pending...
+
+
+**<u>Notes</u>**
+
+***
+
+**CATAPULT**
+
+The group continued it discussion on user issues with the new cmi5 Test Suite Software (CATAPULT).
+
+There is an [xAPI Learning Cohort](https://xapicohort.com/) the has been conducting workshops on how to use CATAPULT. They are currently studying how to create cmi5 modules and launch them from the CTS.  Member of the group that are participating had questions about creating cmi5 content for this purpose.
+
+* xAPI Learning Cohort Project - https://xapicohort.com/team-cmi5-create-au
+* How to build our First AU?
+* Upload a cmi5 package (ZIP) or XML
+* SCORM to cmi5 conversion?
+* Sample libraries discussed
+   * xAPI.js – cmi5 Profile Library
+   * ADL – https://github.com/adlnet/cmi5-Client-Library
+
+**xAPI Profile Server/Specification**
+
+The group discussed the process for updating the cmi5 profile on the xAPI Profile server. 
+
+-----
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
+
+
+
+-----
