@@ -23,6 +23,9 @@ There is an [xAPI Learning Cohort](https://xapicohort.com/) the has been conduct
    * xAPI.js – cmi5 Profile Library
    * ADL – https://github.com/adlnet/cmi5-Client-Library
 
+The group also discussed the following CATAPULT Issues:
+* Default LRS limit on statements API returning statements.  Must set a limit (or use “more”) https://github.com/adlnet/CATAPULT/issues/17 
+
 **xAPI Profile Server/Specification**
 
 The group discussed the process for updating the cmi5 profile on the xAPI Profile server. 
