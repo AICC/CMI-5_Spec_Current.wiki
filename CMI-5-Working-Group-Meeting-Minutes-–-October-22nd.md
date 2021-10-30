@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – October 15th
+cmi5 Working Group Meeting Minutes – October 22th
 
 **<u>Attendees</u>**
 
