@@ -2,7 +2,28 @@ cmi5 Working Group Meeting Minutes – October 22th
 
 **<u>Attendees</u>**
 
-Attendee list pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Henry Ryng (InXSol)
+* Brian Miller (Rustici Software)
+* Christopher Thompson (Medcom, Inc.)
+* Yifei Dong (KeyBridge Technologies)
+* Chetan Sachdev ()
+* Russ Engoran ()
+* Paul Tyson (Oberon Technologies)
+* Brian Duck ()
+* Erica Cross (ECZ & Company LLC)
+* Matt Westover (ECZ & Company LLC)
+* Carsten König ()
+* Geir Fuhre Pettersen (Conexus)
+* Phillip Long (RHz Consulting)
+* Thomas Turrell-Croft ()
+* Jacob Wellinghoff (FaceBook)
+
+
+
+
 
 
 **<u>Notes</u>**
