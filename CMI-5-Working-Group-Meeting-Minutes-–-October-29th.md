@@ -2,12 +2,24 @@ cmi5 Working Group Meeting Minutes – October 29th
 
 **<u>Attendees</u>**
 
-Attendee list pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, Inc)
+* Henry Ryng (InXSol)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Christopher Thompson (Medcom, Inc.)
+* Yifei Dong (KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
+* Chetan Sachdev ()
+* Russ Engoran ()
+* Paul Tyson (Oberon Technologies)
+* Brian Duck ()
+* Carsten König ()
 
 
 **<u>Notes</u>**
-
-
 
 **xAPI Profile Server/Specification**
 
