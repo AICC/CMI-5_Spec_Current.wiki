@@ -18,7 +18,7 @@ cmi5 Working Group Meeting Minutes – October 22th
 * Carsten König ()
 * Geir Fuhre Pettersen (Conexus)
 * Phillip Long (RHz Consulting)
-* Thomas Turrell-Croft ()
+* Thomas Turrell-Croft (berrycloud)
 * Jacob Wellinghoff (FaceBook)
 
 
