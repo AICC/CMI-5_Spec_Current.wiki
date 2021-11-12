@@ -2,7 +2,23 @@ cmi5 Working Group Meeting Minutes – November 5th, 2021
 
 **<u>Attendees</u>**
 
-* Attend list pending.....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, Inc)
+* Henry Ryng (InXSol)
+* George Vilches (Rustici Software)
+* Christopher Thompson (Medcom, Inc.)
+* Yifei Dong (KeyBridge Technologies)
+* Simon Hsu (KeyBridge Technologies)
+* Russ Engoran ()
+* Paul Tyson (Oberon Technologies)
+* Brian Duck ()
+* Carsten König ()
+* Geir Fuhre Pettersen (Conexus)
+* Erica Coss (ezconsulting)
+* Matt Westover (ezconsulting)
+
 
 **<u>Notes</u>**
 
