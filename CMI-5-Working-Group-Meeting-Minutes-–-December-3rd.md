@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – November 19th
+cmi5 Working Group Meeting Minutes – December 3rd
 
 **<u>Attendees</u>**
 
