@@ -40,7 +40,13 @@ cmi5 Working Group Meeting Minutes – December 17th
 
 **#3 – (Not Listed in Derived Requirements) Should the LMS be required to follow AU rules for statements (actor, ID, content, etc.)**
 
-**#4 - 3.0.0.0-1 (d) - The LMS must reject course structure data that contains non-fully qualified IRIs or IRI references in any data element using an IRI value space.
+**#4 - 3.0.0.0-1 (d) - The LMS must reject course structure data that contains non-fully qualified IRIs or IRI references in any data element using an IRI value space.**
+
+* Related Testing Requirements
+    * 13.2.0.0-1 (d) - The LMS must reject course structure XML that does not conform to the CourseStructure.xsd.
+    * 6.1.0.0-3:  The LMS MUST support course structures conforming to the XSD schema defined in Section 13.2.
+    * **6.1 Course Handling Requirements** - The LMS MUST support course structures conforming to the XSD schema defined in Section 14.0
+    * Should language be added to specifically indicate that the LMS Must Reject course structures that do not conform to the XSD schema ?
 
 
 **<u>CATAPULT</u>**
@@ -52,9 +58,12 @@ cmi5 Working Group Meeting Minutes – December 17th
 * Using profiles best practices 
 * Product differentiation vs. Best practices
 
+----
+
 **Next Meeting**
 
 * Due to the end of year holidays, the group will not meet again until January 7, 2022.
+* Discussion will continue with review of derived testing requirements
 
 -----
 
