@@ -21,6 +21,9 @@ cmi5 Working Group Meeting Minutes – December 17th
 
 **<u>Notes</u>**
 
+The group continued its discussion reviewing derived testing requirements against the cmi5 spec to determine if related spec changes are necessary.  
+
+
 **#1 (Not Listed in Derived Requirements) - Section 6.3**
 
 * Current Spec language:
