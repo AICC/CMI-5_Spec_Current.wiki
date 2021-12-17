@@ -16,10 +16,7 @@ cmi5 Working Group Meeting Minutes – December 10th
 
 **<u>Notes</u>**
 
-
-**Next Meeting**
-
-* The group will discuss a new cmi5 spec draft to explicitly define the "derived requirements" identified in testing requirements.
+* The group began review of the "derived requirements" identified in testing requirements to determine if cmi5 spec changes were needed.
 
 -----
 
