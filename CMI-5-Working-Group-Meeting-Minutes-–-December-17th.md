@@ -21,16 +21,36 @@ cmi5 Working Group Meeting Minutes – December 17th
 
 **<u>Notes</u>**
 
+**#1 (Not Listed in Derived Requirements) - Section 6.3**
 
-**CATAPULT**
-* More LMS Test Suite Instructions needed (it is LMS implementation specific since LMS tests require continuous integration)
+* Current Spec language:
+> **6.3 LMS Statement API Requirements**
+> The LMS MUST NOT provide permissions/credentials which allow the AU to issue voiding Statements.
+> The LMS SHOULD reject statements that conflict with the "Statement API" requirements as defined in Section 9.
+> The LMS MUST Void statements that are NOT rejected AND conflict with the "Statement API" requirements as defined in Section 9.
+* “Not Rejecting Statements” is a condition that cannot be tested since the spec states “SHOULD” (per 6.3)
+* Should me changed that to match the VOID requirements?
+* LMS must EITHER reject or void is what it says but hard to implement the above due to LRS integration difficulty.  So not really a spec issue.
+* VOID vs REJECT decisions are made by the implementers
 
-** Applications of XAPI Profiles**
+**#2 - 9.1.0.0-1(d) - The LMS must reject statements received that do not contain a statement id.**
+* The AU MUST assign a statement id property in UUID format (as defined in the xAPI specification) for all statements it issues.
+* Is this still needed?  xAPI spec requires LRS to create ID if one not provided
+* Review Issue - https://github.com/AICC/CMI-5_Spec_Current/issues/625
+
+**#3 – (Not Listed in Derived Requirements) Should the LMS be required to follow AU rules for statements (actor, ID, content, etc.)**
+
+**#4 - 3.0.0.0-1 (d) - The LMS must reject course structure data that contains non-fully qualified IRIs or IRI references in any data element using an IRI value space.
+
+
+**<u>CATAPULT</u>**
+
+*More LMS Test Suite Instructions needed (it is LMS implementation specific since LMS tests require continuous integration)
+
+**<u>XAPI Profile Related Questions</u>**
 * Common guidelines for analytics
 * Using profiles best practices 
-* Product differentiation vs Best practices
-
-
+* Product differentiation vs. Best practices
 
 **Next Meeting**
 
