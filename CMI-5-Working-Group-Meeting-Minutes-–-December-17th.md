@@ -22,6 +22,15 @@ cmi5 Working Group Meeting Minutes – December 17th
 **<u>Notes</u>**
 
 
+**CATAPULT**
+* More LMS Test Suite Instructions needed (it is LMS implementation specific since LMS tests require continuous integration)
+
+** Applications of XAPI Profiles**
+* Common guidelines for analytics
+* Using profiles best practices 
+* Product differentiation vs Best practices
+
+
 
 **Next Meeting**
 
