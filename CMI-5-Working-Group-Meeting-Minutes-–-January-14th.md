@@ -1,8 +1,19 @@
 cmi5 Working Group Meeting Minutes – January 14th
 
 **<u>Attendees</u>**
-
-List Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, Inc)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Henry Ryng (InXSOL)
+* Paul Tyson (Oberon Technologies)
+* Christopher Thompson (Medcom, Inc.)
+* Matt Westover (ECZ & Company)
+* Martin Koob (VideoLinkWell)
+* Russ Engoran ()
+* Yifei Dong (Keybridge Technologies)
 
 
 **<u>Notes</u>**
