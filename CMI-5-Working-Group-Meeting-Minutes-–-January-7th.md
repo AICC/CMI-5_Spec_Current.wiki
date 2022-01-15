@@ -2,7 +2,19 @@ cmi5 Working Group Meeting Minutes – January 7th
 
 **<u>Attendees</u>**
 
-List Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* George Vilches (Rustici Software)
+* Paul Tyson (Oberon Technologies)
+* Christopher Thompson (Medcom, Inc.)
+* Erica Coss (ECZ & Company)
+* Matt Westover (ECZ & Company)
+* Martin Koob (VideoLinkWell)
+* Russ Engoran ()
+* Seli Agbolosu-Amison (MK2S)
+* Thomas Turrell-Croft (Cloudberry)
+* Maxime Cruzel (EPITA)
+
 
 
 **<u>Notes</u>**
