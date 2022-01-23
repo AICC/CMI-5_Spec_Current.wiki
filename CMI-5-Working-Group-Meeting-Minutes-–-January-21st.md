@@ -13,7 +13,7 @@ The group continued its discussion reviewing derived testing requirements agains
 
 The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_JAN_21_MTG.xlsx)**
 
-Questions Raised during the review:
+Topics/Questions raised during the review:
 1. Why does spec not specifically list requirements for "allowed statements"?
     * Answer: the spec has requirements for "cmi5 allowed statements" then defines explicit requirement for for "cmi5 defined" statements
 1. Should the LMS provide an Statement ID for LMS generated statements ?  (Abandoned, Waived, Satisfied, etc.) 
