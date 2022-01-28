@@ -1,8 +1,18 @@
 cmi5 Working Group Meeting Minutes – January 21st
 
 **<u>Attendees</u>**
-* Attend list pending...
-
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Henry Ryng (InXSOL)
+* George Vilches (Rustici Software)
+* Brian Miller (Rustici Software)
+* Matt Westover (ECZ & Company)
+* Chetan Sachdev()
+* Russ Engoran ()
+* Carsten König (TUTORize GmbH)	
+* Christopher Thompson (Medcom, Inc.)
+* Martin Koob (VideoLinkWell)
 
 **<u>Notes</u>**
 
