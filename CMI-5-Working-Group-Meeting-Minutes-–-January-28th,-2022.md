@@ -1,7 +1,15 @@
 cmi5 Working Group Meeting Minutes –  January 28th, 2022
 
 **<u>Attendees</u>**
-
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Art Werkenthin (RISC, inc)
+* George Vilches (Rustici Software)
+* Russ Engoran ()
+* Christopher Thompson (Medcom, Inc.)
+* Martin Koob (VideoLinkWell)
+* Paul Tyson (Oberon technologies)
+* Chetan Sachdev ()
 
 **<u>Notes</u>**
 
