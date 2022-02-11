@@ -1,6 +1,18 @@
 cmi5 Working Group Meeting Minutes – February 4th, 2022
 
 **<u>Attendees</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, inc)
+* Henry Ryng (InXSOL)
+* George Vilches (Rustici Software)
+* Russ Engoran ()
+* Carsten König (TUTORize GmbH)
+* Christopher Thompson (Medcom, Inc.)
+* Martin Koob (VideoLinkWell)
+* Paul Tyson (Oberon technologies)
+* Yifei	Dong (Keybridge Technologies)
 
 
 **<u>Notes</u>**
