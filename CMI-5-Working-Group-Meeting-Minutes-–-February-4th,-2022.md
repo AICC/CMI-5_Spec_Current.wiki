@@ -10,7 +10,7 @@ The group continued its discussion reviewing derived testing requirements agains
 2. Determine if spec corrections/clarifications/defects are required
 3. Add Reference to Testing Requirements in spec
 
-The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_FEB_4_MTG.xlsx)**
+The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_FEB_04_MTG.xlsx)**
 
 Topics/Questions raised during the review:
 1. 9.3.9 - Satisfied should be issued when Waived OR moveOn criteria being met for all AU’s in a block  (currently ambiguous)
