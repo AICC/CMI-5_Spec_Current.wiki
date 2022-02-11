@@ -8,6 +8,12 @@ Minutes from previous meetings are arranged below from most recent to least rece
 ***
 * [[CMI 5 Working Group Meeting Minutes – 2021|2021 Meeting Minutes]]
 * [[CMI 5 Working Group Meeting Minutes – 2020|2020 Meeting Minutes]]
+* [[CMI 5 Working Group Meeting Minutes – 2019|2019 Meeting Minutes]]
+* [[CMI 5 Working Group Meeting Minutes – 2018|2018 Meeting Minutes]]
+* [[CMI 5 Working Group Meeting Minutes – 2017|2017 Meeting Minutes]]
+* [[CMI 5 Working Group Meeting Minutes – 2016|2016 Meeting Minutes]]
+* [[CMI 5 Working Group Meeting Minutes – 2015|2015 Meeting Minutes]]
+* [[CMI 5 Working Group Meeting Minutes – 2014|2014 Meeting Minutes]]
 ***
 * [CMI-5 Meeting Minutes Archive - All Minutes Prior to June 6th, 2014](https://github.com/AICC/CMI-5_Spec_Current/releases/tag/CMI5-Minutes-Thru-Jun2014)
 *** 
