@@ -13,6 +13,8 @@ The group continued its discussion reviewing derived testing requirements agains
 
 The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_FEB_18_MTG%20.xlsx)**
 
+Topics/Questions raised during the review:
+
 14.1.0.0-4	(d)	The LMS must reject zip course packages that do not use fully qualified URLs for media not included in the package.
 
 * Spec change not necessary - Still up for discussion.  
