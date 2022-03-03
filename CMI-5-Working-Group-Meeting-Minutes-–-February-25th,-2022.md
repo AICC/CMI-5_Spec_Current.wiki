@@ -11,7 +11,7 @@ The group continued its discussion reviewing derived testing requirements agains
 2. Determine if spec corrections/clarifications/defects are required
 3. Add Reference to Testing Requirements in spec
 
-The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_FEB_25_MTG.xlsx)**
+The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_FEB_25_MTG%20.xlsx)**
 
 **Topics/Questions raised during the review:**
 
