@@ -1,8 +1,15 @@
 cmi5 Working Group Meeting Minutes– February 25th, 2022
 
 **<u>Attendees</u>**
-
-
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Henry Ryng (InXSOL)
+* George Vilches (Rustici Software)
+* Carsten König (TUTORize GmbH)
+* Christopher Thompson (Medcom, Inc.)
+* Martin Koob (VideoLinkWell)
+* Paul Tyson (Oberon technologies)
+* Matt Westover (EZ Consulting)
 
 **<u>Notes</u>**
 
