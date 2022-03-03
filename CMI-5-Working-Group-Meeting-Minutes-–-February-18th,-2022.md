@@ -1,7 +1,17 @@
 cmi5 Working Group Meeting Minutes– February 18th, 2022
 
 **<u>Attendees</u>**
-
+* Andy Johnson (ADL)
+* George Vilches (Rustici Software)
+* Carsten König (TUTORize GmbH)
+* Christopher Thompson (Medcom, Inc.)
+* Martin Koob (VideoLinkWell)
+* Russ Engoran()
+* Paul Tyson (Oberon technologies)
+* Yifei	Dong (Keybridge Technologies)
+* Mohammed Basheeruddin ()
+* Matt Westover (EZ Consulting)
+* Cross Erica (EZ Consulting)
 
 
 **<u>Notes</u>**
