@@ -21,6 +21,15 @@ The group continued its discussion reviewing derived testing requirements agains
 The group reviewed the CATAPULT derived requirements JSON - **[*See Excel Spreadsheet*](https://github.com/AICC/CMI-5_Spec_Current/raw/gh-pages/working-docs/CMI5_DERIVED_TESTING_REQUIREMENTS_TABLE_FEB_25_MTG%20.xlsx)**
 
 **Topics/Questions raised during the review:**
+* Does an LMS reject content package if the URLs are not accessible at import time?
+* xAPI Spec version for xAPI LRS Test suite
+* Waived AU’s can not be used to satisfy a block?  (Satisfied wording does not explicitly say that a waived AU can be used)
+* If you waive any AU, you can’t have satisfaction?
+* Current Spec clarification
+    * Note that using waived in an AU will prevent satisfaction of the block that the AU is in.
+    * LMS administrators MAY issue satisfied statements for block or course?
+* Future Spec 
+    * Individual AU’s would be issued Satisfied statements (by LMS admin or based on AU’s move criteria) ?
 
 
 
