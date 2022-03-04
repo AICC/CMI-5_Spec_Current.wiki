@@ -7,10 +7,12 @@ Attendee list being compiled...
 
 **<u>Notes</u>**
 
-The group continued its discussion for last week on the effect of a "Waived" statement on moveOn Criteria (and Satisfied statements) and agreed to clarify the following clarify language:
+The group continued its discussion for last week on the effect of a "Waived" statement on moveOn Criteria (and Satisfied statements) and agreed to clarify the language in section **9.3.9 Satisfied** as follows:
 
 > **9.3.9 Satisfied**
+>
 > The LMS MUST consider that an AU that was previously issued a “Waived” statement by the LMS to have met the moveOn criteria for that AU.
+>
 > The LMS MUST use the "Satisfied" statement when the learner has met the moveOn criteria of all AU's in a block. In this statement the LMS MUST use the block object per Section 9.4. The LMS MUST use the same block object for all Satisfied statements that refer to that block.
 
 **Rationale**
