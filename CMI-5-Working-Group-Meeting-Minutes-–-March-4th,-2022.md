@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – March 4th, 2022
 * Paul Tyson (Oberon technologies)
 * Matt Westover (EZ Consulting)
 * Russ Engoran()
-* Yifei Dong ()
+* Yifei Dong (Keybridge Technologies)
 * Frankq Perez()
 
 
