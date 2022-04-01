@@ -14,7 +14,7 @@ cmi5 Working Group Meeting Minutes – March 25th, 2022
 * Thomas Turrell-Croft (BerryCloud)
 * Matt Westover (EZ Consulting)
 * Hibra Hibra()
-* Martin Koob ()
+* Martin Koob (VideoLinkWell)
 
 
 **<u>Notes</u>**
