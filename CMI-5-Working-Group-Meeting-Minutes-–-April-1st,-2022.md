@@ -6,7 +6,7 @@ cmi5 Working Group Meeting Minutes – April 1st, 2022
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
 * Carsten König (TUTORize GmbH)
-* Geir Fuhre Pettersen ()
+* Geir Fuhre Pettersen (Conexus)
 * Russ Engoran()
 * Martin Koob (VideoLinkWell)
 * Christopher Thompson (Medcom, Inc.)
