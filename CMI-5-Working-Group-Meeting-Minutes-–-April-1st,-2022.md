@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – April 1st, 2022
 * Geir Fuhre Pettersen ()
 * Russ Engoran()
 * Martin Koob (VideoLinkWell)
-* Christopher Thompson ()
+* Christopher Thompson (Medcom, Inc.)
 
 **<u>Notes</u>**
 
