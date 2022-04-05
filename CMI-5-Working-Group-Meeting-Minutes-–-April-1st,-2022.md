@@ -13,21 +13,18 @@ cmi5 Working Group Meeting Minutes – April 1st, 2022
 
 **<u>Notes</u>**
 
-The group discussed the following Topics:
+The group discussed how to approach and xAPI Profile (JSON LD) for cmi5.
 
-**xAPI Profile (JSON LD) for cmi5 **
-
-Approach:
-* One template for each cmi5 defined verb
-* One Template for all cmi5 allowed statements
-
-The Main Components of an xAPI Profile (JSON LD):
+**The Main Components of an xAPI Profile (JSON LD):**
 * Concept (verb or extension)
 * Template (template of statement – rules for is in or excluded)
 * Pattern (expect order of statements)
 * Scope Notes (for things not covered in Profile spec)
      * List what the profile can’t do – explain the rules?
 
+**Approach:**
+* One template for each cmi5 defined verb
+* One Template for all cmi5 allowed statements
 
 
 
