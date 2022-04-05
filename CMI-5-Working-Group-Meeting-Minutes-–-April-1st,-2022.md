@@ -26,9 +26,8 @@ The group discussed how to approach and xAPI Profile (JSON LD) for cmi5.
 * One template for each cmi5 defined verb
 * One Template for all cmi5 allowed statements
 
+The group also discussed the status of cmi5 in the xAPI cohort events.  
 
-
- 
 -----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
