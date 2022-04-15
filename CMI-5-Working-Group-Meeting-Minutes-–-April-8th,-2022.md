@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – April 8th, 2022
 * Martin Koob (VideoLinkWell)
 * George Vilches ()
 * Brian Miller (Rustici Software)
-* Yifei Dong ()
+* Yifei Dong (Keybridge Technologies)
 * James	Taite (DLA Training)
 
 
