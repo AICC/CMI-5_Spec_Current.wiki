@@ -1,8 +1,18 @@
 cmi5 Working Group Meeting Minutes – April 8th, 2022
 
-**<u>Attendee List</u>**
 
-pending
+**<u>Attendee List</u>**
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Brian Duck ()
+* Russ Engoran()
+* Martin Koob (VideoLinkWell)
+* George Vilches ()
+* Brian Miller (Rustici Software)
+* Yifei Dong ()
+* James	Taite (DLA Training)
+
 
 **<u>Notes</u>**
 
