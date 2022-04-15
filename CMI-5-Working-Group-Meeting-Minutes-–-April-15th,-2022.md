@@ -17,15 +17,33 @@ cmi5 Working Group Meeting Minutes – April 15th, 2022
 
 **<u>Notes</u>**
 
-The group discussed how to define the xAPI Profile (JSON LD) for cmi5 using the new xAPI Profile Server:
+**Catapult – Issues**
 
-* Profile server new location:  https://profiles.adlnet.gov
+The group discussed  [catapult Issue #34 - Invalid requirement LMS manual test procedure ](https://github.com/adlnet/CATAPULT/issues/34) - more input is needed from the submitter.   
 
-The group also began documenting xAPI Profile Specification deficiencies that prevent complete cmi5 represenation:
+**xAPI (JSON LD) Profile for cmi5**
 
-**xAPI Profile Spec deficiencies (cmi5):**
+The group continued it discussion of xAPI Profile Spec changes need to Accommodate cmi5:
 
-* Problem #1 - Unable to specify the value for context.contextActivities.category.id in determining properties.  (this is used to identify a statement as cmi5 defined)
+#1 - New “Determining Properties” needs to be added to meet deficiencies:
+
+ * context.contextActivities.category.id
+ * MoveOn 
+ * (context) extensions - e.g. https://w3id.org/xapi/cmi5/context/extensions/sessionid
+
+
+#2 - support multiple context categories (in the profile spec already ?)
+
+#3 – Modify the rule below:
+
+> Learning Record Providers authoring Statements that conform to matching Profile-described Statement Templates and Patterns SHOULD include the most up-to-date conformant Profile version as a category context activity with id equal to the version's id in those Statements, and Statements containing a Profile version as a category context activity MUST conform to any matching Statement Templates and Patterns that Profile version describes.
+
+* In addition, allow patterns to be included in conformance rules.
+* Allow conformance that does not include context.contextActivities.category
+
+
+
+Develop a (new) conformance specification for the xAPI Profile users (data conformance to a profile)
 
 
 -----
