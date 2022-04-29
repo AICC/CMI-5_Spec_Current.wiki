@@ -5,10 +5,12 @@ cmi5 Working Group Meeting Minutes – April 22nd, 2022
 
 Attendee List Pending...
 
-
 **<u>Notes</u>**
 
+**CATAPULT Issues**
 
+The group discussed the following CATAPULT Issue:
+* [Invalid requirement LMS manual test procedure #34](https://github.com/adlnet/CATAPULT/issues/34)
 
 This issue was discussed at length at the cmi5 working group meeting today (4/29/2022).    The current thinking is that section 9.6.2.3 needs clarification and that the Satisfied Statement is a "roll-up" and not "about the AU".    Here are notes from this discussion:
 
@@ -25,6 +27,10 @@ This issue was discussed at length at the cmi5 working group meeting today (4/29
 5. It appears that 9.6.2.3 was intended to be written for all statements that the LMS makes about the AU.  A Satisfied statement is usually about BLOCKS.  Which is where the Issue was raised.
 
 6. What we need to understand is what insight are we trying to gain from what we are listing in that (from a single course or block) satisfied Statement.  Is it "This is the AU that had activity that ultimately satisfied the Statement?"  If so, this is only the last AU, not the only.
+
+**Example Updates**
+
+In the course of the reviewing the JSON examples (see https://aicc.github.io/CMI-5_Spec_Current/samples/ ) it was determined that all of scenarios needed a course structure (cmi5.xml) examples to fully represent the contexts.
 
 
 -----
