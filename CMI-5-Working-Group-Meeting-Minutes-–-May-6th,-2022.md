@@ -28,7 +28,7 @@ This issue was discussed at length at the cmi5 working group meeting today (5/06
    
    > 13.1.3 Objective Metadata - id- Description:  A globally unique IRI to identify the learning objective. This id MUST be unique within the course structure.
    
-   > 13.1.4 AU Metadata - id - Description: A globally unique IRI to identify the AU. This id MUST be unique within the course structure 
+   > 13.1.4 AU Metadata - id - Description: A globally unique IRI to identify the AU. This id MUST be unique within the course structure.
 
 1. **Clarify 9.6.2.3 Publisher ID Grouping Activity**
 
@@ -44,10 +44,11 @@ This issue was discussed at length at the cmi5 working group meeting today (5/06
 
 
 
-Pull request for the above will is pending and will be reviewed at the next meeting.
+Pull request for the above is submitted ([Per May 6th, 2022 meeting - Publisher ID #766](https://github.com/AICC/CMI-5_Spec_Current/pull/766) ) and will be reviewed at the next meeting.
 
 This Catapult issue will also be discussed at the next meeting:
-[Invalid requirement citation in error for 005-1-invalid-au?](https://github.com/adlnet/CATAPULT/issues/37)
+
+* [Invalid requirement citation in error for 005-1-invalid-au?](https://github.com/adlnet/CATAPULT/issues/37)
 
 
 -----
