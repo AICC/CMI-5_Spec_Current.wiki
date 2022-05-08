@@ -12,12 +12,37 @@ Attendee List Pending...
 The group discussed the following CATAPULT Issue:
 * [Invalid requirement LMS manual test procedure #34](https://github.com/adlnet/CATAPULT/issues/34)
 
-This issue was discussed at length at the cmi5 working group meeting today (5/06/2022).   
+This issue was discussed at length at the cmi5 working group meeting today (5/06/2022).  To resolve this issue, the group agreed on the following actions:
 
-To resolve this issue, the group agreed on the following actions:
-* Provide a Publisher ID in Section 3.0 Definitions
-* Normalize the course ID descriptions in Section 13.1 
-* Clarify 9.6.2.3 Publisher ID Grouping Activity
+1. **Provide a Publisher ID in Section 3.0 Definitions**
+
+    > **3.0 Definitions**
+    >
+    > **Publisher ID** – A unique identifier for each AU and Block, and the course instance in the Course Structure that is the identifier provided by the publisher to identify the course elements.  The purpose of this ID is to identify the course elements not the publisher itself.
+
+
+1. **Normalize the course ID descriptions in Section 13.1**
+   > 13.1.1 Course Level Metadata  - id -  Description: A globally unique IRI to identify the course.
+   
+   > 13.1.2 Block Metadata - id - Description: A globally unique IRI to identify the Block. This id MUST be unique within the course structure.
+   
+   > 13.1.3 Objective Metadata - id- Description:  A globally unique IRI to identify the learning objective. This id MUST be unique within the course structure.
+   
+   > 13.1.4 AU Metadata - id - Description: A globally unique IRI to identify the AU. This id MUST be unique within the course structure 
+
+1. **Clarify 9.6.2.3 Publisher ID Grouping Activity**
+
+    > **9.6.2.3 Publisher ID Grouping Activity**
+    > Used to identify statements about the course, block, or AU using the publisher id from the course structure.
+    >
+    >
+    > The LMS MUST include an Activity object with an "id" property whose value is the unaltered value of the AU's "id" attribute from the course structure (See Section 13.1.4 AU Metadata – id) in the "grouping" context activities list in the "contextTemplate" as described in the State API (See Section 10) prior to launching an AU. 
+    >
+    >
+    > The LMS MUST include the publisher id Activity in the "grouping" context activities list for all "cmi5 defined" and "cmi5 allowed" statements it makes directly in the LRS.
+
+
+
 
 Pull request for the above will is pending and will be reviewed at the next meeting.
 
