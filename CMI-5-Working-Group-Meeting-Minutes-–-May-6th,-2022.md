@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – May 6th, 2022
 * Geir Fuhre Pettersen (Conexus)
 * James Taite (DLA Training)
 * Christopher Thompson (Medcom, Inc.)
-* Matt Westover()
+* Matt Westover (EZ Consulting)
 
 **<u>Notes</u>**
 
