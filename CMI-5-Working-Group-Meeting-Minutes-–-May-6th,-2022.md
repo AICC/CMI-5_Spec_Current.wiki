@@ -3,7 +3,16 @@ cmi5 Working Group Meeting Minutes – May 6th, 2022
 
 **<u>Attendee List</u>**
 
-Attendee List Pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC,inc)
+* Brian Miller (Rustici Software)
+* Henry Ryng (InXSOL)
+* Geir Fuhre Pettersen (Conexus)
+* James Taite (DLA Training)
+* Christopher Thompson (Medcom, Inc.)
+* Matt Westover()
 
 **<u>Notes</u>**
 
