@@ -1,9 +1,17 @@
 cmi5 Working Group Meeting Minutes – April 29nd, 2022
 
-
 **<u>Attendee List</u>**
 
-Attendee List Pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Henry Ryng (InXSOL)
+* Martin Koob ()
+* Geir Fuhre Pettersen (Conexus)
+* James Taite (DLA Training)
+* Christopher Thompson (Medcom, Inc.)
+* Matt Westover (EZ Consulting)
+* Carsten König (TUTORize GmbH)
+* Russ Engoran ()
 
 **<u>Notes</u>**
 
