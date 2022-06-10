@@ -3,6 +3,11 @@ cmi5 Working Group Meeting Minutes – May 20th, 2022
 
 **<u>Attendee List</u>**
 
+* Andy Johnson (ADL)
+* Brian Miller (Rustici Software)
+* Geir Fuhre Pettersen (Conexus)
+* Thomas Turrell-Croft (BerryCloud)
+* Russ Engoran ()
 
 **<u>Notes</u>**
 
