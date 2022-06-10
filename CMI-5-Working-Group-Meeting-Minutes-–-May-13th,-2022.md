@@ -3,8 +3,17 @@ cmi5 Working Group Meeting Minutes – May 13th, 2022
 
 **<u>Attendee List</u>**
 
-Attendee List Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Art Werkenthin (RISC, Inc)
 
+* George Vilches ()
+* Geir Fuhre Pettersen ()
+* Russ Engoran()
+* Thomas Turrell-Croft (BerryCloud)
+* Matt Westover (EZ Consulting)
+* Henry Ryng (InXSol)
+* Brian Duck ()
 
 **<u>Notes</u>**
 
