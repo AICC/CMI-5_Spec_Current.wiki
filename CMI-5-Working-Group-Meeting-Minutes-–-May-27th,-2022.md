@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – May 27th, 2022
 * James Taite (DLA Training)
 * Christopher Thompson (Medcom, Inc.)
 * Russ Engoran ()
-* Tyler Mulligan ()
+* Tyler Mulligan (SANS)
 * Yifei Dong (Keybridge Technologies)
 
 **<u>Notes</u>**
