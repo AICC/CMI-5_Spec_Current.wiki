@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – May 27th, 2022
 * Christopher Thompson (Medcom, Inc.)
 * Russ Engoran ()
 * Tyler Mulligan ()
-* Yifei	Dong (Keybridge Technologies)
+* Yifei Dong (Keybridge Technologies)
 
 **<u>Notes</u>**
 
