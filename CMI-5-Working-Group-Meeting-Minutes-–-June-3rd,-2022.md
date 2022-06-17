@@ -10,9 +10,9 @@ cmi5 Working Group Meeting Minutes – June 3rd, 2022
 * Henry Ryng (InXSOL)
 * James Taite (DLA Training)
 * Christopher Thompson (Medcom, Inc.)
-* Russ Engoran ()
 * Tyler Mulligan (SANS)
 * Yifei Dong (Keybridge Technologies)
+* Martin Koob ()
 
 
 **<u>Notes</u>**
