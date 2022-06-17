@@ -32,6 +32,12 @@ The group reviewed the following issues:
 > * Minor Version – Editions (1st edition, 2nd edition, etc.) – Minor changes in functionality.
 > * Errata – Minor corrections that do not affect functionality are not versioned. (See GitHub repository for specific revision history)
 
+**<u>No Meeting Next Week</u>**
+
+Due to the Plugfest event next week, the cmi5 working group will not be meeting on June 15, 2022.  
+
+The cmi5 working group will resume meetings June 22, 2022.
+
 -----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
