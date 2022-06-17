@@ -23,6 +23,7 @@ The group reviewed the following issues:
 * The "geo names" should mappable to numbers (e.g.  Catapult has mapped Quartz to "1.0.0").
 * Semantic Versioning (to align with xAPI spec versioning)
 
+
 (Per the Revision History section in the spec) ..
 
 > Versioning in the cmi5 specification is managed in the following manner:
