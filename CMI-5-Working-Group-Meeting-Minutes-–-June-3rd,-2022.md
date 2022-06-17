@@ -3,7 +3,16 @@ cmi5 Working Group Meeting Minutes – June 3rd, 2022
 
 **<u>Attendee List</u>**
 
-Attendee List Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, inc)
+* Henry Ryng (InXSOL)
+* James Taite (DLA Training)
+* Christopher Thompson (Medcom, Inc.)
+* Russ Engoran ()
+* Tyler Mulligan (SANS)
+* Yifei Dong (Keybridge Technologies)
 
 
 **<u>Notes</u>**
