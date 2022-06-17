@@ -12,7 +12,7 @@ cmi5 Working Group Meeting Minutes – June 3rd, 2022
 * Christopher Thompson (Medcom, Inc.)
 * Tyler Mulligan (SANS)
 * Yifei Dong (Keybridge Technologies)
-* Martin Koob ()
+* Martin Koob (VideoLinkWell)
 
 
 **<u>Notes</u>**
