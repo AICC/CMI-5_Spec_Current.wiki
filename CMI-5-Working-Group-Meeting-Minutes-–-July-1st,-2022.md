@@ -2,7 +2,21 @@ cmi5 Working Group Meeting Minutes – July 1st, 2022
 
 **<u>Attendee List</u>**
 
-Attendee List Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Tyler Mulligan (SANS)
+* George Vilches ()
+* Matt Westover (EZ Consulting)
+* Erica Coss (EZ Consulting)
+* Carsten König (TUTORize GmbH)
+* James Taite (DLA)
+* Yifei	Dong (Keybridge Technologies)
+* Simon	Hsu (Keybridge Technologies)
+* Martin Koob (Video Linkwell)
+
+
 
 
 **<u>Notes</u>**
