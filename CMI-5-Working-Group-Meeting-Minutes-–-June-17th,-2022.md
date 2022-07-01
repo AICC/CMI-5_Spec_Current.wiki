@@ -3,7 +3,19 @@ cmi5 Working Group Meeting Minutes – June 10th, 2022
 
 **<u>Attendee List</u>**
 
-Attendee List Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Art Werkenthin (RISC, inc)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (Medcom, Inc.)
+* Tyler Mulligan (SANS)
+* Martin Koob (VideoLinkWell)
+* Brian Miller (Rustici Software)
+* George Vilches ()
+* Matt Westover (EZ Consulting)
+* Erica Coss (EZ Consulting)
+* Simon Hsu (Keybridge Technologies)
 
 
 **<u>Notes</u>**
