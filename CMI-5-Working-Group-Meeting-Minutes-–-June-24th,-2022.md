@@ -2,8 +2,6 @@ cmi5 Working Group Meeting Minutes – June 24th, 2022
 
 **<u>Attendee List</u>**
 
-**<u>Attendee List</u>**
-
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Henry Ryng (InXSOL)
