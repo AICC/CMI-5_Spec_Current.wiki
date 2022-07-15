@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – July 1st, 2022
+cmi5 Working Group Meeting Minutes – July 8th, 2022
 
 **<u>Attendee List</u>**
 
