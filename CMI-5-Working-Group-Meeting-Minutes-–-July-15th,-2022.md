@@ -6,7 +6,7 @@ cmi5 Working Group Meeting Minutes – July 15th, 2022
 * Andy Johnson (ADL)
 * Florian Tolk (ADL)
 * Christopher Thompson (Medcom, Inc.)
-* George Vilches ()
+* George Vilches (Rustici Software)
 * Matt Westover (EZ Consulting)
 * Martin Koob (Video Linkwell)
 * Art Werkenthin (RISC, inc)
