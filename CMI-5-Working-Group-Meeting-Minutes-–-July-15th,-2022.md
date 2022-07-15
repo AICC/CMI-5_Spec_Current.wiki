@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – July 15th, 2022
 * Matt Westover (EZ Consulting)
 * Martin Koob (Video Linkwell)
 * Art Werkenthin (RISC, inc)
-* Xuefeng Hao ()
+* Xuefeng Hao (College of William and Mary)
 * Jack Bowden (US Army)
 
 **<u>Notes</u>**
