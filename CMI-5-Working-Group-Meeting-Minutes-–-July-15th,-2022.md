@@ -2,10 +2,16 @@ cmi5 Working Group Meeting Minutes – July 15th, 2022
 
 **<u>Attendee List</u>**
 
-...currently being compiled
-
-
-
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* George Vilches ()
+* Matt Westover (EZ Consulting)
+* Martin Koob (Video Linkwell)
+* Art Werkenthin (RISC, inc)
+* Xuefeng Hao ()
+* Jack Bowden (US Army)
 
 **<u>Notes</u>**
 
