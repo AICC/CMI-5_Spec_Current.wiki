@@ -5,7 +5,7 @@ cmi5 Working Group Meeting Minutes  – July 22nd, 2022
 
 **<u>Notes</u>**
 
-Spec Versioning
+**Spec Versioning**
 
 The group resumed its discussion on the version management process for the cmi5 Specification.
 
