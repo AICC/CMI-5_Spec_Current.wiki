@@ -5,7 +5,12 @@ cmi5 Working Group Meeting Minutes  – July 22nd, 2022
 
 **<u>Notes</u>**
 
-**Spec Versioning**
+Spec Versioning
+
+The group resumed its discussion on the version management process for the cmi5 Specification.
+
+Proposed Process:
+
 1.	Use Current Repo (CMI-5_Spec_Current)
 2.	Branch Listed as “default” will be what we advertise as the current Release 
 3.	Make a Pull Request for “quartz” branch to add the new Revision Section.
