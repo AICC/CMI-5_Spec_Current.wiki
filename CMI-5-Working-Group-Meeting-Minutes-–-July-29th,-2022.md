@@ -2,6 +2,20 @@ cmi5 Working Group Meeting Minutes – July 29th, 2022
 
 **<u>Attendee List</u>**
 
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Martin Koob (Video Linkwell)
+* Jack Bowden (US Army)
+* Randall Denney (US Navy)
+* Simon Hsu (Keybridge Technologies)
+* Yifei	Dong (Keybridge Technologies)
+* Matt Westover (EZ Consulting)
+* Carsten König (TUTORize GmbH)
+
 
 **<u>Notes</u>**
 
