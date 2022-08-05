@@ -23,7 +23,7 @@ Possible Scenario - Group of people doing the same activity:
 * Actor provided as group (on launch line) – used for all cmi defined statements
 * cmi5 allowed statements –  can be sent for each agent/individual's specific actions
 * Statements can be grouped together by Registration for easier reporting.
-
+* xAPI 2.0 – will have “contextAgents” and “contextGroups” which will make cmi5 group actor support more useful.
 
 -----
 
