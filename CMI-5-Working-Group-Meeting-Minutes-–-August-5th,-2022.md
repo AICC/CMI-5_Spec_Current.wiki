@@ -2,6 +2,19 @@ cmi5 Working Group Meeting Minutes – August 5th, 2022
 
 **<u>Attendee List</u>**
 
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Martin Koob (Video Linkwell)
+* Jack Bowden (US Army)
+* Yifei	Dong (Keybridge Technologies)
+* James Taite (DLA)
+* Henry Ryng (inXsol)
+* Vineet Mahesh (inXsol)
+* Vadim Bachmutsky (Amazon)
 
 
 
