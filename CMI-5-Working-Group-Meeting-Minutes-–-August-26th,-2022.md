@@ -42,9 +42,7 @@ Scenario: Learners taking a course (together in a classroom).  An instructor lau
     * These Learner specific actions are recorded by cmi5 allowed statements (actor is agent)
 5. The AU records data for Group Actor (complete, etc.)
 
-Things to define:
-* Group Actor Properties
-* Allowed Statements Actor (agent)
+
 
 -----
 
