@@ -2,7 +2,15 @@ cmi5 Working Group Meeting Minutes – August 12th, 2022
 
 **<u>Attendee List</u>**
 
-..not compiled yet
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Brian Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Martin Koob (Video Linkwell)
+* Carsten	König (TUTORize GmbH)
+* Tyler Mulligan ()
+* Henry Ryng (inXsol)
 
 
 **<u>Notes</u>**
