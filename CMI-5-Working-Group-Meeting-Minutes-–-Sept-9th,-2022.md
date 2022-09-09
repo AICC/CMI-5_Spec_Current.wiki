@@ -23,6 +23,10 @@ Currently, most (if not all) LRS’s will the allow calls to the document API’
 
 Section _10.0 xAPI State Data Model_ should change "State API PUT Properties:” should be “State API parameters:”.  As the method (PUT or POST) is not called out as a requirement and is not relevant. 
 
+**New cmi5 functional changes and handoff to IEEE**
+
+The group discussed the time frame for adding potentially new features to cmi5 (including group actor).  It was determined that actual spec changes should wait until the cmi5 specification is handed off to the IEEE.  The establishment on an IEEE working for cmi5 is expected sometime in Q1 2023.  In the meantime the cmi5 working group will continue to identify new functional/feature changes.
+
 
 -----
 
