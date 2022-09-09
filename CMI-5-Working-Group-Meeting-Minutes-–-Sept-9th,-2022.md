@@ -1,0 +1,20 @@
+cmi5 Working Group Meeting Minutes – Sept 9th, 2022
+
+**<u>Attendee List</u>**
+
+* list pending..
+
+
+**<u>Notes</u>**
+
+The group continued its discussion on group actor support for cmi5 and reviewed sections of the cmi5 specification that would be impacted.
+
+-----
+
+**<u>All Previous cmi5 Meeting Minutes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+**<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
