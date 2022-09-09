@@ -10,12 +10,12 @@ cmi5 Working Group Meeting Minutes – Sept 9th, 2022
 The group continued its discussion on group actor support for cmi5 and reviewed sections of the cmi5 specification that would be impacted.
 
 The following changes to the cmi5 specification would be needed to support group actors:
-* 3.0 Definitions -
-* 9.2 Actor -
-* 8.1.3 actor -
-* 10.0 xAPI State Data Model - 
-* 11.0 xAPI Agent Profile Data Model - 
-* Actor Examples - 
+* **3.0 Definitions** - Learner: The end user **_(or group of users)_** viewing/using the learning content (AUs). 
+* **9.2 Actor** - The Actor property MUST be defined by the LMS. The Actor property MUST contain an "account" IFI as defined in the xAPI specification **_(for Agent or Identified Group)_**.
+* **8.1.3 actor** - Description: A JSON _**Actor**_ object (as defined in the xAPI specification) that identifies the individual learner (or group of learners) launching the AU so the AU will be able to include it in xAPI requests.
+* **10.0 xAPI State Data Model** - agent: **_Actor_** representing the LMS learner being enrolled. This MUST match the actor property used by the LMS at AU launch time
+* **11.0 xAPI Agent Profile Data Model** - In cmi5, Learner Preferences are scoped to the _**Actor**_ representing the enrolled LMS learner. 
+* **Actor Examples** - Provide examples of Both a Group Actor AND an Agent/Individual Actor in designated sections.  (e.g. Section 8)
 
 Currently, most (if not all) LRS’s will the allow calls to the document API’s to use a group actor with an IFI and will ignore the member list if present.   (Event though the xAPI spec may have some ambiguity about group actors with document APIs, these changes could be implemented and reasonably expected to work)
 
