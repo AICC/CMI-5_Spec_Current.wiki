@@ -2,7 +2,16 @@ cmi5 Working Group Meeting Minutes – Sept 9th, 2022
 
 **<u>Attendee List</u>**
 
-* list pending..
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Brian	Miller (Rustici Software)
+* George Vilches (Rustici Software)
+* Yifei Dong (Keybridge Technologies)
+* Henry	Ryng (INXSOL)
+* Vineet Mahesh (INXSOL)
+* Geir Fuhre Pettersen (Conexus)
+* Tyler Mulligan ()
 
 
 **<u>Notes</u>**
