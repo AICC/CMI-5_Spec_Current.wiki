@@ -17,6 +17,7 @@ The following changes to the cmi5 specification would be needed to support group
 * 11.0 xAPI Agent Profile Data Model - 
 * Actor Examples - 
 
+Currently, most (if not all) LRS’s will the allow calls to the document API’s to use a group actor with an IFI and will ignore the member list if present.   (Event though the xAPI spec may have some ambiguity about group actors with document APIs, these changes could be implemented and reasonably expected to work)
 
 -----
 
