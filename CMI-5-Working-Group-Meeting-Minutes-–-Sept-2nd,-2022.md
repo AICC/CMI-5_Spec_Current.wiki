@@ -2,7 +2,14 @@ cmi5 Working Group Meeting Minutes – Sept 2nd, 2022
 
 **<u>Attendee List</u>**
 
-* list pending..
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Christopher Thompson ()
+* George Vilches (Rustici Software)
+* Yifei Dong (Keybridge Technologies)
+* Simon Hsu (Keybridge Technologies)
+* James Taite (DLA)
 
 
 **<u>Notes</u>**
