@@ -9,6 +9,15 @@ cmi5 Working Group Meeting Minutes – Sept 9th, 2022
 
 The group continued its discussion on group actor support for cmi5 and reviewed sections of the cmi5 specification that would be impacted.
 
+The following changes to the cmi5 specification would be needed to support group actors:
+* 3.0 Definitions -
+* 9.2 Actor -
+* 8.1.3 actor -
+* 10.0 xAPI State Data Model - 
+* 11.0 xAPI Agent Profile Data Model - 
+* Actor Examples - 
+
+
 -----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
