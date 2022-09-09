@@ -21,7 +21,7 @@ Currently, most (if not all) LRS’s will the allow calls to the document API’
 
 **cmi5 Specification clarification**
 
-Section 10.0 xAPI State Data Model c
+Section _10.0 xAPI State Data Model_ should change "State API PUT Properties:” should be “State API parameters:”.  As the method (PUT or POST) is not called out as a requirement and is not relevant. 
 
 
 -----
