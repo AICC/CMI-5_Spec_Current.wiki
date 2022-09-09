@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes – Sept 9th, 2022
 * Henry	Ryng (INXSOL)
 * Vineet Mahesh (INXSOL)
 * Geir Fuhre Pettersen (Conexus)
-* Tyler Mulligan ()
+* Tyler Mulligan (SANS)
 
 
 **<u>Notes</u>**
