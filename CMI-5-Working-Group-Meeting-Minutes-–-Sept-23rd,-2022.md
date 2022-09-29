@@ -7,6 +7,7 @@ pending....
 
 **<u>Notes</u>**
 
+The group continued its discussion of proposed (new) cmi5 Features for spec version 2.0 (IEEE)
 
 Sources for New features/fixes (2.0)
 * Extensions
