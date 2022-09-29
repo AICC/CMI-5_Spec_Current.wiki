@@ -2,7 +2,13 @@ cmi5 Working Group Meeting Minutes – Sept 16th, 2022
 
 **<u>Attendee List</u>**
 
-pending....
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Carsten König (TUTORize GmbH)
+* James Taite (DLA)
+* Yifei Dong (Keybridge Technologies)
+* Michael Francis (Curriki)
 
 
 **<u>Notes</u>**
