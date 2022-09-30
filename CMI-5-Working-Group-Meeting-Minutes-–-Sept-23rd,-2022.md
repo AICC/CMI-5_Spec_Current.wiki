@@ -2,7 +2,14 @@ cmi5 Working Group Meeting Minutes – Sept 23rd, 2022
 
 **<u>Attendee List</u>**
 
-pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Carsten König (TUTORize GmbH)
+* Yifei Dong (Keybridge Technologies)
+* Mohammed Basheeruddin ()
+* Brian	Miller (Rustici Software)
 
 
 **<u>Notes</u>**
