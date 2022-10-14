@@ -9,7 +9,7 @@ Being compiled...
 
 The group continued its discussion of proposed (new) cmi5 Features for spec version 2.0 (IEEE)
 
-Following is proposed language for _requires _and _collateralCredit _course structure features :
+Following is proposed language for _requires_ and _collateralCredit_ course structure features :
 
 > ### **requires**
 
