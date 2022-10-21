@@ -26,7 +26,7 @@ The group reviewed the following cmi5 Issues – Marked “Deferred to Next Rele
    * Should the LMS also be required to provide registration id’s for all Statements?
    * Revisit with more implementers
 
-* Prohibition of AU using LMS specific Verbs #576
+* **Prohibition of AU using LMS specific Verbs #576**
    * Per the May 11th, 2018 cmi5 meeting. This is the proposed wording for explicitly Prohibiting AU's from making cmi5 defined statements with verbs that are intended for LMS use only (Launched, Waived, Abandoned, Satisfied)
    * The group agreed (10/21/2022) – reinforcement of what was originally understood
    * Why would an AU do this? An AU/LMS combined scenario?
