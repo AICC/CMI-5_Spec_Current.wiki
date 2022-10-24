@@ -2,8 +2,15 @@ cmi5 Working Group Meeting Minutes – October 21st, 2022
 
 **<u>Attendee List</u>**
 
-Attendee list pending...
-
+* Bill McDonald (Working Group Leader)
+* Florian Tolk (ADL)
+* Christopher Thompson (Medcom, Inc.)
+* Yifei Dong (Keybridge Technologies)
+* Simon	Hsu (Keybridge Technologies)
+* Vineet Mahesh (InXSOL)
+* James Taite (DLA)
+* Carsten König (TUTORize GmbH)
+* Martin Koob (VideoLinkwell)	
 
 **<u>Notes</u>**
 
