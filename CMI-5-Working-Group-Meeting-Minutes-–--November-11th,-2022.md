@@ -8,10 +8,6 @@ cmi5 Working Group Meeting Minutes –  November 11th, 2022
 * Martin Koob (VideoLinkWell)
 * Vilches George ()
 
-</body>
-
-</html>
-
 
 **<u>Notes</u>**
 
