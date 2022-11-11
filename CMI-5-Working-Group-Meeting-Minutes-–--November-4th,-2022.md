@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes –  November 4th, 2022
 * Vineet Mahesh (INXSol)
 * Henry Ryng (INXSol)
 * James Taite (DLA)
-* Christopher Thompson 
+* Christopher Thompson  (Medcom, Inc.)
 
 
 **<u>Notes</u>**
