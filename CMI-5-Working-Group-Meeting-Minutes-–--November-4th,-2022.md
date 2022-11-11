@@ -5,7 +5,7 @@ cmi5 Working Group Meeting Minutes –  November 4th, 2022
 * Bill McDonald (Working Group Leader)
 * Andy Jonhson (ADL)
 * Brian Miller (Rustici Software)
-* Yifei Dong 
+* Yifei Dong (Keybridge Technologies)
 * Martin Koob (VideoLinkWell)
 * Vineet Mahesh (INXSol)
 * Henry Ryng (INXSol)
