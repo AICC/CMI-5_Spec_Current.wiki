@@ -24,13 +24,10 @@ The group reviewed 3 separate commits in this issue and requested that submitter
          * **9.5.1 Score**
            > A score **MAY** be reported.  If a score is reported by an AU, the verb MUST be consistent with "masteryScore" (if defined for the AU in the LMS Launch Data).
 
-
-
 * **Capitalization and quoting of concepts is not done consistently throughout the cmi5 Profile Specification document #773**
-
-Make consistent capitalization and quotation rules for :
-* cmi5 Verb Terms
-* xAPI Terms (Verbs, Properties, APIs, etc.)
+     * Make consistent capitalization and quotation rules for :
+         * cmi5 Verb Terms
+         * xAPI Terms (Verbs, Properties, APIs, etc.)
 
 More discussion required
 
