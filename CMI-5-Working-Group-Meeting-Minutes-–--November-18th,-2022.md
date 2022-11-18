@@ -14,14 +14,14 @@ _Attendee list being compiled_
 The group reviewed 3 separate commits in this issue and requested that submitter (Martin Koob) create 2 separate pull requests as follows:
     * **Pull Request #1** - Commit([268bfca](https://github.com/AICC/CMI-5_Spec_Current/pull/772/commits/268bfca7e380aeefb46c1dc4e480d04089d91134)) - The group agreed to these changes 
     * **Pull Request #2** - The group agreed to the following changes:
-         * 10.2.3 launchParameters - Capitalize MAY 
-         * 13.1.4 AU Metadata - Capitalize MAY in section and in launchMethod
-         * Section 5
-               * An LMS imports a course structure which contains at least one AU. Optionally, the course structure **can** include one or more blocks, which consist of 1 or more AUs or nested blocks.
-               * AUs **MAY** use additional verbs not listed in this specification.
+         * **9.3.7 Waived** - Capitalize MAY
+         * **10.2.3 launchParameter**s - Capitalize MAY 
+         * **13.1.4 AU Metadata** - Capitalize MAY in section and in **launchMethod**
+         * **5.0 Conceptual Model: Informative**
+             > * An LMS imports a course structure which contains at least one AU. Optionally, the course structure **can** include one or more blocks, which consist of 1 or more AUs or nested blocks.
+             > * AUs **MAY** use additional verbs not listed in this specification.
 
-         * 9.5.1 Score
-           > ### 9.5.1 Score
+         * **9.5.1 Score**
            > A score **MAY** be reported.  If a score is reported by an AU, the verb MUST be consistent with "masteryScore" (if defined for the AU in the LMS Launch Data).
 
 
