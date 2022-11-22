@@ -31,6 +31,14 @@ The group reviewed 3 separate commits in this issue and requested that submitter
 
 More discussion required
 
+**<u>Next Meeting</u>**
+
+There will be no cmi5 working group meeting next week due to the US Thanksgiving Holiday.
+
+The cmi5 working group will resume meeting on Dec 2, 10:30am US Eastern Time.
+
+
+
 -----
 
 **<u>All Previous cmi5 Meeting Minutes</u>** 
