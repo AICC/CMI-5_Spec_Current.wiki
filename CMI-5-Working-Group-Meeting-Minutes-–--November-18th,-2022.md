@@ -2,7 +2,18 @@ cmi5 Working Group Meeting Minutes – November 18th, 2022
 
 **<u>Attendee List</u>**
 
-_Attendee list being compiled_
+* Bill McDonald (Working Group Leader)
+* Florian Tolk (ADL)
+* Andy Johnson (ADL)
+* Megan	Bohland (ADL)
+* Brian Miller (Rustici Software)
+* Christopher Thompson (Medcom, Inc.)
+* Yifei Dong (Keybridge Technologies)
+* David	Nguyen ()
+* Vineet Mahesh (InXSOL)
+* James Taite (DLA)
+* Carsten König (TUTORize GmbH)
+* Martin Koob (VideoLinkwell)	
 
 
 **<u>Notes</u>**
