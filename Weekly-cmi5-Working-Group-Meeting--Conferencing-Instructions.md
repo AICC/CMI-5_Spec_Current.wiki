@@ -14,8 +14,7 @@ Every Friday, 10:30am US Eastern Time
 
 Click link below to register 
 
-* https://attendee.gotowebinar.com/register/4105493268661061136
-
+* https://ieeesa.webex.com/ieeesa/j.php?MTID=m93baa6a73d2866ee3eb4ba2f3c0ec646
 
 
 
