@@ -12,7 +12,7 @@ Every Friday, 10:30am US Eastern Time
 
 ### Connection Instructions
 
-Click Web link below to join the meeting:
+Click WebEx link below to join the meeting:
 
 * https://ieeesa.webex.com/ieeesa/j.php?MTID=m93baa6a73d2866ee3eb4ba2f3c0ec646
 
