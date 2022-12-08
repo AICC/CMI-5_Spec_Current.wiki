@@ -22,7 +22,7 @@ The cmi5 working group meets weekly to discuss cmi5 topics (specification issues
 ### cmi5 Working Group Conferences
 The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  If you would like to participate (or just "listen in") please see link below:
 
-* [cmi5-Working-Group-Meeting - Conferencing Instructions](https://github.com/AICC/CMI-5_Spec_Current/wiki/Weekly-cmi5-Working-Group-Meeting---Conferencing-Instructions)
+* [cmi5-Working-Group-Meeting - Conferencing Instructions](https://github.com/AICC/CMI-5_Spec_Current/wiki/Weekly-cmi5-Working-Group-Meeting--Conferencing-Instructions)
 
 
 ***
