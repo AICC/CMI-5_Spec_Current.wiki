@@ -17,7 +17,7 @@ The cmi5 working group meets weekly to discuss cmi5 topics (specification issues
 
 * **[[See cmi5 weekly meeting minutes | cmi5 Working Group Meeting Minutes]]**
 
-### cmi5 Working Group Conferences
+### cmi5 Working Group Meetings
 The cmi5 Working group has a Web conference every Friday at 10:30am US Eastern Time to actively work on the project.  If you would like to participate (or just "listen in") please see the instructions below:
 
 * **Meeting Time:** Every Friday, 10:30am US Eastern Time
