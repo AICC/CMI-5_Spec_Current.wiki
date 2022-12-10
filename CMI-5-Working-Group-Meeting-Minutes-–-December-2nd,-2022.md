@@ -7,6 +7,18 @@ Attendee list pending....
 
 **<u>Notes</u>**
 
+The group discussed the following:
+
+#1 - How the "requires" extension would be used to implement prerequisites
+ * Course Structure Prerequisites (Requires)
+ * LRS vs LMS
+
+#2 - returnUrl used with ownWindow vs anyWindow – how should it behave
+
+#3 - cmi5 related presentations
+ * xAPI Party – Learning Guild - Alternative launch environment for cmi5 (Ios, Android, Linux, windows, etc.)
+ * ITSEC – cmi5 presentations
+
 
 
 **<u>Next Meeting</u>**
