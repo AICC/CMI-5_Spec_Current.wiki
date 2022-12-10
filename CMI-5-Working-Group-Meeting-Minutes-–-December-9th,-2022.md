@@ -1,4 +1,4 @@
-cmi5 Working Group Meeting Minutes – December 2nd, 2022
+cmi5 Working Group Meeting Minutes – December 9th, 2022
 
 **<u>Attendee List</u>**
 
