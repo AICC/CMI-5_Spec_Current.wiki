@@ -8,7 +8,7 @@ cmi5 Working Group Meeting Minutes – November 18th, 2022
 * Megan	Bohland (ADL)
 * Brian Miller (Rustici Software)
 * George Vilches ()	
-* Christopher Thompson (Medcom, Inc.)
+* Christopher Thompson (National Council For Mental Wellbeing)
 * Yifei Dong (Keybridge Technologies)
 * David	Nguyen ()
 * Vineet Mahesh (InXSOL)
