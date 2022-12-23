@@ -11,7 +11,7 @@ cmi5 Working Group Meeting Minutes –  November 4th, 2022
 * Vineet Mahesh (INXSol)
 * Henry Ryng (INXSol)
 * James Taite (DLA)
-* Christopher Thompson  (Medcom, Inc.)
+* Christopher Thompson  (National Council For Mental Wellbeing)
 
 
 **<u>Notes</u>**
