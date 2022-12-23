@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – December 2nd, 2022
 * Geir Fuhre Pettersen (Conexus)
 * Henry Ryng (InXSOL)
 * Vineet Mahesh (InXSOL)
-* Christopher Thompson ()
+* Christopher Thompson (National Council For Mental Wellbeing)
 * George Vilches ()
 
 
