@@ -2,7 +2,16 @@ cmi5 Working Group Meeting Minutes – December 2nd, 2022
 
 **<u>Attendee List</u>**
 
-Attendee list pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Megan Bohland (ADL)
+* Yifei Dong (Keybridge Technologies)
+* Martin Koob (VideoLinkWell)
+* Geir Fuhre Pettersen (Conexus)
+* Henry Ryng (InXSOL)
+* Vineet Mahesh (InXSOL)
+* Christopher Thompson ()
+* George Vilches ()
 
 
 **<u>Notes</u>**
