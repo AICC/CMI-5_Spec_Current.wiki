@@ -4,7 +4,7 @@ cmi5 Working Group Meeting Minutes – October 21st, 2022
 
 * Bill McDonald (Working Group Leader)
 * Florian Tolk (ADL)
-* Christopher Thompson (Medcom, Inc.)
+* Christopher Thompson (National Council For Mental Wellbeing)
 * Yifei Dong (Keybridge Technologies)
 * Simon	Hsu (Keybridge Technologies)
 * Vineet Mahesh (InXSOL)
