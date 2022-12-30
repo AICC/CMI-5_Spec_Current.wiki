@@ -2,15 +2,15 @@ cmi5 Working Group Meeting Minutes – December 30th, 2022
 
 **<u>Attendee List</u>**
 
-* Bill McDonald
-* Andy Johnson
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
 * Franklin Ludgood
-* Henry Ryng
-* Vineet Mahesh
-* Christopher Thompson
-* Simon Tsu
-* Megan Bohland
-* Martin Koob
+* Henry Ryng (InXSOL)
+* Vineet Mahesh (InXSOL)
+* Christopher Thompson 
+* Simon Tsu (Keybridge Technologies)
+* Megan Bohland (ADL)
+* Martin Koob (VideoLinkWell)
 
 
 **<u>Notes</u>**
