@@ -4,7 +4,7 @@ cmi5 Working Group Meeting Minutes – December 30th, 2022
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Franklin Ludgood ()
+* Franklin Ludgood (NETC)
 * Henry Ryng (InXSOL)
 * Vineet Mahesh (InXSOL)
 * Christopher Thompson (National Council For Mental Wellbeing)
