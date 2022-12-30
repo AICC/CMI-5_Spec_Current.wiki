@@ -2,7 +2,14 @@ cmi5 Working Group Meeting Minutes – December 23rd, 2022
 
 **<u>Attendee List</u>**
 
-....Attendee List Pending
+* Bill McDonald (working group leader)
+* Andy Johnson (ADL)
+* Megan Bohland (ADL)
+* Christopher Thompson
+* Martin Koob (VideoLinkWell)
+* George Vilches ()
+* Henry Ryng (InXSOL)
+* Tyler Mulligan ()
 
 
 **<u>Notes</u>**
