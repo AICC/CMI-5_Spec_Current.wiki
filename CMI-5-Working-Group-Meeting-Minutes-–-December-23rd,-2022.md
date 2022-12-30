@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – December 23rd, 2022
 * Martin Koob (VideoLinkWell)
 * George Vilches ()
 * Henry Ryng (InXSOL)
-* Tyler Mulligan ()
+* Tyler Mulligan (SANS)
 
 
 **<u>Notes</u>**
