@@ -6,6 +6,8 @@ cmi5 Working Group Meeting Minutes – January 6th, 2022
 
 **<u>Notes</u>**
 
+**Time Calculation**
+
 The group revisited its discussion of Time calculation. 
 
 * The AU calculates duration for statements it makes.
@@ -19,7 +21,7 @@ The group revisited its discussion of Time calculation.
      * Total Duration in Browse Mode
      * Total Duration in Normal Mode
 
-
+**Session Voiding**
 
 The discussion around time calculation also spawn a discussion around Statement Voiding and "Session Voiding".  The group will review the cmi5 spec for its language on statement voiding and discuss how "Session Voiding" might be done.
 
