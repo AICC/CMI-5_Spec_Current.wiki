@@ -13,7 +13,7 @@ cmi5 Working Group Meeting Minutes – January 13th, 2022
 * Megan Bohland (ADL)
 * Henry Ryng (InXSOL)
 * Simon Hsu (Keybridge Technologies)
-* Tyler Mulligan
+* Tyler Mulligan (SANS)
 * Vineet Mahesh (InXSOL)
 * Yifei Dong (Keybridge Technologies)
 
