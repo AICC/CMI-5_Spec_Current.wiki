@@ -2,7 +2,20 @@ cmi5 Working Group Meeting Minutes – January 13th, 2022
 
 **<u>Attendee List</u>**
 
-Attendee list pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Martin Koob (VideoLinkWell)
+* Jim Taite (
+* Brian Miller (Rustici Software)
+* Thomas Turrell-Croft
+* Christopher Thompson (National Council For Mental Wellbeing)
+* Florian Tolk (ADL)
+* Megan Bohland (ADL)
+* Henry Ryng (InXSOL)
+* Simon Hsu (Keybridge Technologies)
+* Tyler Mulligan
+* Vineet Mahesh (InXSOL)
+* Yifei Dong (Keybridge Technologies)
 
 
 **<u>Notes</u>**
