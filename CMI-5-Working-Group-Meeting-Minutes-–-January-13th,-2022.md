@@ -5,7 +5,7 @@ cmi5 Working Group Meeting Minutes – January 13th, 2022
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
 * Martin Koob (VideoLinkWell)
-* Jim Taite (
+* James Taite (DLA)
 * Brian Miller (Rustici Software)
 * Thomas Turrell-Croft
 * Christopher Thompson (National Council For Mental Wellbeing)
