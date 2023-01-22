@@ -42,6 +42,13 @@ Usage example (short hand reference for a statement type with specific value of 
 
 **Proposed spec changes:**
 
+Add information language to explain how the concept of statement is referred to in the spec:
+
+> This document uses, as shorthand, specific vocabulary such as verbs in conjunction with the word "statement" (e.g., a "completed" statement).  This shorthand refers to that statement meeting all requirements that would accompany the correct use of that concept.
+
+
+Update - 9.3.5 Failed - as follows:
+
 > **9.3.5 Failed**
 >
 > The criterion for "Failed" is determined by the course designer.
