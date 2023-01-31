@@ -4,6 +4,7 @@ Meeting minutes are usually compiled every week.
 Minutes from previous meetings are arranged below from most recent to least recent.
 
 ### 2022
+* [[CMI 5 Working Group Meeting Minutes – January 27th, 2022|CMI 5 Working Group Meeting Minutes – January 27th, 2022]]
 * [[CMI 5 Working Group Meeting Minutes – January 20th, 2022|CMI 5 Working Group Meeting Minutes – January 20th, 2022]]
 * [[CMI 5 Working Group Meeting Minutes – January 13th, 2022|CMI 5 Working Group Meeting Minutes – January 13th, 2022]]
 * [[CMI 5 Working Group Meeting Minutes – January 6th, 2022|CMI 5 Working Group Meeting Minutes – January 6th, 2022]]
