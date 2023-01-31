@@ -2,6 +2,16 @@ cmi5 Working Group Meeting Minutes – January 27th, 2022
 
 **<u>Attendee List</u>**
 
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Brian Miller (Rustici Software)
+* Thomas Turrell-Croft ()
+* Lisa Toquothty ()
+* Franklin Ludgood ()
+* Vineet Mahesh (InXSOL)
+* Henry Ryng (InXSOL)
+* Christopher Thompson (National Council For Mental Wellbeing)
+* Yifei Dong (Keybridge Technologies)
 
 
 
