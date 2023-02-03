@@ -6,7 +6,7 @@ Minutes from previous meetings are arranged below from most recent to least rece
 ### 2022
 * [[CMI 5 Working Group Meeting Minutes – February 3rd, 2023|CMI 5 Working Group Meeting Minutes – February 3rd, 2023]]
 * [[CMI 5 Working Group Meeting Minutes – January 27th, 2023|CMI 5 Working Group Meeting Minutes – January 27th, 2023]]
-* [[CMI 5 Working Group Meeting Minutes – January 20th, 2023|CMI 5 Working Group Meeting Minutes – January 20th, 2022]]
+* [[CMI 5 Working Group Meeting Minutes – January 20th, 2023|CMI 5 Working Group Meeting Minutes – January 20th, 2023]]
 * [[CMI 5 Working Group Meeting Minutes – January 13th, 2023|CMI 5 Working Group Meeting Minutes – January 13th, 2022]]
 * [[CMI 5 Working Group Meeting Minutes – January 6th, 2023|CMI 5 Working Group Meeting Minutes – January 6th, 2022]]
 * [[CMI 5 Working Group Meeting Minutes – December 30th, 2022|CMI 5 Working Group Meeting Minutes – December 30th, 2022]]
