@@ -4,7 +4,8 @@ cmi5 Working Group Meeting Minutes – February 3rd, 2023
 
 * Bill McDonald (Working Group Leader)
 * Andy Johnson (ADL)
-* Brian Miller (Rustici Software)
+* Florian Tolk (ADL)
+* Megan Bohland (ADL)
 * Thomas Turrell-Croft ()
 * Lisa Toquothty ()
 * Franklin Ludgood ()
@@ -12,7 +13,10 @@ cmi5 Working Group Meeting Minutes – February 3rd, 2023
 * Henry Ryng (InXSOL)
 * Christopher Thompson (National Council For Mental Wellbeing)
 * Yifei Dong (Keybridge Technologies)
-
+* Simon Hsu (Keybridge Technologies)
+* Chetan ()
+* Jim Taite (DLA)
+* Cory Norman ()
 
 
 **<u>Notes</u>**
