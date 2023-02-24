@@ -2,7 +2,17 @@ cmi5 Working Group Meeting Minutes – February 10th, 2023
 
 **<u>Attendee List</u>**
 
-Attendee List Pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson (ADL)
+* Florian Tolk (ADL)
+* Megan Bohland (ADL)
+* Thomas Turrell-Croft (cloudberry)
+* Franklin Ludgood ()
+* Christopher Thompson (National Council For Mental Wellbeing)
+* Simon Hsu (Keybridge Technologies)
+* Cory Norman ()
+* Martin Koob (VideoLinkWell)
+
 
 **<u>Notes</u>**
 
