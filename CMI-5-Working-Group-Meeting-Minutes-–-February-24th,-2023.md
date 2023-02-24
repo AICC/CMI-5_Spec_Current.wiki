@@ -9,7 +9,7 @@ cmi5 Working Group Meeting Minutes – February 24th, 2023
 * Franklin Ludgood ()
 * Vineet Mahesh (INXSOL)
 * Henry Ryng (INXSOL)
-* Jim Taite ()
+* Jim Taite (DLA)
 * Simon Tsu (Keybridge Technologies)
 * Yifei Dong (Keybridge Technologies)
 
