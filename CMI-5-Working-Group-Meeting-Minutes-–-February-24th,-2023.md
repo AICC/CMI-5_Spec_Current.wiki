@@ -2,7 +2,17 @@ cmi5 Working Group Meeting Minutes – February 24th, 2023
 
 **<u>Attendee List</u>**
 
-* pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Megan Bohland (ADL)
+* Martin Koob (VideoLinkWell)
+* Franklin Ludgood ()
+* Vineet Mahesh (INXSOL)
+* Henry Ryng (INXSOL)
+* Jim Taite ()
+* Simon Tsu (Keybridge Technologies)
+* Yifei Dong (Keybridge Technologies)
+
 
 
 **<u>Notes</u>**
