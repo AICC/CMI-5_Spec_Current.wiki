@@ -2,7 +2,17 @@ cmi5 Working Group Meeting Minutes – March 3rd, 2023
 
 **<u>Attendee List</u>**
 
-Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Florian Tolk (ADL)
+* Megan Bohland (ADL)
+* George Vilches ()
+* Brian Miller (Rustici Software)
+* Martin Koob (VideoLinkWell)
+* Vineet Mahesh (INXSOL)
+* Jim Taite (DLA)
+* Lisa Toquothty ()
+* Thomas Turrell-Croft (berrycloud)
 
 
 
