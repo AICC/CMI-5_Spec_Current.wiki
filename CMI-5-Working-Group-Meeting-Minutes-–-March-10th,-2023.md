@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes – March 10th, 2023
 * Jim Taite (DLA)
 * Franklin Ludgood()
 * Lisa Toquothty ()
-* Christopher Thompson 
+* Christopher Thompson (National Council For Mental Wellbeing)
 
 
 
