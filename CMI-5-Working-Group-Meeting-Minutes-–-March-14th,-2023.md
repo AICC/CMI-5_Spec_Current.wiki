@@ -3,6 +3,18 @@ cmi5 Working Group Meeting Minutes – March 14th, 2023
 **<u>Attendee List</u>**
 
 * Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Megan Bohland (ADL)
+* Martin Koob (VideoLinkWell)
+* Jim Taite (DLA)
+* Franklin Ludgood()
+* Christopher Thompson (National Council For Mental Wellbeing)
+* David Pesce (Exputo)
+* Dr. Cory Norman ()
+* Vineet Minesh (InXsol)
+* Henry Ryng (InXsol)
+* Yifei Dong (Keybridge Technologies) 
+* Simon Hsu (Keybridge Technologies)
 
 
 
