@@ -2,7 +2,19 @@ cmi5 Working Group Meeting Minutes – March 31st, 2023
 
 **<u>Attendee List</u>**
 
-pending...
+* Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Megan Bohland (ADL)
+* Florian Tolk (ADL)
+* Thomas Turrell-Croft (berrycloud)
+* George Vilches ()
+* Jim Taite (DLA)
+* Franklin Ludgood()
+* Christopher Thompson (National Council For Mental Wellbeing)
+* Vineet Minesh (InXsol)
+* Henry Ryng (InXsol)
+* Yifei Dong (Keybridge Technologies)
+* Simon Hsu (Keybridge Technologies)
 
 
 
