@@ -2,7 +2,19 @@ cmi5 Working Group Meeting Minutes – April 7th, 2023
 
 **<u>Attendee List</u>**
 
-Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Florian Tolk (ADL)
+* George Vilches ()
+* Brian Miller (Rustici Software)
+* Jim Taite (DLA)
+* Franklin Ludgood()
+* Christopher Thompson (National Council For Mental Wellbeing)
+* Vineet Minesh (InXsol)
+* Henry Ryng (InXsol)
+* Yifei Dong (Keybridge Technologies)
+* Simon Hsu (Keybridge Technologies)
+
 
 
 
