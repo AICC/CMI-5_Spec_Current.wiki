@@ -2,7 +2,16 @@ cmi5 Working Group Meeting Minutes – April 14th, 2023
 
 **<u>Attendee List</u>**
 
-Pending....
+* Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Florian Tolk (ADL)
+* Megan Bohland (ADL)
+* Lisa Toquothty ()
+* George Vilches ()
+* Christopher Thompson (National Council For Mental Wellbeing)
+* Vineet Minesh (InXsol)
+* Henry Ryng (InXsol)
+* Yifei Dong (Keybridge Technologies)
 
 
 
