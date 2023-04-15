@@ -31,12 +31,12 @@ The following pull requests still reference verb names as "code" and need to be 
 
 The group reviewed the following sections to apply the style conventions. (Pull Request pending):
 
-9.6.3.3 launchMode
-9.6.3.4 launchURL
-9.6.3.6 moveOn
-9.6.3.7 launchParameters
-9.7 Timestamp
-10.1 Overview
+* 9.6.3.3 launchMode
+* 9.6.3.4 launchURL
+* 9.6.3.6 moveOn
+* 9.6.3.7 launchParameters
+* 9.7 Timestamp
+* 10.1 Overview
 
 Next week the group will:
 * resume at section _10.2.1 contextTemplate_
