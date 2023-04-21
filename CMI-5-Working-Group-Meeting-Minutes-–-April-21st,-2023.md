@@ -45,7 +45,7 @@ The group agreed to that capitalization should be as follows:  (Pull request pen
 
 
 
-The group reviewed the launch announcement for the IEEE cmi5 spec group. (IEEE P9274.3.1™, Standard for Packaging, Launch, and Run-time of Experience Application Programming Interface (xAPI) in Session-based Learning)
+The group reviewed and edited the launch announcement for the IEEE cmi5 spec group. (IEEE P9274.3.1™, Standard for Packaging, Launch, and Run-time of Experience Application Programming Interface (xAPI) in Session-based Learning)
 
 The Kickoff meeting will be May 12th (at 10:30am US Eastern Time)
 
