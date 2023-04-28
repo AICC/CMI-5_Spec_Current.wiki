@@ -10,7 +10,7 @@ cmi5 Working Group Meeting Minutes - April 21st, 2023
 * Henry Ryng (InXsol)
 * Yifei Dong (Keybridge Technologies)
 * Simon Hsu (Keybridge Technologies)
-* Martin Koob (Video linkwell)
+* Martin Koob (VideoLinkwell)
 * Chetan ()
 * Corey Norman ()
 * Franklin Ludgood ()
