@@ -18,6 +18,9 @@ The following pull requests reviewed, approved, and merged :
 * [Apply Section 1.2 Style to Section 9.1 to Section 9.3.4 in cmi5_spec.md #780](https://github.com/AICC/CMI-5_Spec_Current/pull/780)
 
 
+**Issue - **
+
+[Issue #785 - Clarification request on ensuring remote launches are supported by vendors.] (https://github.com/AICC/CMI-5_Spec_Current/issues/785)
 
 
 
