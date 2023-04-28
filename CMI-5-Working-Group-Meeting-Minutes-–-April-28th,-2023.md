@@ -26,6 +26,14 @@ The following pull requests reviewed, approved, and merged :
 * [Apply Section 1.2 Style to Section 9.2 to 9.5.5.2 in cmi5_spec.md #781](https://github.com/AICC/CMI-5_Spec_Current/pull/781)
 * [Apply Section 1.2 Style to Section 9.1 to Section 9.3.4 in cmi5_spec.md #780](https://github.com/AICC/CMI-5_Spec_Current/pull/780)
 
+The following items will need follow-up pull requests issued to correct omissions:
+
+* Apply section1.2 to section 9.6.3.3 to 10.1 in cmi5_spec.md #784 - "LMS.LaunchData" still needs code tags.
+
+* Apply Section 1.2 Style to Section 9.1 to Section 9.3.4 in cmi5_spec.md #780 - fix the code tagged verbs for 
+        * _More than one of the set of {passed,failed} verbs MUST NOT be used (in cmi5 defined statements)_
+
+
 
 **Fetch URL Authentication Issue**
 
