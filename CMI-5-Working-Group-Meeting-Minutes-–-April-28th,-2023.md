@@ -2,7 +2,16 @@ cmi5 Working Group Meeting Minutes – April 28th, 2023
 
 **<u>Attendee List</u>**
 
-
+* Bill McDonald (Working Group Leader)
+* Andy Johnson(ADL)
+* Florian Tolk (ADL)
+* Megan Bohland (ADL)
+* George Vilches ()
+* Brian Miller (Rustici Software)
+* Martin Koob (VideoLinkwell)
+* Franklin Ludgood ()
+* Lisa Toquothy ()
+* Tyler Mulligan ()
 
 
 **<u>Notes</u>**
@@ -18,12 +27,16 @@ The following pull requests reviewed, approved, and merged :
 * [Apply Section 1.2 Style to Section 9.1 to Section 9.3.4 in cmi5_spec.md #780](https://github.com/AICC/CMI-5_Spec_Current/pull/780)
 
 
-**Issue - **
+**Fetch URL Authentication Issue**
 
-[Issue #785 - Clarification request on ensuring remote launches are supported by vendors.] (https://github.com/AICC/CMI-5_Spec_Current/issues/785)
+The group discussed the following issue:
+  * [Issue #785 - Clarification request on ensuring remote launches are supported by vendors.](https://github.com/AICC/CMI-5_Spec_Current/issues/785)
 
+In this issue an AU developer could not connect to fetchURL provided by the LMS because the AU was on a different domain. Ideally, the everything needed (like authentication tokens) to call the fetch url should be in the URL itself without relying on external environment factors (like same origin/cookies). Example:
 
+* fetch=http://lms.example.com/tokenGen.htm?token=2390289x0
 
+The group will continue to discuss this issue.
 
 
 -----
