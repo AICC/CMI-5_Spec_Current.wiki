@@ -12,13 +12,11 @@ cmi5 Working Group Meeting Minutes – May 5th, 2023
 
 Next Week's meeting Friday May 12th - 10:30 AM US Eastern, will be the formal kickoff meeting for IEEE cmi5 group.
 
-Note that that a DIFFERENT Web Ex meeting link will be used for this meeting.
-
+Note that this a ONE TIME ONLY WebEx meeting link for this  May 12th meeting.
 * https://ieeesa.webex.com/ieeesa/j.php?MTID=m560ce6a9947c2b5ffb800d9a2514f210 
 
-Also note that this link will only be used (once) for the May 12th Meeting.  All subsequent meetings will use the WebEX conference link at ___ 
-
-
+All <u>_**subsequent**_</u> meetings will use the WebEX conference link on the cmi5 working group Wiki:
+* https://github.com/AICC/CMI-5_Spec_Current/wiki
 
 
 **Document Style Conventions**
@@ -29,9 +27,10 @@ The following pull requests reviewed, approved, and merged :
 * 
 
 The following sections were reviewed for style changes - pull request pending :
-* 
-
-
+* 10.2.1 contextTemplate
+* 10.2.2 launchMode
+* 10.2.3 launchParameters
+* 10.2.4 masteryScore
 
 
 -----
