@@ -9,6 +9,8 @@ cmi5 Working Group Meeting Minutes – May 5th, 2023
 ### **<u>Notes</u>**
 
 
+***
+
 <u>**cmi5 IEEE Kick-off Meeting**</u>
 
 Next Week's meeting Friday May 12th - 10:30 AM US Eastern, will be the formal kickoff meeting for IEEE cmi5 group.
@@ -19,6 +21,8 @@ Note that this a ONE TIME ONLY WebEx meeting link for this  May 12th meeting.
 All <u>_**subsequent**_</u> meetings will use the WebEX conference link on the cmi5 working group Wiki:
 * https://github.com/AICC/CMI-5_Spec_Current/wiki
 
+
+***
 
 **Document Style Conventions**
 
