@@ -1,14 +1,15 @@
 cmi5 Working Group Meeting Minutes – May 5th, 2023
 
-**<u>Attendee List</u>**
+
+### **<u>Attendee List</u>**
 
 ... Pending
 
 
-**<u>Notes</u>**
+### **<u>Notes</u>**
 
 
-**cmi5 IEEE Kick-off Meeting**
+<u>**cmi5 IEEE Kick-off Meeting**</u>
 
 Next Week's meeting Friday May 12th - 10:30 AM US Eastern, will be the formal kickoff meeting for IEEE cmi5 group.
 
@@ -23,6 +24,10 @@ All <u>_**subsequent**_</u> meetings will use the WebEX conference link on the c
 
 The group continued to apply section 1.2 style conventions to the rest of the cmi5 spec.
 
+The group discussed the following issues related to style rules:
+* [Issue #790 - 'Section' should be capitalized when it is a reference to a specific section](https://github.com/AICC/CMI-5_Spec_Current/issues/790)
+* [Issue #789 - update Section 1.2 adding code tag html markup in addition to md backticks ](https://github.com/AICC/CMI-5_Spec_Current/issues/789)
+
 The following pull requests reviewed, approved, and merged :
 * 
 
@@ -35,10 +40,10 @@ The following sections were reviewed for style changes - pull request pending :
 
 -----
 
-**<u>All Previous cmi5 Meeting Minutes</u>** 
+### **<u>All Previous cmi5 Meeting Minutes</u>** 
 
 https://github.com/AICC/CMI-5_Spec_Current/wiki
 
-**<u>cmi5 on GitHub:</u>** 
+### **<u>cmi5 on GitHub:</u>** 
 
 http://aicc.github.io/CMI-5_Spec_Current/
