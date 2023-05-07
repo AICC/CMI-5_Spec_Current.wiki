@@ -24,12 +24,12 @@ All <u>_**subsequent**_</u> meetings will use the WebEX conference link on the c
 
 The group continued to apply section 1.2 style conventions to the rest of the cmi5 spec.
 
-The group discussed the following issues related to style rules:
+The group discussed the following issues related to style rules (pull request pending):
 * [Issue #790 - 'Section' should be capitalized when it is a reference to a specific section](https://github.com/AICC/CMI-5_Spec_Current/issues/790)
 * [Issue #789 - update Section 1.2 adding code tag html markup in addition to md backticks ](https://github.com/AICC/CMI-5_Spec_Current/issues/789)
 
 The following pull requests reviewed, approved, and merged :
-* 
+* [Add code tags to all instances of LMS.launchdata #788](https://github.com/AICC/CMI-5_Spec_Current/pull/788)
 
 The following sections were reviewed for style changes - pull request pending :
 * 10.2.1 contextTemplate
