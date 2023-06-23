@@ -29,3 +29,15 @@ The group reviewed the following pull request.  This request will be forward to 
 The following sections were included in the pull request:
 * 11.0 xAPI Agent Profile Data Model  
 * 11.1  languagePreference
+
+
+
+-----
+
+### **<u>All Previous cmi5 Meeting Minutes/Notes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+### **<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
