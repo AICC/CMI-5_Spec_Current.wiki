@@ -37,6 +37,15 @@ cmi5 is not really synchronous due to the nature of xAPI (although it tries to b
 
 single actor vs multi actor registration.  (cmi5 is currently single actor)
 
+**cmi5 IEEE public Repository**
+
+Next steps for cmi5 IEEE public repo as as follows: 
+1. Set of initial items (License, etc.)
+1. Initial Spec Contribution - CLA (Contributor License Agreements)
+1. GitHub io Pages – IEEE Branding Templates
+1. Migrate io content “as is”
+
+
 
 
 **Document Style Conventions**
