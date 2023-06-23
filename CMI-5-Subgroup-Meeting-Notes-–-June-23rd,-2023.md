@@ -3,7 +3,16 @@ cmi5 Subgroup Meeting Notes – June 23rd, 2023
 
 ### **<u>Attendee List</u>**
 
-... Pending
+* Andy Johnson
+* Bill McDonald
+* Christopher Thompson
+* Florian Tolk
+* Henry Ryng
+* Megan Bohland
+* Simon Hsu
+* Thomas Turrell-Croft
+* Tyler Mulligan
+* Vineet Mahesh
 
 
 ### **<u>Notes</u>**
