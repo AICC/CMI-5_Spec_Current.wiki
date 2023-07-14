@@ -5,6 +5,15 @@ cmi5 Subgroup Meeting Notes – July 14th, 2023
 
 * Andy Johnson
 * Bill McDonald
+* Martin Koob
+* George Vilches
+* Jack Bowden
+* Christopher Thompson
+* Brian Duck
+* David Pesce
+* Franklin Ludgood
+* Karyn Gleeson
+* Yifei Dong
 
 
 
