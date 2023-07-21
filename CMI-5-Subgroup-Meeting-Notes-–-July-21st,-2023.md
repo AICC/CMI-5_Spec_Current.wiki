@@ -11,8 +11,11 @@ Pending...
 
 ***
 
-**Document Style Conventions**
+**Specification Issues**
 
+Reviewed the following pull requests:
+* [Punctuations edits from issue #799 #800](https://github.com/AICC/CMI-5_Spec_Current/pull/800)
+* [Issue #801 Remove IFI from Section 9.2 Actor #802](https://github.com/AICC/CMI-5_Spec_Current/pull/802)
 
 **IEEE OpenSource Repo for cmi5**
 
