@@ -1,0 +1,34 @@
+cmi5 Subgroup Meeting Notes – August 11th, 2023
+
+
+### **<u>Attendee List</u>**
+
+Pending...
+
+
+
+### **<u>Notes</u>**
+
+***
+
+**<u>IEEE OpenSource Repo for cmi5</u>**
+
+The group discussed IEEE Contributor License Agreements (CLAs) needed by cmi5 contributors 
+
+**<u>cmi5 github.io Website Pages</u>**
+
+The group reviewed the FAQ page (https://aicc.github.io/CMI-5_Spec_Current/about/faq.html) for migration to the IEEE GitLab site.  The following questions need updates:
+* **Who created cmi5?** - Add language to include the new IEEE cmi5 working group
+* **Why are you using Basic Auth?** - Need a better explanation and also briefly discussed token alternatives as the cmi5 spec moves forward in IEEE
+* **How do I make my Learning Content cmi5 compliant?** - The code example link should be replaced with something more recent (possibly CATAPULT)
+
+
+-----
+
+### **<u>All Previous cmi5 Meeting Minutes/Notes</u>** 
+
+https://github.com/AICC/CMI-5_Spec_Current/wiki
+
+### **<u>cmi5 on GitHub:</u>** 
+
+http://aicc.github.io/CMI-5_Spec_Current/
