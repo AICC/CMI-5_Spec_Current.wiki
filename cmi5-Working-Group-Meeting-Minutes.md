@@ -4,6 +4,8 @@ Meeting minutes are usually compiled every week.
 Minutes from previous meetings are arranged below from most recent to least recent.
 
 ### 2023
+* [[CMI 5 Subgroup Meeting Notes – August 11th, 2023|CMI 5 Subgroup Meeting Notes – August 11th, 2023]]
+* [[CMI 5 Subgroup Meeting Notes – July 28th, 2023|CMI 5 Subgroup Meeting Notes – July 28th, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – July 21st, 2023|CMI 5 Subgroup Meeting Notes – July 21st, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – July 14th, 2023|CMI 5 Subgroup Meeting Notes – July 14th, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – June 30th, 2023|CMI 5 Subgroup Meeting Notes – June 30th, 2023]]
