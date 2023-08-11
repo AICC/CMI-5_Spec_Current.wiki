@@ -22,6 +22,7 @@ The group reviewed the FAQ page (https://aicc.github.io/CMI-5_Spec_Current/about
 * **Why are you using Basic Auth?** - Need a better explanation and also briefly discussed token alternatives as the cmi5 spec moves forward in IEEE
 * **How do I make my Learning Content cmi5 compliant?** - The code example link should be replaced with something more recent (possibly CATAPULT)
 
+The group reviewed pull request [# 805 - Remove 3rd party references from samples](https://github.com/AICC/CMI-5_Spec_Current/pull/805) and recommended it be approved in the next Voting Meeting (Sept 1)
 
 -----
 
