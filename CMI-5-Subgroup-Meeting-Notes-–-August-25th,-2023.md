@@ -10,6 +10,7 @@ Pending...
 ### **<u>Notes</u>**
 
 ***
+**Pull Requests**
 
 The group reviewed the following pull request:
 
@@ -28,6 +29,15 @@ The group reviewed pull request:
 * [# 805 - Remove 3rd party references from samples](https://github.com/AICC/CMI-5_Spec_Current/pull/805) 
 
 and recommended it be approved in the next Voting Meeting (Sept 1)
+
+**Github.io Pages**
+
+The group reviewed the following pages and agreed that they should be included in the new IEEE gitlab
+* **xAPI/TinCan Package vs. cmi5 Comparison**- https://aicc.github.io/CMI-5_Spec_Current/tincan/
+   * Needs minor edits to reflect cmi5 origins
+
+* **SCORM vs cmi5 Comparison** - https://aicc.github.io/CMI-5_Spec_Current/SCORM/
+   * Will be reviewed offline for more detailed to correct for today's situation 
 
 -----
 
