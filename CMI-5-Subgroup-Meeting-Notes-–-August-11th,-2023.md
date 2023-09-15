@@ -3,7 +3,17 @@ cmi5 Subgroup Meeting Notes – August 11th, 2023
 
 ### **<u>Attendee List</u>**
 
-Pending...
+Andy Johnson
+Bill McDonald
+Brian Miller
+Thomas Turrell-Croft
+Cory Norman
+Florian Tolk
+Franklin Ludgood
+Megan Bohland
+Yifei Dong
+George Vilches
+
 
 
 
