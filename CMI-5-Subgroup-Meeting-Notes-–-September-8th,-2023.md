@@ -3,7 +3,19 @@ cmi5 Subgroup Meeting Notes – September 8th, 2023
 
 ### **<u>Attendee List</u>**
 
-Pending...
+* Bill McDonald
+* Andy Johnson
+* Florian Tolk
+* Christopher Thompson
+* Franklin Ludgood
+* George Vilches
+* Henry Ryng
+* Jim Taite
+* Karyn Gleeson
+* Lisa Toquothty
+* Megan Bohland
+* Thomas Turrell-Croft
+* Yifei Dong
 
 
 
