@@ -3,7 +3,18 @@ cmi5 Subgroup Meeting Notes - August 18th, 2023
 
 ### **<u>Attendee List</u>**
 
-Pending...
+* Bill McDonald
+* Andy Johnson
+* Christopher Thompson
+* Martin Koob
+* Cory Norman
+* Florian Tolk
+* Franklin Ludgood
+* Karyn Gleeson
+* Megan Bohland
+* Simon Hsu
+* Yifei Dong
+
 
 
 
