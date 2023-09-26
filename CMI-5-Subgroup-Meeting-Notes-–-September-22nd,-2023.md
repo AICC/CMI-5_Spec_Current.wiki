@@ -26,6 +26,18 @@ The group continued its discussion about how to handle xAPI version compatibilit
     * Provides a mechanism to deal with incompatible versions.
     * LMS Quality of implementation issue for multiple xAPI version support
 
+
+xAPI Profile Server – Versions are present in IRI’s  but no  xAPI versions listed.
+
+lMS – LMS normalizes AU statements to its LRS xAPI (e.g. 2.0 headers).  
+
+AU – sends xAPI 1, 2, etc.
+
+Additional properties SHOULD* NOT be added to Statements unless explicitly allowed by this specification. 
+
+Note: The LRS is recommended to reject Statements containing additional properties. Additional properties in Statements would mean that the Statement would not be interoperable with all LRSs.
+
+
 -----
 
 ### **<u>All Previous cmi5 Meeting Minutes/Notes</u>** 
