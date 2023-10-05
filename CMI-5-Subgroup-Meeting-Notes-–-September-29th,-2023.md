@@ -12,10 +12,10 @@ cmi5 Subgroup Meeting Notes – September 29th, 2023
 
 The group continued its discussion about how cmi5 should address xAPI Version Compatibility.
 
+Questions to raise at the cmi5 voting meeting:
 
-Q1 - Should the cmi5 spec be updated to provide a mechanism for xAPI Version Compatibility?
-
-Q2 – Should the cmi5 spec use the course structure (AU level xAPI version supported) 
+* Q1 - Should the cmi5 spec be updated to provide a mechanism for xAPI Version Compatibility?
+* Q2 – Should the cmi5 spec use the course structure (AU level xAPI version supported) 
 
 **Should the cmi5 spec be updated to provide a mechanism for xAPI Version Compatibility?**
 
