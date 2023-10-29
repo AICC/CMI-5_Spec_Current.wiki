@@ -3,7 +3,17 @@ cmi5 Subgroup Meeting Notes  – Oct 20th, 2023
 
 ### **<u>Attendee List</u>**
 
-Attendee list pending...
+* Andy Johnson
+* Bill McDonald
+* Brian Miller
+* Christopher Thompson
+* Florian Tolk
+* George Vilches
+* Henry Ring
+* Jim Taite
+* Megan Bohland
+* Simon Hsu
+* Yifei Dong
 
 
 ### **<u>Notes</u>**
