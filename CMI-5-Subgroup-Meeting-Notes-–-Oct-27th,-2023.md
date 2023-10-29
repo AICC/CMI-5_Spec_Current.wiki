@@ -50,25 +50,25 @@ The group reviewed the following "Derived Requirements" (from CATAPULT documenta
 * Must verify that the AU has issued a Terminated Statement (or Issue an abandoned statement) before launch a new AU session ?
 	
 **7.1.2.0-1 (d2):** The LMS must reject attempts by the AU to store statements received after the "Terminated" statement.
-    * LMS must reject the  all statements (AU Activity ID/actor/registration/session id) received after a "Terminated" statement for that (AU Activity ID/actor/registration/session id)
-    * Statement Rejection as defined in the xAPI specification
-    * Statement Voiding as defined in the xAPI specification
+* LMS must reject the  all statements (AU Activity ID/actor/registration/session id) received after a "Terminated" statement for that (AU Activity ID/actor/registration/session id)
+* Statement Rejection as defined in the xAPI specification
+* Statement Voiding as defined in the xAPI specification
 
-** 7.1.3.0-1 (d1):** The LMS must reject attempts by the AU to store statements or void stored statements received before the "Initialized" statement.
-    * LMS must reject the  all statements (AU Activity ID/actor/registration/session id) received before a " Initialized" statement for that (AU Activity ID/actor/registration/session id)
-    * Statement Rejection as defined in the xAPI specification
-    * Statement Voiding as defined in the xAPI specification
+**7.1.3.0-1 (d1):** The LMS must reject attempts by the AU to store statements or void stored statements received before the "Initialized" statement.
+* LMS must reject the  all statements (AU Activity ID/actor/registration/session id) received before a " Initialized" statement for that (AU Activity ID/actor/registration/session id)
+* Statement Rejection as defined in the xAPI specification
+* Statement Voiding as defined in the xAPI specification
 
 **7.1.3.0-1 (d2):** The LMS must reject attempts by the AU to store statements or void stored statements received after the \"Terminated\" statement."
-    * See 7.1.2.0-1 (d2):
+* See 7.1.2.0-1 (d2):
 
 **8.1.0.0-6 (d):** The LMS must inspect all AU URLs in the course structure data for query string parameters that conflict with "endpoint", "fetch", "actor", "registration", or "activityId" and reject import of course structure data with conflicts.
 
-    * The process by which an LMS creates an instance of cmi5 course is by processing a course structure format is called 
+* The process by which an LMS creates an instance of cmi5 course is by processing a course structure format is called 
 “import”
-        * Rejection of an import is an interruption of processing and not recognized that course.
-        * Error reporting ? (to admin user ?  error conditions?)
-    * LMS must reject course structures (at Import time) that have AU URLs with  "endpoint", "fetch", "actor", "registration", or "activityId"
+* Rejection of an import is an interruption of processing and not recognized that course.
+* Error reporting ? (to admin user ?  error conditions?)
+* LMS must reject course structures (at Import time) that have AU URLs with  "endpoint", "fetch", "actor", "registration", or "activityId"
 
 
 
