@@ -1,9 +1,16 @@
 cmi5 Subgroup Meeting Notes – Nov 17th, 2023
 
 ### **<u>Attendee List</u>**
-
-Pending...
-
+* Andy Johnson
+* Andrew Chemey
+* Bill McDonald
+* Florian Tolk
+* Franklin Ludgood
+* George Vilches
+* Jim Taite
+* Martin Koob
+* Megan Bohland
+* Simon Hsu
 
 ### **<u>Notes</u>**
 
