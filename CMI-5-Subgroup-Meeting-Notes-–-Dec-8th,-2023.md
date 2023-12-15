@@ -2,10 +2,14 @@ cmi5 Subgroup Meeting Notes – Dec 8th, 2023
 
 ### **<u>Attendee List</u>**
 
+Attendee list pending....
+
 
 ### **<u>Notes</u>**
 
 ***
+<u>****"Derived Requirements" Review**</u>
+
 The group continued its review of "Derived Requirements" (from CATAPULT documentation) to identify areas of the spec that may need revision:
 
 
