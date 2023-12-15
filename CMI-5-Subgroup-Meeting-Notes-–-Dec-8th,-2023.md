@@ -6,7 +6,7 @@ cmi5 Subgroup Meeting Notes – Dec 8th, 2023
 ### **<u>Notes</u>**
 
 ***
-
+The group continued its review of "Derived Requirements" (from CATAPULT documentation) to identify areas of the spec that may need revision:
 
 
 **8.1.2.0-5 (d)** The LMS must reject HTTP requests made to the endpoint that do not contain the authorization token in the Authorization headers.
