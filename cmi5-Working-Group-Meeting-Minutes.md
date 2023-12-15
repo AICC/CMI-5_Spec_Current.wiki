@@ -6,7 +6,6 @@ Minutes from previous meetings are arranged below from most recent to least rece
 ### 2023
 * [[CMI 5 Subgroup Meeting Notes – Dec 15th, 2023|CMI 5 Subgroup Meeting Notes – Dec 15th, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – Dec 8th, 2023|CMI 5 Subgroup Meeting Notes – Dec 8th, 2023]]
-* [[CMI 5 Subgroup Meeting Notes – Dec 1st, 2023|CMI 5 Subgroup Meeting Notes – Dec 1st, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – Nov 17th, 2023|CMI 5 Subgroup Meeting Notes – Nov 17th, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – Nov 10th, 2023|CMI 5 Subgroup Meeting Notes – Nov 10th, 2023]]
 * [[CMI 5 Subgroup Meeting Notes – Oct 20th, 2023|CMI 5 Subgroup Meeting Notes – Oct 20th, 2023]]
