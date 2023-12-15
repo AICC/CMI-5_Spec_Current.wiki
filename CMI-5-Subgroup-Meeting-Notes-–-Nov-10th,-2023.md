@@ -1,8 +1,13 @@
 cmi5 Subgroup Meeting Notes – Nov 10th, 2023
 
 ### **<u>Attendee List</u>**
-
-Pending...
+* Andy Johnson
+* Ang Boon Chang
+* Bill McDonald
+* Brian Miller
+* George Vilches
+* Megan Bohland
+* Thomas Turrell-Croft
 
 
 ### **<u>Notes</u>**
