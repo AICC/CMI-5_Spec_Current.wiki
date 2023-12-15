@@ -8,7 +8,7 @@ Attendee list pending....
 ### **<u>Notes</u>**
 
 ***
-<u>****"Derived Requirements" Review**</u>
+<u>**"Derived Requirements" Review**</u>
 
 The group continued its review of "Derived Requirements" (from CATAPULT documentation) to identify areas of the spec that may need revision:
 
@@ -52,6 +52,8 @@ The group continued its review of "Derived Requirements" (from CATAPULT document
 
 
 <u>**HTTP Error Code Discussion**</u>
+
+The group also discussed what HTTP error codes should be used by the LMS/LRS when "rejecting" statements:
 
 Catapult "Philosophy" on Error codes:
 * 400 vs 403 Error codes were the biggest grey area 
