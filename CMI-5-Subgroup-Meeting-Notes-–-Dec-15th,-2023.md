@@ -1,4 +1,4 @@
-cmi5 Subgroup Meeting Notes – Dec 8th, 2023
+cmi5 Subgroup Meeting Notes – Dec 15th, 2023
 
 ### **<u>Attendee List</u>**
 
