@@ -2,7 +2,17 @@ cmi5 Subgroup Meeting Notes – Dec 22nd, 2023
 
 ### **<u>Attendee List</u>**
 
-Attendee list pending....
+* Andy Johnson
+* Bill McDonald
+* Christopher Thompson
+* Franklin Ludgood
+* Henry Ryng
+* Florian Tolk
+* Megan Bohland
+* Martin Koob
+* Yifei Dong
+* Brian Duck
+* Simon Hsu
 
 
 ### **<u>Notes</u>**
