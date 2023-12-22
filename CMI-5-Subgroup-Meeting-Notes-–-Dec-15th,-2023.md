@@ -2,7 +2,15 @@ cmi5 Subgroup Meeting Notes – Dec 15th, 2023
 
 ### **<u>Attendee List</u>**
 
-Attendee list pending....
+* Andy Johnson
+* Ang Boon Chong
+* Bill McDonald
+* Florian Tolk
+* George Vilches
+* Henry Ryng
+* Martin Koob
+* Megan Bohland
+* Yifei Dong
 
 
 ### **<u>Notes</u>**
