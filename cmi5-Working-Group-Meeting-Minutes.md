@@ -49,6 +49,7 @@ Minutes from previous meetings are arranged below from most recent to least rece
 ***
 
 ### Previous Years
+* [[CMI 5 Working Group Meeting Minutes – 2023|2023 Meeting Minutes]]
 * [[CMI 5 Working Group Meeting Minutes – 2022|2022 Meeting Minutes]]
 * [[CMI 5 Working Group Meeting Minutes – 2021|2021 Meeting Minutes]]
 * [[CMI 5 Working Group Meeting Minutes – 2020|2020 Meeting Minutes]]
