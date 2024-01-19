@@ -6,7 +6,6 @@ Minutes from previous meetings are arranged below from most recent to least rece
 ### 2024
 * [[CMI 5 Subgroup Meeting Notes – Jan 19th, 2024|CMI 5 Subgroup Meeting Notes – Jan 19th, 2024]]
 * [[CMI 5 Subgroup Meeting Notes – Jan 12th, 2024|CMI 5 Subgroup Meeting Notes – Jan 12th, 2024]]
-* [[CMI 5 Subgroup Meeting Notes – Jan 5th, 2024|CMI 5 Subgroup Meeting Notes – Jan 5th, 2024]]
 
 ***
 
