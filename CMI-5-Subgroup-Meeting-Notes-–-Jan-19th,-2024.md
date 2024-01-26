@@ -10,6 +10,21 @@ cmi5 Subgroup Meeting Notes  – Jan 19th, 2024
 ***
 
 
+**"Derived Requirements" Review**
+
+The group continued its review of "Derived Requirements" (from CATAPULT documentation) to identify areas of the spec that may need revision:
+
+
+
+There are requirements that seem to let the LMS change values, when it should instead be rejecting a Statement (9.5 series)
+* 9.5.2.0-1 (d2) The LMS must set "result.success" to `true` for cmi5 defined statements that it stores using the "waived" verb.
+* 9.5.3.0-1 (d2) The LMS must set "result.completion" to `true` for cmi5 defined statements that it stores using the "waived" verb.
+      * LMS is composing the Statements not modifying them 
+
+
+-----
+
+
 
 * 9.6.0.0-1 (d) The LMS must reject cmi5 defined statements that don't include a context object or include a context object that is not conformant to section 9.6.
     * Agreed
