@@ -11,9 +11,9 @@ cmi5 Subgroup Meeting Notes  – Jan 19th, 2024
 
 
 
-* **9.6.0.0-1 (d)** The LMS must reject cmi5 defined statements that don't include a context object or include a context object that is not conformant to section 9.6.
+* 9.6.0.0-1 (d) The LMS must reject cmi5 defined statements that don't include a context object or include a context object that is not conformant to section 9.6.
     * Agreed
-* **9.6.1.0-1 (d)** The LMS must reject cmi5 defined statements that don't include the "registration" property or include a different value than that provided by the LMS.
+* 9.6.1.0-1 (d) The LMS must reject cmi5 defined statements that don't include the "registration" property or include a different value than that provided by the LMS.
     * Agreed
 * 9.6.2.0-1 (d) The LMS must reject cmi5 defined statements that do not include all contextActivities values as provided by the context template.
     * Agreed
