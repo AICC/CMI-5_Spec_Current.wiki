@@ -2,7 +2,19 @@ cmi5 Subgroup Meeting Notes – Jan 26th, 2024
 
 ### **<u>Attendee List</u>**
 
-Pending....
+* Bill McDonald
+* Andy Johnson
+* Brian Miller
+* Florian Tolk
+* Brian K Duck
+* Megan Bohland
+* Henry Ryng
+* Martin Koob
+* Christopher Thompson
+* David Pesce
+* Jim Taite
+* Simon Hsu
+* Yifei Dong
 
 
 ### **<u>Notes</u>**
