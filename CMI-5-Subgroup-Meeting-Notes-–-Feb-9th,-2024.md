@@ -1,7 +1,20 @@
 cmi5 Subgroup Meeting Notes – Feb 9th, 2024
 
 ### **<u>Attendee List</u>**
-Pending....
+
+* Andy Johnson
+* Bill McDonald
+* Henry Ryng
+* Andrew Chemey
+* Brian Duck
+* Franklin Ludgood
+* Henry Ryng
+* Martin Koob
+* Jim Taite
+* Christopher Thompson
+* Florian Tolk
+* Megan Bohland
+* Yifei Dong
 
 ### **<u>Notes</u>**
 
