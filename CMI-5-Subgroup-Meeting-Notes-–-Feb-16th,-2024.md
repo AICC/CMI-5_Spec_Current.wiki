@@ -27,7 +27,7 @@ The following issues were closed:
 * [Issue # 600- Relocate moveOn to contextActivities.other ](https://github.com/AICC/CMI-5_Spec_Current/issues/600)
 
 
-#600
+
 
 
 **Other Possible New Features Discussed:**
