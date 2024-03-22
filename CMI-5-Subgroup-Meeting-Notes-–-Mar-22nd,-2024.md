@@ -20,6 +20,11 @@ cmi5 Subgroup Meeting Notes – Mar 22nd, 2024
 
 The group continued its discussion course structure extensions.
 
+* Do we want to protect our “element space” ? 
+* If you have a prefix – you can use extension elements for external XSD - Small risk of collisions of elements
+* Process from movement (promotion) of extension to specification. 
+
+
 **Option #1 - Enhance the existing approach by clarifying the requirements for namspaces….**
 
 * Possible issues with external XSD's - Problematic XML parsers?
