@@ -2,7 +2,14 @@ cmi5 Subgroup Meeting Notes – Mar 15th, 2024
 
 ### **<u>Attendee List</u>**
 
-Pending....
+* Andy Johnson
+* Bill McDonald
+* Christopher Thompson
+* Franklin Ludgood
+* Jim Taite
+* Megan Bohland
+* Simon Hsu
+* Yifei Dong
 
 ### **<u>Notes</u>**
 
