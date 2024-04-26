@@ -17,6 +17,17 @@ cmi5 Subgroup Meeting Notes – Apr 19th, 2024
 
 ***
 
+**Gitlab Status**
+
+Gitlab - Freeze by LTSC – intended to freeze “non spec” contributions – to GitLabs
+
+LTSC needs roles and policies for managing “non spec” contributions and its lifecycle.
+
+Allowed to work in a “private repo” in our GitLab.  (and alternative to policy resolution to get started)
+* Worked with IEEE legal to determine policy
+* Re-evaluate the freeze (non-spec contribs)
+
+Move “outstanding” issues from GitHub to GitLab  in the interim.
 
 -----
 
