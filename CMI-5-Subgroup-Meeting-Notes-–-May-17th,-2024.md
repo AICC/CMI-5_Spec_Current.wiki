@@ -5,6 +5,11 @@ cmi5 Subgroup Meeting Notes – May 17th, 2024
 
 ### **<u>Notes</u>**
 
+The Group Discussed the status of the cmi5 Open Source GitLab:
+
+* IEEE Freeze Plan – other open-source policies.  
+* We are “Blocked” policy-wise temporarily
+* IEEE Gitlab frozen
 
 
 -----
