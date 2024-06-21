@@ -4,6 +4,11 @@ Meeting minutes are usually compiled every week.
 Minutes from previous meetings are arranged below from most recent to least recent.
 
 ### 2024
+* [[CMI 5 Subgroup Meeting Notes – Jun 21st, 2024|CMI 5 Subgroup Meeting Notes – Jun 21st, 2024]]
+* [[CMI 5 Subgroup Meeting Notes – Jun 14th, 2024|CMI 5 Subgroup Meeting Notes – Jun 14th, 2024]]
+* [[CMI 5 Subgroup Meeting Notes – May 24th, 2024|CMI 5 Subgroup Meeting Notes – May 24th, 2024]]
+* [[CMI 5 Subgroup Meeting Notes – May 17th, 2024|CMI 5 Subgroup Meeting Notes – May 17th, 2024]]
+* [[CMI 5 Subgroup Meeting Notes – May 10th, 2024|CMI 5 Subgroup Meeting Notes – May 10th, 2024]]
 * [[CMI 5 Subgroup Meeting Notes – Apr 26th, 2024|CMI 5 Subgroup Meeting Notes – Apr 26th, 2024]]
 * [[CMI 5 Subgroup Meeting Notes – Apr 19th, 2024|CMI 5 Subgroup Meeting Notes – Apr 19th, 2024]]
 * [[CMI 5 Subgroup Meeting Notes – Apr 12th, 2024|CMI 5 Subgroup Meeting Notes – Apr 12th, 2024]]
